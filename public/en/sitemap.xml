@@ -261,6 +261,18 @@
                 href="http://localhost:1313/1-worklog/1.9-week9/"
                 />
   </url><url>
+    <loc>http://localhost:1313/1-worklog/1.10-week10/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/1-worklog/1.10-week10/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/1-worklog/1.10-week10/"
+                />
+  </url><url>
     <loc>http://localhost:1313/4-eventparticipated/4.1-event1/</loc>
     <xhtml:link
                 rel="alternate"
@@ -271,6 +283,30 @@
                 rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/4-eventparticipated/4.1-event1/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/5-workshop/5.1-workshop-overview/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.1-workshop-overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.1-workshop-overview/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/5-workshop/5.2-prerequiste/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.2-prerequiste/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.2-prerequiste/"
                 />
   </url><url>
     <loc>http://localhost:1313/categories/</loc>
