@@ -28,6 +28,19 @@
                 href="http://localhost:1313/vi/1-worklog/"
                 />
   </url><url>
+    <loc>http://localhost:1313/vi/4-eventparticipated/4.1-event1/</loc>
+    <lastmod>2026-10-02T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/4-eventparticipated/4.1-event1/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/4-eventparticipated/4.1-event1/"
+                />
+  </url><url>
     <loc>http://localhost:1313/vi/</loc>
     <lastmod>2026-10-01T00:00:00+00:00</lastmod>
     <xhtml:link
@@ -273,16 +286,28 @@
                 href="http://localhost:1313/vi/1-worklog/1.10-week10/"
                 />
   </url><url>
-    <loc>http://localhost:1313/vi/4-eventparticipated/4.1-event1/</loc>
+    <loc>http://localhost:1313/vi/4-eventparticipated/4.2-event2/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
-                href="http://localhost:1313/4-eventparticipated/4.1-event1/"
+                href="http://localhost:1313/4-eventparticipated/4.2-event2/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="vi"
-                href="http://localhost:1313/vi/4-eventparticipated/4.1-event1/"
+                href="http://localhost:1313/vi/4-eventparticipated/4.2-event2/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/vi/4-eventparticipated/4.3-event3/</loc>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/4-eventparticipated/4.3-event3/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/4-eventparticipated/4.3-event3/"
                 />
   </url><url>
     <loc>http://localhost:1313/vi/5-workshop/5.1-workshop-overview/</loc>
