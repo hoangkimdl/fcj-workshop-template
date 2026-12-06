@@ -350,6 +350,7 @@ Through this event, I gained additional motivation to improve my technical knowl
 ![Ảnh tham gia sư kiện](../../../images/event1_4.jpg)
 ![Ảnh tham gia sư kiện](../../../images/event1_5.jpg)
 ![Ảnh tham gia sư kiện](../../../images/event1_6.jpg)
+![Ảnh tham gia sư kiện](../../../images/event1_7.jpg)
 
 **Conclusion:**
 

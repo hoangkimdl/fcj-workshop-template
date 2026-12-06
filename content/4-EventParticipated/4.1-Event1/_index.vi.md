@@ -348,5 +348,6 @@ Thông qua sự kiện, em có thêm động lực để tiếp tục trau dồi
 ![Ảnh tham gia sư kiện](../../../images/event1_4.jpg)
 ![Ảnh tham gia sư kiện](../../../images/event1_5.jpg)
 ![Ảnh tham gia sư kiện](../../../images/event1_6.jpg)
+![Ảnh tham gia sư kiện](../../../images/event1_7.jpg)
 
 **Tổng kết:** Sự kiện *Fireside Chat with Dr. Werner Vogels* không chỉ mang đến những kiến thức về Cloud Computing, AI và hệ thống phân tán mà còn giúp em hiểu rõ hơn về tư duy và phẩm chất cần có của một kỹ sư phần mềm trong tương lai. Thông điệp quan trọng nhất mà em rút ra là: hãy liên tục học hỏi, suy nghĩ ở góc độ toàn hệ thống, sử dụng công nghệ một cách có trách nhiệm và luôn đặt giá trị thực tế của sản phẩm lên hàng đầu.
