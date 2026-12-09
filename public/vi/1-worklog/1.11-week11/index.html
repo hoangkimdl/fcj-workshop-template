@@ -1,0 +1,1941 @@
+<!DOCTYPE html>
+<html lang="vi" class="js csstransforms3d">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="generator" content="Hugo 0.134.3">
+    <meta name="description" content="">
+
+
+    <link rel="icon" href="/images/favicon.png" type="image/png">
+
+    <title>Worklog Tuần 11 :: Báo cáo thực tập</title>
+
+    
+    <link href="/css/nucleus.css?1796808592" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1796808592" rel="stylesheet">
+    <link href="/css/hybrid.css?1796808592" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1796808592" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1796808592" rel="stylesheet">
+    <link href="/css/auto-complete.css?1796808592" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1796808592" rel="stylesheet">
+    <link href="/css/theme.css?1796808592" rel="stylesheet">
+    <link href="/css/tabs.css?1796808592" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1796808592" rel="stylesheet">
+    
+    <link href="/css/theme-workshop.css?1796808592" rel="stylesheet">
+    
+    <link href="/css/vietnamese-font.css?1796808592" rel="stylesheet"><link href="/css/table-borders.css?1796808592" rel="stylesheet">
+
+    <script src="/js/jquery-3.3.1.min.js?1796808592"></script>
+
+    <style>
+      :root #header + #content > #left > #rlblock_left{
+          display:none !important;
+      }
+      
+    </style>
+    
+  </head>
+  <body class="" data-url="/vi/1-worklog/1.11-week11/">
+    <nav id="sidebar" class="showVisitedLinks">
+
+
+
+  <div id="header-wrapper">
+    <div id="header">
+      <a id="logo" href="/">
+
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" width="30%"><defs><style>.cls-1{fill:#fff;}.cls-2{fill:#fff;fill-rule:evenodd;}</style></defs><title>AWS-Logo_White-Color</title><path class="cls-1" d="M14.09,10.85a4.7,4.7,0,0,0,.19,1.48,7.73,7.73,0,0,0,.54,1.19.77.77,0,0,1,.12.38.64.64,0,0,1-.32.49l-1,.7a.83.83,0,0,1-.44.15.69.69,0,0,1-.49-.23,3.8,3.8,0,0,1-.6-.77q-.25-.42-.51-1a6.14,6.14,0,0,1-4.89,2.3,4.54,4.54,0,0,1-3.32-1.19,4.27,4.27,0,0,1-1.22-3.2A4.28,4.28,0,0,1,3.61,7.75,6.06,6.06,0,0,1,7.69,6.46a12.47,12.47,0,0,1,1.76.13q.92.13,1.91.36V5.73a3.65,3.65,0,0,0-.79-2.66A3.81,3.81,0,0,0,7.86,2.3a7.71,7.71,0,0,0-1.79.22,12.78,12.78,0,0,0-1.79.57,4.55,4.55,0,0,1-.58.22l-.26,0q-.35,0-.35-.52V2a1.09,1.09,0,0,1,.12-.58,1.2,1.2,0,0,1,.47-.35A10.88,10.88,0,0,1,5.77.32,10.19,10.19,0,0,1,8.36,0a6,6,0,0,1,4.35,1.35,5.49,5.49,0,0,1,1.38,4.09ZM7.34,13.38a5.36,5.36,0,0,0,1.72-.31A3.63,3.63,0,0,0,10.63,12,2.62,2.62,0,0,0,11.19,11a5.63,5.63,0,0,0,.16-1.44v-.7a14.35,14.35,0,0,0-1.53-.28,12.37,12.37,0,0,0-1.56-.1,3.84,3.84,0,0,0-2.47.67A2.34,2.34,0,0,0,5,11a2.35,2.35,0,0,0,.61,1.76A2.4,2.4,0,0,0,7.34,13.38Zm13.35,1.8a1,1,0,0,1-.64-.16,1.3,1.3,0,0,1-.35-.65L15.81,1.51a3,3,0,0,1-.15-.67.36.36,0,0,1,.41-.41H17.7a1,1,0,0,1,.65.16,1.4,1.4,0,0,1,.33.65l2.79,11,2.59-11A1.17,1.17,0,0,1,24.39.6a1.1,1.1,0,0,1,.67-.16H26.4a1.1,1.1,0,0,1,.67.16,1.17,1.17,0,0,1,.32.65L30,12.39,32.88,1.25A1.39,1.39,0,0,1,33.22.6a1,1,0,0,1,.65-.16h1.54a.36.36,0,0,1,.41.41,1.36,1.36,0,0,1,0,.26,3.64,3.64,0,0,1-.12.41l-4,12.86a1.3,1.3,0,0,1-.35.65,1,1,0,0,1-.64.16H29.25a1,1,0,0,1-.67-.17,1.26,1.26,0,0,1-.32-.67L25.67,3.64,23.11,14.34a1.26,1.26,0,0,1-.32.67,1,1,0,0,1-.67.17Zm21.36.44a11.28,11.28,0,0,1-2.56-.29,7.44,7.44,0,0,1-1.92-.67,1,1,0,0,1-.61-.93v-.84q0-.52.38-.52a.9.9,0,0,1,.31.06l.42.17a8.77,8.77,0,0,0,1.83.58,9.78,9.78,0,0,0,2,.2,4.48,4.48,0,0,0,2.43-.55,1.76,1.76,0,0,0,.86-1.57,1.61,1.61,0,0,0-.45-1.16A4.29,4.29,0,0,0,43,9.22l-2.41-.76A5.15,5.15,0,0,1,38,6.78a3.94,3.94,0,0,1-.83-2.41,3.7,3.7,0,0,1,.45-1.85,4.47,4.47,0,0,1,1.19-1.37A5.27,5.27,0,0,1,40.51.29,7.4,7.4,0,0,1,42.6,0a8.87,8.87,0,0,1,1.12.07q.57.07,1.08.19t.95.26a4.27,4.27,0,0,1,.7.29,1.59,1.59,0,0,1,.49.41.94.94,0,0,1,.15.55v.79q0,.52-.38.52a1.76,1.76,0,0,1-.64-.2,7.74,7.74,0,0,0-3.2-.64,4.37,4.37,0,0,0-2.21.47,1.6,1.6,0,0,0-.79,1.48,1.58,1.58,0,0,0,.49,1.18,4.94,4.94,0,0,0,1.83.92L44.55,7a5.08,5.08,0,0,1,2.57,1.6A3.76,3.76,0,0,1,47.9,11a4.21,4.21,0,0,1-.44,1.93,4.4,4.4,0,0,1-1.21,1.47,5.43,5.43,0,0,1-1.85.93A8.25,8.25,0,0,1,42.05,15.62Z"></path><path class="cls-2" d="M45.19,23.81C39.72,27.85,31.78,30,25,30A36.64,36.64,0,0,1,.22,20.57c-.51-.46-.06-1.09.56-.74A49.78,49.78,0,0,0,25.53,26.4,49.23,49.23,0,0,0,44.4,22.53C45.32,22.14,46.1,23.14,45.19,23.81Z"></path><path class="cls-2" d="M47.47,21.21c-.7-.9-4.63-.42-6.39-.21-.53.06-.62-.4-.14-.74,3.13-2.2,8.27-1.57,8.86-.83s-.16,5.89-3.09,8.35c-.45.38-.88.18-.68-.32C46.69,25.8,48.17,22.11,47.47,21.21Z"></path></svg>
+
+</a>
+    </div>
+    
+        <div class="searchbox">
+    <label for="search-by"><i class="fas fa-search"></i></label>
+    <input data-search-input id="search-by" type="search" placeholder="Search...">
+    <span data-search-clear=""><i class="fas fa-times"></i></span>
+</div>
+
+<script type="text/javascript" src="/js/lunr.min.js?1796808592"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1796808592"></script>
+<script type="text/javascript">
+    
+        var baseurl = "http:\/\/localhost:1313\/\/vi";
+    
+</script>
+<script type="text/javascript" src="/js/search.js?1796808592"></script>
+
+    
+  </div>
+  
+    <section id="homelinks">
+      <ul>
+        <li>
+            <a class="padding" href='/'><i class='fas fa-home'></i> Home</a>
+        </li>
+      </ul>
+    </section>
+  
+
+    <div class="highlightable">
+    <ul class="topics">
+
+        
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/" title="Nhật ký công việc" class="dd-item
+        parent
+        
+        
+        ">
+      <a href="/vi/1-worklog/">
+           <b> 1. </b> Nhật ký công việc
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+        <ul>
+          
+          
+            
+          
+          
+
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.1-week1/" title="Worklog Tuần 1" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/1-worklog/1.1-week1/">
+           <b> 1.1. </b> Worklog Tuần 1
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.2-week2/" title="Worklog Tuần 2" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/1-worklog/1.2-week2/">
+           <b> 1.2. </b> Worklog Tuần 2
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.3-week3/" title="Worklog Tuần 3" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/1-worklog/1.3-week3/">
+           <b> 1.3. </b> Worklog Tuần 3
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.4-week4/" title="Worklog Tuần 4" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/1-worklog/1.4-week4/">
+           <b> 1.4. </b> Worklog Tuần 4
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.5-week5/" title="Worklog Tuần 5" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/1-worklog/1.5-week5/">
+           <b> 1.5. </b> Worklog Tuần 5
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.6-week6/" title="Worklog Tuần 6" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/1-worklog/1.6-week6/">
+           <b> 1.6. </b> Worklog Tuần 6
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.7-week7/" title="Worklog Tuần 7" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/1-worklog/1.7-week7/">
+           <b> 1.7. </b> Worklog Tuần 7
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.8-week8/" title="Worklog Tuần 8" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/1-worklog/1.8-week8/">
+           <b> 1.8. </b> Worklog Tuần 8
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.9-week9/" title="Worklog Tuần 9" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/1-worklog/1.9-week9/">
+           <b> 1.9. </b> Worklog Tuần 9
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.10-week10/" title="Worklog Tuần 10" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/1-worklog/1.10-week10/">
+           <b> 1.10. </b> Worklog Tuần 10
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.11-week11/" title="Worklog Tuần 11" class="dd-item
+        
+        active
+        
+        ">
+      <a href="/vi/1-worklog/1.11-week11/">
+           <b> 1.11. </b> Worklog Tuần 11
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/2-proposal/" title="Bản đề xuất" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/2-proposal/">
+           <b> 2. </b> Bản đề xuất
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-blogsposted/" title="Các bài blogs đã đăng" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/3-blogsposted/">
+           <b> 3. </b> Các bài blogs đã đăng
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+        <ul>
+          
+          
+            
+          
+          
+
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-blogsposted/3.1-blog1/" title="Blog 1" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/3-blogsposted/3.1-blog1/">
+           <b> 3.1. </b> Blog 1
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-blogsposted/3.2-blog2/" title="Blog 2" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/3-blogsposted/3.2-blog2/">
+           <b> 3.2. </b> Blog 2
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-blogsposted/3.3-blog3/" title="Blog 3" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/3-blogsposted/3.3-blog3/">
+           <b> 3.1. </b> Blog 3
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/4-eventparticipated/" title="Các events đã tham gia" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/4-eventparticipated/">
+           <b> 4. </b> Các events đã tham gia
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+        <ul>
+          
+          
+            
+          
+          
+
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/4-eventparticipated/4.2-event2/" title="Event 2" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/4-eventparticipated/4.2-event2/">
+           <b> 4.2. </b> Event 2
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/4-eventparticipated/4.1-event1/" title="Event 1" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/4-eventparticipated/4.1-event1/">
+           <b> 4.1. </b> Event 1
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/4-eventparticipated/4.3-event3/" title="" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/4-eventparticipated/4.3-event3/">
+          
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/" title="Workshop" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/5-workshop/">
+           <b> 5. </b> Workshop
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+        <ul>
+          
+          
+            
+          
+          
+
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.1-workshop-overview/" title="" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/5-workshop/5.1-workshop-overview/">
+          
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.2-prerequiste/" title="" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/5-workshop/5.2-prerequiste/">
+          
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/6-self-evaluation/" title="Tự đánh giá" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/6-self-evaluation/">
+           <b> 6. </b> Tự đánh giá
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/7-feedback/" title="Chia sẻ, đóng góp ý kiến" class="dd-item
+        
+        
+        
+        ">
+      <a href="/vi/7-feedback/">
+           <b> 7. </b> Chia sẻ, đóng góp ý kiến
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+          
+        
+    </ul>
+
+    
+    
+      <section id="shortcuts">
+        <h3>More</h3>
+        <ul>
+          
+              <li>
+                  <a class="padding" href="https://awsstudygroup.com"><i class='fab fa-aws'></i> AWS Study Group - Blog</a>
+              </li>
+          
+              <li>
+                  <a class="padding" href="https://www.facebook.com/groups/awsstudygroupfcj"><i class='fab fa-facebook'></i> AWS Study Group - Nhóm FB</a>
+              </li>
+          
+        </ul>
+      </section>
+    
+
+    
+    <section id="prefooter">
+      <hr/>
+      <ul>
+      
+        <li>
+          <a class="padding">
+            <i class="fas fa-language fa-fw"></i>
+          <div class="select-style">
+            <select id="select-language" onchange="location = this.value;">
+          
+          
+          
+              
+              
+                  
+                    
+                    
+                      <option id="en" value="http://localhost:1313/1-worklog/1.11-week11/">English</option>
+                    
+                  
+              
+                  
+              
+          
+              
+              
+                  
+              
+                  
+                    
+                    
+                      <option id="vi" value="http://localhost:1313/vi/1-worklog/1.11-week11/" selected>Tiếng Việt</option>
+                    
+                  
+              
+          
+        </select>
+        <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+          width="255px" height="255px" viewBox="0 0 255 255" style="enable-background:new 0 0 255 255;" xml:space="preserve">
+          <g>
+            <g id="arrow-drop-down">
+              <polygon points="0,63.75 127.5,191.25 255,63.75 		" />
+            </g>
+          </g>
+        </svg>
+        </div>
+        </a>
+        </li>
+      
+
+      
+        <li><a class="padding" href="#" data-clear-history-toggle=""><i class="fas fa-history fa-fw"></i> Clear History</a></li>
+      
+      </ul>
+    </section>
+    
+    <section id="footer">
+      <left>
+    <br>
+    <br>
+    <b> Last Updated </b> <br>
+    <i>
+        <font color=orange>09-12-2026</font>
+    </i>
+</left>
+<left>
+    <br>
+    <br>
+    <b> Team </b> <br>
+    <i>
+        <a href="https://www.facebook.com/groups/660548818043427" style="color:orange">First Cloud AI Journey</a>
+    </i>
+</left>
+
+<script async defer src="https://buttons.github.io/buttons.js"></script>
+    </section>
+  </div>
+</nav>
+
+
+
+
+        <section id="body">
+        <div id="overlay"></div>
+        <div class="padding highlightable">
+              
+              <div>
+                <div id="top-bar">
+                
+                
+                <div id="breadcrumbs" itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb">
+                    <span id="sidebar-toggle-span">
+                        <a href="#" id="sidebar-toggle" data-sidebar-toggle="">
+                          <i class="fas fa-bars"></i>
+                        </a>
+                    </span>
+                  
+                  <span id="toc-menu"><i class="fas fa-list-alt"></i></span>
+                  
+                  <span class="links">
+                 
+                 
+                    
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            <a href='/vi/'>Báo cáo thực tập</a> > <a href='/vi/1-worklog/'>Nhật ký công việc</a> > Worklog Tuần 11
+          
+        
+          
+        
+          
+        
+                 
+                  </span>
+                </div>
+                
+                    <div class="progress">
+    <div class="wrapper">
+<nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li><a href="#mục-tiêu-tuần-11">Mục tiêu tuần 11:</a></li>
+        <li><a href="#các-công-việc-cần-triển-khai-trong-tuần-này">Các công việc cần triển khai trong tuần này:</a></li>
+        <li><a href="#kết-quả-đạt-được-trong-tuần-11">Kết quả đạt được trong tuần 11:</a></li>
+      </ul>
+    </li>
+  </ul>
+</nav>
+    </div>
+</div>
+
+                
+              </div>
+            </div>
+            
+        <div id="head-tags">
+        
+        </div>
+        
+        <div id="body-inner">
+          
+            <h1>
+              
+              Worklog Tuần 11
+            </h1>
+          
+
+        
+
+
+
+	<h3 id="mục-tiêu-tuần-11">Mục tiêu tuần 11:</h3>
+<ul>
+<li>Tìm hiểu tổng quan về Amazon DynamoDB, một dịch vụ cơ sở dữ liệu NoSQL được quản lý bởi AWS, bao gồm các thành phần chính như Table, Item và Attribute.</li>
+<li>Nắm được cách thiết kế Primary Key, bao gồm Partition Key và Composite Primary Key, cũng như vai trò của Secondary Index trong việc truy vấn dữ liệu theo các thuộc tính khác nhau.</li>
+<li>Tìm hiểu các quy tắc đặt tên, kiểu dữ liệu, Read Consistency và hai chế độ Read/Write Capacity của DynamoDB nhằm lựa chọn cấu hình phù hợp với đặc điểm tải của ứng dụng.</li>
+<li>Có kinh nghiệm thực hành tạo bảng, ghi, đọc, cập nhật, truy vấn và tạo Global Secondary Index (GSI) thông qua AWS Management Console và AWS CloudShell.</li>
+<li>Tìm hiểu AWS SDK for Python (boto3) và cách tích hợp Python với Amazon DynamoDB để thực hiện các thao tác quản lý bảng và dữ liệu thông qua mã nguồn.</li>
+<li>Có kinh nghiệm sử dụng Python SDK để tạo bảng Movies, thực hiện các thao tác Create, Read, Update, Delete (CRUD), tải dữ liệu mẫu, Query và Scan dữ liệu.</li>
+<li>Tìm hiểu Amazon ElastiCache for Valkey và vai trò của dịch vụ trong việc lưu trữ dữ liệu trên bộ nhớ, giảm độ trễ truy cập và hỗ trợ cải thiện hiệu suất ứng dụng.</li>
+<li>Nắm được kiến trúc và cách triển khai ElastiCache for Valkey, bao gồm Security Groups, IAM Role, EC2 Client, Subnet Group, Node-based Cluster và Serverless Cache.</li>
+<li>Hiểu sự khác biệt giữa Cluster Mode Disabled và Cluster Mode Enabled, đặc điểm của Shard, Primary Node, Replica Node, Multi-AZ và Automatic Failover.</li>
+<li>Có kinh nghiệm thực hành tạo và cấu hình ElastiCache Cluster, kết nối đến Valkey thông qua TLS, sử dụng Role-Based Access Control (RBAC) để quản lý quyền truy cập và kiểm tra hoạt động của hệ thống.</li>
+<li>Tìm hiểu cách giám sát ElastiCache thông qua Amazon SNS và CloudWatch Logs, bao gồm kiểm tra sự kiện Failover và theo dõi Slow Log.</li>
+<li>Có kinh nghiệm sử dụng AWS SDK for Python (boto3) và thư viện redis-py để tạo User, User Group, Cluster và thực hiện các thao tác đọc/ghi dữ liệu với Valkey.</li>
+<li>Nâng cao khả năng quản lý tài nguyên, bảo mật thông tin xác thực và kiểm soát chi phí thông qua việc kiểm tra, dọn dẹp các tài nguyên AWS sau khi hoàn thành bài thực hành.</li>
+</ul>
+<h3 id="các-công-việc-cần-triển-khai-trong-tuần-này">Các công việc cần triển khai trong tuần này:</h3>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Thứ</th>
+          <th style="text-align: left">Công việc</th>
+          <th style="text-align: left">Ngày bắt đầu</th>
+          <th style="text-align: left">Ngày hoàn thành</th>
+          <th style="text-align: left">Nguồn tài liệu</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">2</td>
+          <td style="text-align: left">- Tìm hiểu tổng quan về Amazon DynamoDB và vai trò của dịch vụ trong việc lưu trữ, truy vấn và quản lý dữ liệu NoSQL trên AWS.<br>- Tìm hiểu ba thành phần cơ bản của DynamoDB:<br>  + Table: Bảng dùng để lưu trữ tập hợp các Item.<br>  + Item: Đơn vị dữ liệu được lưu trữ trong Table, tương tự một bản ghi trong cơ sở dữ liệu quan hệ.<br>  + Attribute: Các thuộc tính mô tả dữ liệu của từng Item, tương tự các cột trong cơ sở dữ liệu quan hệ.<br>- Tìm hiểu Primary Key và hai loại khóa chính được DynamoDB hỗ trợ:<br>  + Partition Key: Khóa chính đơn, xác định duy nhất một Item trong bảng.<br>  + Composite Primary Key: Khóa chính kết hợp Partition Key và Sort Key, cho phép nhiều Item có cùng Partition Key nhưng phải có Sort Key khác nhau.<br>- Tìm hiểu Secondary Index và vai trò của Index trong việc truy vấn dữ liệu bằng những thuộc tính khác với Primary Key của bảng.<br>- Phân biệt Global Secondary Index (GSI) và Local Secondary Index (LSI), đồng thời tìm hiểu cách sử dụng Index để hỗ trợ các mẫu truy vấn khác nhau.<br>- Tìm hiểu quy tắc đặt tên và các nhóm kiểu dữ liệu của DynamoDB:<br>  + Scalar Types: Number, String, Binary, Boolean và Null.<br>  + Document Types: List và Map.<br>  + Set Types: String Set, Number Set và Binary Set.<br>- Tìm hiểu Read Consistency của DynamoDB:<br>  + Eventually Consistent Reads: Dữ liệu trả về có thể chưa phản ánh ngay thao tác ghi vừa hoàn thành.<br>  + Strongly Consistent Reads: Trả về dữ liệu mới nhất sau các thao tác ghi thành công trước đó, tuy nhiên có thể có độ trễ và mức tiêu thụ Read Capacity cao hơn.<br>- Tìm hiểu hai chế độ Read/Write Capacity:<br>  + On-Demand Mode: Tự động đáp ứng biến động lưu lượng đọc và ghi, tính phí dựa trên số lượng yêu cầu thực tế.<br>  + Provisioned Mode: Cho phép xác định trước Read Capacity và Write Capacity, có thể kết hợp Auto Scaling để điều chỉnh dung lượng theo nhu cầu.<br>- <strong>Thực hành:</strong> Chuẩn bị quyền truy cập và tạo DynamoDB Table thông qua AWS Management Console.<br>  + Truy cập IAM Console và tạo Access Key cho IAM User được sử dụng trong bài thực hành.<br>  + Lưu trữ thông tin Access Key ID và Secret Access Key an toàn để cấu hình AWS CLI và Python SDK.<br>  + Truy cập DynamoDB Console và tạo Table có tên <code>Music</code>.<br>  + Thiết lập Partition Key là <code>Artist</code> và Sort Key là <code>SongTitle</code>.<br>  + Kiểm tra cấu hình Primary Key và trạng thái Table sau khi khởi tạo.<br>- Thực hành ghi dữ liệu vào bảng Music bằng chức năng Explore items và Create item.<br>  + Tạo Attribute <code>AlbumTitle</code> với kiểu String và <code>Awards</code> với kiểu Number.<br>  + Thêm Item có Artist là <code>No One You Know</code>, SongTitle là <code>Call Me Today</code>, AlbumTitle là <code>Somewhat Famous</code> và Awards là <code>1</code>.<br>  + Thêm Item có Artist là <code>Acme Band</code>, SongTitle là <code>Happy Day</code>, AlbumTitle là <code>Songs About Life</code> và Awards là <code>10</code>.<br>  + Thêm một Item khác có cùng Artist <code>Acme Band</code> nhưng SongTitle là <code>PartiQL Rocks</code>, AlbumTitle là <code>Another Album Title</code> và Awards là <code>8</code>.<br>- Tìm hiểu cách đọc dữ liệu, cập nhật Attribute, truy vấn Item thông qua Primary Key và kiểm tra kết quả trên giao diện DynamoDB Console.<br>- Thực hành tạo Global Secondary Index cho bảng Music, sử dụng <code>AlbumTitle</code> làm Partition Key của Index <code>AlbumTitle-index</code>.<br>- Kiểm tra trạng thái Index sau khi tạo và tìm hiểu cách sử dụng Index để truy vấn dữ liệu theo AlbumTitle thay vì Primary Key ban đầu.</td>
+          <td style="text-align: left">07/12/2026</td>
+          <td style="text-align: left">07/12/2026</td>
+          <td style="text-align: left"><a href="https://000060.awsfcaj.com/">Work with Amazon DynamoDB</a></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">3</td>
+          <td style="text-align: left">- Tìm hiểu AWS CloudShell và khả năng sử dụng môi trường dòng lệnh trực tiếp trên AWS Management Console để quản lý các dịch vụ AWS mà không cần cài đặt AWS CLI trên máy tính cá nhân.<br>- <strong>Thực hành quản lý DynamoDB bằng AWS CloudShell:</strong><br>  + Truy cập AWS CloudShell và kiểm tra AWS Region đang được sử dụng.<br>  + Sử dụng AWS CLI để tạo DynamoDB Table có tên <code>Music</code> với Partition Key là <code>Artist</code> và Sort Key là <code>SongTitle</code>.<br>  + Kiểm tra thông tin bảng bằng các lệnh AWS CLI tương ứng.<br>  + Sử dụng lệnh <code>put-item</code> để thêm dữ liệu vào bảng Music.<br>  + Sử dụng lệnh <code>get-item</code> để đọc Item dựa trên Primary Key.<br>  + Sử dụng lệnh <code>update-item</code> để cập nhật Attribute của Item.<br>  + Sử dụng lệnh <code>query</code> để truy vấn dữ liệu theo Partition Key và các điều kiện liên quan.<br>- Thực hành tạo Global Secondary Index cho bảng Music bằng lệnh <code>update-table</code>.<br>  + Khai báo Attribute <code>AlbumTitle</code> với kiểu String.<br>  + Tạo Index có tên <code>AlbumTitle-index</code> và thiết lập <code>AlbumTitle</code> làm Partition Key.<br>  + Cấu hình Projection Type là <code>ALL</code> để Index lưu trữ toàn bộ các thuộc tính của Item.<br>  + Thiết lập Provisioned Throughput cho Index theo cấu hình workshop.<br>- Sử dụng lệnh <code>query</code> kết hợp với tham số <code>--index-name AlbumTitle-index</code> để truy vấn dữ liệu theo AlbumTitle.<br>- So sánh cách thực hiện các thao tác DynamoDB thông qua AWS Management Console và AWS CloudShell.<br>- Tìm hiểu cách sử dụng AWS CLI để cấu hình thông tin xác thực phục vụ tích hợp với AWS SDK.<br>- <strong>Thực hành:</strong> Cấu hình AWS CLI và chuẩn bị môi trường Python SDK.<br>  + Kiểm tra phiên bản AWS CLI và thông tin cấu hình hiện tại.<br>  + Sử dụng <code>aws configure</code> để thiết lập Access Key ID, Secret Access Key, AWS Region và Output Format.<br>  + Kiểm tra cấu hình Profile nhằm bảo đảm AWS SDK có thể sử dụng thông tin xác thực tương ứng.<br>  + Chuẩn bị môi trường Python và cài đặt các thư viện cần thiết để làm việc với DynamoDB.<br>  + Tìm hiểu boto3 và cách khởi tạo DynamoDB Resource hoặc Client trong Python.<br>- Kiểm tra khả năng kết nối giữa Python SDK và dịch vụ Amazon DynamoDB trước khi triển khai các thao tác quản lý bảng và dữ liệu.</td>
+          <td style="text-align: left">08/12/2026</td>
+          <td style="text-align: left">08/12/2026</td>
+          <td style="text-align: left"><a href="https://000060.awsfcaj.com/">Work with Amazon DynamoDB</a></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">4</td>
+          <td style="text-align: left">- Tìm hiểu cách tích hợp Python với Amazon DynamoDB thông qua AWS SDK for Python (boto3).<br>- Tìm hiểu cách sử dụng DynamoDB Resource trong Python để tương tác với Table và thực hiện các thao tác quản lý dữ liệu.<br>- <strong>Thực hành tạo DynamoDB Table bằng Python SDK:</strong><br>  + Tạo tệp <code>MoviesCreateTable.py</code>.<br>  + Sử dụng boto3 để tạo Table có tên <code>Movies</code>.<br>  + Thiết lập Partition Key là <code>year</code> với kiểu Number và Sort Key là <code>title</code> với kiểu String.<br>  + Kiểm tra trạng thái Table sau khi tạo.<br>- <strong>Thực hành ghi dữ liệu:</strong><br>  + Tạo tệp <code>MoviesItemOps01.py</code>.<br>  + Sử dụng phương thức <code>put_item()</code> để thêm dữ liệu phim vào bảng Movies.<br>  + Tổ chức các thông tin phim thành các Attribute như <code>year</code>, <code>title</code> và <code>info</code>.<br>  + Tìm hiểu cách lưu các thuộc tính lồng nhau như <code>plot</code>, <code>rating</code> và các thông tin liên quan đến phim.<br>- <strong>Thực hành đọc dữ liệu:</strong><br>  + Tạo tệp <code>MoviesItemOps02.py</code>.<br>  + Sử dụng phương thức <code>get_item()</code> để truy xuất một Item dựa trên <code>year</code> và <code>title</code>.<br>  + Sử dụng <code>ClientError</code> để xử lý các lỗi phát sinh trong quá trình truy xuất dữ liệu.<br>- <strong>Thực hành cập nhật dữ liệu:</strong><br>  + Tạo tệp <code>MoviesItemOps03.py</code>.<br>  + Sử dụng phương thức <code>update_item()</code> để cập nhật thông tin phim.<br>  + Tìm hiểu cách cập nhật các thuộc tính trong cấu trúc dữ liệu lồng nhau và thay đổi thông tin theo điều kiện.<br>- <strong>Thực hành xóa dữ liệu:</strong><br>  + Tạo tệp <code>MoviesItemOps04.py</code>.<br>  + Sử dụng phương thức <code>delete_item()</code> để xóa Item theo Primary Key.<br>  + Tìm hiểu cách kết hợp điều kiện để kiểm soát việc xóa dữ liệu.<br>- <strong>Thực hành tải dữ liệu mẫu:</strong><br>  + Tải dữ liệu phim mẫu từ GitHub repository được cung cấp trong workshop.<br>  + Giải nén tệp <code>moviedata.json</code> và đặt vào thư mục làm việc.<br>  + Tạo tệp <code>MoviesLoadData.py</code> để đọc dữ liệu JSON và ghi các bản ghi vào bảng Movies bằng <code>put_item()</code>.<br>  + Sử dụng kiểu dữ liệu Decimal khi xử lý các giá trị số thực trong dữ liệu mẫu để tương thích với DynamoDB thông qua boto3.<br>- Kiểm tra kết quả tải dữ liệu và xác nhận các Item đã được lưu trữ trong bảng Movies.<br>- Tìm hiểu cách sử dụng Python SDK để quản lý dữ liệu theo quy trình Create, Read, Update và Delete (CRUD).</td>
+          <td style="text-align: left">09/12/2026</td>
+          <td style="text-align: left">09/12/2026</td>
+          <td style="text-align: left"><a href="https://000060.awsfcaj.com/">Work with Amazon DynamoDB</a></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">5</td>
+          <td style="text-align: left">- Tìm hiểu và thực hành các phương thức truy vấn dữ liệu nâng cao trong Amazon DynamoDB bằng Python SDK.<br>- <strong>Thực hành Query:</strong><br>  + Tạo tệp <code>MoviesQuery01.py</code>.<br>  + Sử dụng phương thức <code>query()</code> để truy xuất các bộ phim phát hành trong năm 1985.<br>  + Sử dụng <code>KeyConditionExpression</code> kết hợp với Partition Key <code>year</code> để xác định điều kiện truy vấn.<br>  + Kiểm tra danh sách Item được trả về và đánh giá kết quả truy vấn.<br>- <strong>Thực hành Scan:</strong><br>  + Tạo tệp <code>MoviesScan.py</code> theo hướng dẫn workshop.<br>  + Sử dụng phương thức <code>scan()</code> để đọc toàn bộ dữ liệu trong bảng Movies.<br>  + Tìm hiểu cách sử dụng <code>FilterExpression</code> nhằm lọc các bản ghi thỏa mãn điều kiện sau khi dữ liệu được quét.<br>  + Thực hành lọc các bộ phim thuộc thập niên 1950 từ dữ liệu mẫu.<br>  + So sánh Query và Scan về cách truy xuất dữ liệu, phạm vi đọc và hiệu quả sử dụng tài nguyên.<br>- Tìm hiểu cách xóa bảng Movies bằng Python SDK thông qua phương thức <code>delete()</code> và kiểm tra trạng thái sau khi xóa.<br>- Kiểm tra và xóa bảng Music được tạo trong phần thực hành bằng AWS Management Console hoặc AWS CloudShell.<br>- Tìm hiểu các điểm cần lưu ý khi sử dụng DynamoDB trong ứng dụng, đặc biệt là việc thiết kế Primary Key, lựa chọn Index, khả năng truy vấn và kiểm soát chi phí Read/Write Capacity.<br>- Tổng hợp kiến thức về DynamoDB và đối chiếu các phương thức thực hiện thao tác dữ liệu thông qua Console, CloudShell và Python SDK.<br>- Kiểm tra các tài nguyên và thông tin xác thực được tạo trong quá trình thực hành, thu hồi các Access Key không còn cần thiết và bảo đảm không để lại dữ liệu thử nghiệm ngoài dự kiến.</td>
+          <td style="text-align: left">10/12/2026</td>
+          <td style="text-align: left">10/12/2026</td>
+          <td style="text-align: left"><a href="https://000060.awsfcaj.com/">Work with Amazon DynamoDB</a></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">6</td>
+          <td style="text-align: left">- Tìm hiểu tổng quan về Amazon ElastiCache for Valkey và vai trò của dịch vụ trong việc lưu trữ dữ liệu trên bộ nhớ, giúp giảm thời gian truy xuất và cải thiện hiệu suất ứng dụng.<br>- Tìm hiểu Valkey, một engine mã nguồn mở tương thích với giao thức Redis OSS, được sử dụng trong Amazon ElastiCache.<br>- Phân biệt Node-based Cluster và Serverless Cache:<br>  + Node-based Cluster: Cần lựa chọn Node Type, số lượng Shard và Replica; phù hợp với tải tương đối ổn định và nhu cầu kiểm soát cấu hình chi tiết.<br>  + Serverless Cache: Tự động mở rộng theo dữ liệu và số lượng yêu cầu, không cần cấu hình trực tiếp Node Type, Shard hoặc Replica.<br>- <strong>Thực hành:</strong> Chuẩn bị môi trường triển khai ElastiCache for Valkey tại Region Asia Pacific (Sydney) <code>ap-southeast-2</code> theo hướng dẫn workshop.<br>  + Tạo Security Group <code>FCJ-ElastiCache-Client-SG</code> cho EC2 Client và Security Group <code>FCJ-ElastiCache-SG</code> cho ElastiCache Cluster.<br>  + Cấu hình Security Group của Cluster cho phép kết nối TCP Port 6379–6380 từ Security Group của EC2 Client.<br>  + Tạo IAM Role <code>FCJ-ElastiCacheClientRole</code> với EC2 là Trusted Entity.<br>  + Gán hai IAM Policies theo hướng dẫn workshop: <code>AmazonSSMManagedInstanceCore</code> và <code>AmazonElastiCacheFullAccess</code>.<br>  + Tạo EC2 Instance <code>FCJ-ElastiCache-Client</code> sử dụng Amazon Linux 2023 và gắn IAM Role đã chuẩn bị.<br>  + Kết nối đến EC2 Instance thông qua AWS Systems Manager Session Manager.<br>  + Chuẩn bị môi trường thực hành với <code>valkey-cli</code>, Python 3.12, boto3 và thư viện redis-py.<br>- <strong>Thực hành cấu hình SNS và CloudWatch Logs:</strong><br>  + Tạo SNS Topic dạng Standard với tên <code>FCJ-ElastiCache-Events</code>.<br>  + Tạo Email Subscription và xác nhận Subscription thông qua email đăng ký.<br>  + Tạo CloudWatch Log Group <code>/elasticache/fcj-slow-log</code> để lưu trữ Slow Log của ElastiCache.<br>- <strong>Thực hành tạo Subnet Group:</strong><br>  + Truy cập ElastiCache Console và tạo Subnet Group <code>fcj-subnet-group</code>.<br>  + Lựa chọn Default VPC tại Region Sydney.<br>  + Thêm ba Subnets thuộc ba Availability Zones <code>ap-southeast-2a</code>, <code>ap-southeast-2b</code> và <code>ap-southeast-2c</code>.<br>  + Kiểm tra Subnet Group sau khi tạo để chuẩn bị triển khai Cluster trên nhiều Availability Zones.<br>- <strong>Thực hành tạo Cluster Mode Disabled:</strong><br>  + Tạo Cluster <code>fcj-cluster-disabled</code> sử dụng engine Valkey 9.1 và Node Type <code>cache.t4g.micro</code>.<br>  + Cấu hình một Primary Node và một Replica Node.<br>  + Bật Multi-AZ và Automatic Failover.<br>  + Sử dụng Subnet Group <code>fcj-subnet-group</code> và Security Group <code>FCJ-ElastiCache-SG</code>.<br>  + Bật mã hóa dữ liệu tại thời điểm lưu trữ và khi truyền tải (Encryption at Rest và Encryption in Transit/TLS).<br>  + Cấu hình SNS Topic để nhận thông báo sự kiện và CloudWatch Log Group để lưu trữ Slow Log.<br>  + Kiểm tra trạng thái Cluster và thông tin các Node sau khi triển khai.<br>- Tìm hiểu Cluster Mode Disabled với một Shard, trong đó Primary Node xử lý thao tác ghi và Replica Node hỗ trợ phục vụ đọc, đồng thời có thể được nâng cấp thành Primary khi xảy ra sự cố.</td>
+          <td style="text-align: left">11/12/2026</td>
+          <td style="text-align: left">11/12/2026</td>
+          <td style="text-align: left"><a href="https://000061.awsfcaj.com/">Amazon ElastiCache for Valkey</a></td>
+      </tr>
+  </tbody>
+</table>
+<h3 id="kết-quả-đạt-được-trong-tuần-11">Kết quả đạt được trong tuần 11:</h3>
+<ul>
+<li>
+<p>Nắm được tổng quan về Amazon DynamoDB và vai trò của dịch vụ trong việc xây dựng hệ thống cơ sở dữ liệu NoSQL trên AWS.</p>
+</li>
+<li>
+<p>Hiểu được ba thành phần dữ liệu cốt lõi của DynamoDB:</p>
+<ul>
+<li><strong>Table:</strong> Nơi lưu trữ tập hợp các Item.</li>
+<li><strong>Item:</strong> Đơn vị dữ liệu hoặc một bản ghi trong bảng.</li>
+<li><strong>Attribute:</strong> Các thuộc tính mô tả đặc điểm và giá trị của từng Item.</li>
+</ul>
+</li>
+<li>
+<p>Hiểu được cách thiết kế Primary Key trong DynamoDB:</p>
+<ul>
+<li><strong>Partition Key:</strong> Xác định cách phân vùng dữ liệu và là thành phần khóa chính bắt buộc.</li>
+<li><strong>Composite Primary Key:</strong> Kết hợp Partition Key và Sort Key, cho phép lưu trữ nhiều Item có cùng Partition Key nhưng khác Sort Key.</li>
+<li>Nhận thức được tầm quan trọng của việc lựa chọn khóa chính phù hợp với các mẫu truy vấn của ứng dụng.</li>
+</ul>
+</li>
+<li>
+<p>Nắm được vai trò của Secondary Index trong việc hỗ trợ truy vấn dữ liệu theo những thuộc tính khác với Primary Key ban đầu, bao gồm Global Secondary Index (GSI) và Local Secondary Index (LSI).</p>
+</li>
+<li>
+<p>Hiểu được các nhóm kiểu dữ liệu được DynamoDB hỗ trợ:</p>
+<ul>
+<li><strong>Scalar Types:</strong> Number, String, Binary, Boolean và Null.</li>
+<li><strong>Document Types:</strong> List và Map.</li>
+<li><strong>Set Types:</strong> String Set, Number Set và Binary Set.</li>
+</ul>
+</li>
+<li>
+<p>Phân biệt được hai hình thức Read Consistency của DynamoDB:</p>
+<ul>
+<li><strong>Eventually Consistent Reads:</strong> Có thể trả về dữ liệu chưa phản ánh ngay thao tác ghi mới nhất, nhưng thường đáp ứng nhu cầu đọc với độ trễ và mức tiêu thụ năng lực thấp hơn.</li>
+<li><strong>Strongly Consistent Reads:</strong> Trả về dữ liệu mới nhất sau những thao tác ghi thành công trước đó, tuy nhiên có thể có độ trễ cao hơn và tiêu thụ gấp đôi Read Capacity so với Eventually Consistent Reads.</li>
+<li>Hiểu rằng Global Secondary Index không hỗ trợ Strongly Consistent Reads.</li>
+</ul>
+</li>
+<li>
+<p>Nắm được hai chế độ Read/Write Capacity của DynamoDB:</p>
+<ul>
+<li><strong>On-Demand Mode:</strong> Tự động đáp ứng sự thay đổi của lưu lượng đọc và ghi, không cần lập kế hoạch dung lượng trước và tính phí dựa trên số lượng yêu cầu thực tế.</li>
+<li><strong>Provisioned Mode:</strong> Cho phép xác định số lượng yêu cầu đọc và ghi mỗi giây, phù hợp với tải có thể dự đoán và có thể kết hợp Auto Scaling để điều chỉnh dung lượng.</li>
+</ul>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành tạo DynamoDB Table thông qua AWS Management Console, cụ thể:</p>
+<ul>
+<li>Tạo bảng <code>Music</code>.</li>
+<li>Thiết lập Partition Key là <code>Artist</code>.</li>
+<li>Thiết lập Sort Key là <code>SongTitle</code>.</li>
+<li>Tạo các Attribute bổ sung như <code>AlbumTitle</code> và <code>Awards</code>.</li>
+<li>Kiểm tra cấu hình và trạng thái bảng sau khi tạo.</li>
+</ul>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành ghi dữ liệu vào bảng Music, bao gồm:</p>
+<ul>
+<li>Tạo Item có Artist là <code>No One You Know</code> và SongTitle là <code>Call Me Today</code>.</li>
+<li>Tạo Item có Artist là <code>Acme Band</code> và SongTitle là <code>Happy Day</code>.</li>
+<li>Tạo thêm Item có cùng Artist <code>Acme Band</code> nhưng SongTitle khác là <code>PartiQL Rocks</code>.</li>
+<li>Hiểu được cách sử dụng Composite Primary Key để cho phép nhiều bản ghi có cùng Partition Key.</li>
+</ul>
+</li>
+<li>
+<p>Nắm được quy trình quản lý dữ liệu trên DynamoDB Console:</p>
+<ul>
+<li>Sử dụng Explore items để xem dữ liệu trong bảng.</li>
+<li>Tạo và ghi mới Item.</li>
+<li>Đọc dữ liệu dựa trên Primary Key.</li>
+<li>Cập nhật Attribute của Item.</li>
+<li>Truy vấn dữ liệu theo khóa chính.</li>
+<li>Kiểm tra kết quả sau mỗi thao tác.</li>
+</ul>
+</li>
+<li>
+<p>Có kinh nghiệm tạo Global Secondary Index có tên <code>AlbumTitle-index</code>, sử dụng <code>AlbumTitle</code> làm Partition Key, qua đó hiểu được cách hỗ trợ truy vấn dữ liệu theo nhiều thuộc tính khác nhau.</p>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành sử dụng AWS CloudShell để quản lý DynamoDB thông qua AWS CLI, bao gồm:</p>
+<ul>
+<li>Tạo Table bằng lệnh <code>create-table</code>.</li>
+<li>Thêm Item bằng lệnh <code>put-item</code>.</li>
+<li>Đọc Item bằng lệnh <code>get-item</code>.</li>
+<li>Cập nhật Item bằng lệnh <code>update-item</code>.</li>
+<li>Truy vấn dữ liệu bằng lệnh <code>query</code>.</li>
+<li>Tạo Global Secondary Index bằng lệnh <code>update-table</code>.</li>
+<li>Truy vấn Index bằng cách sử dụng tham số <code>--index-name</code>.</li>
+</ul>
+</li>
+<li>
+<p>Hiểu được cách tạo và truy vấn GSI thông qua AWS CLI, cụ thể:</p>
+<ul>
+<li>Tạo Index <code>AlbumTitle-index</code>.</li>
+<li>Thiết lập <code>AlbumTitle</code> làm Partition Key.</li>
+<li>Sử dụng Projection Type <code>ALL</code>.</li>
+<li>Sử dụng <code>aws dynamodb query</code> để tìm các Item có AlbumTitle tương ứng, chẳng hạn <code>Somewhat Famous</code>.</li>
+</ul>
+</li>
+<li>
+<p>Nắm được cách cấu hình AWS CLI và tích hợp với AWS SDK for Python thông qua các thông tin xác thực và AWS Region tương ứng.</p>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành sử dụng boto3 để quản lý Amazon DynamoDB bằng Python, bao gồm:</p>
+<ul>
+<li>Khởi tạo DynamoDB Resource trong Python.</li>
+<li>Tạo bảng Movies với Partition Key <code>year</code> và Sort Key <code>title</code>.</li>
+<li>Sử dụng các phương thức của boto3 để thực hiện các thao tác dữ liệu.</li>
+<li>Tạo và tổ chức mã nguồn Python thành các tệp riêng biệt theo từng chức năng.</li>
+</ul>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành các thao tác CRUD trên bảng Movies:</p>
+<ul>
+<li><strong>Create:</strong> Sử dụng <code>put_item()</code> để ghi dữ liệu phim vào bảng.</li>
+<li><strong>Read:</strong> Sử dụng <code>get_item()</code> để truy xuất một bản ghi theo <code>year</code> và <code>title</code>.</li>
+<li><strong>Update:</strong> Sử dụng <code>update_item()</code> để cập nhật thông tin phim và các thuộc tính liên quan.</li>
+<li><strong>Delete:</strong> Sử dụng <code>delete_item()</code> để xóa một bản ghi theo Primary Key.</li>
+</ul>
+</li>
+<li>
+<p>Hiểu được cách xử lý dữ liệu có cấu trúc lồng nhau trong DynamoDB, chẳng hạn nhóm các thuộc tính phim trong Attribute <code>info</code> với những trường như <code>plot</code>, <code>rating</code> và các thông tin khác.</p>
+</li>
+<li>
+<p>Có kinh nghiệm xử lý dữ liệu số thực thông qua kiểu Decimal khi làm việc với DynamoDB bằng boto3 nhằm bảo đảm khả năng tương thích kiểu dữ liệu.</p>
+</li>
+<li>
+<p>Có kinh nghiệm tải dữ liệu mẫu vào DynamoDB thông qua Python SDK:</p>
+<ul>
+<li>Tải và giải nén tệp <code>moviedata.json</code>.</li>
+<li>Viết chương trình <code>MoviesLoadData.py</code> để đọc dữ liệu JSON.</li>
+<li>Sử dụng <code>put_item()</code> để lưu các bản ghi vào bảng Movies.</li>
+<li>Kiểm tra dữ liệu sau quá trình tải.</li>
+</ul>
+</li>
+<li>
+<p>Nắm được cách sử dụng Query để truy xuất dữ liệu có điều kiện thông qua Partition Key, cụ thể là truy vấn các bộ phim được phát hành trong năm 1985 bằng phương thức <code>query()</code> và <code>KeyConditionExpression</code>.</p>
+</li>
+<li>
+<p>Hiểu được cách sử dụng Scan để đọc dữ liệu trên toàn bộ bảng và áp dụng <code>FilterExpression</code> nhằm lọc các Item phù hợp với điều kiện, chẳng hạn các bộ phim phát hành trong thập niên 1950.</p>
+</li>
+<li>
+<p>Phân biệt được Query và Scan:</p>
+<ul>
+<li><strong>Query:</strong> Truy xuất dữ liệu dựa trên giá trị Partition Key và các điều kiện liên quan, phù hợp với các mẫu truy vấn được thiết kế trước.</li>
+<li><strong>Scan:</strong> Quét toàn bộ bảng để đọc dữ liệu trước khi áp dụng điều kiện lọc, có thể tiêu thụ nhiều tài nguyên hơn khi bảng có nhiều Item.</li>
+</ul>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành dọn dẹp dữ liệu và bảng DynamoDB sau khi hoàn thành bài học, bao gồm xóa bảng Music thông qua Console hoặc CloudShell và xóa bảng Movies bằng Python SDK.</p>
+</li>
+<li>
+<p>Nắm được tổng quan về Amazon ElastiCache for Valkey và vai trò của dịch vụ trong việc lưu trữ dữ liệu trên bộ nhớ nhằm giảm độ trễ truy cập và cải thiện hiệu suất ứng dụng.</p>
+</li>
+<li>
+<p>Hiểu được Valkey là engine mã nguồn mở tương thích với giao thức Redis OSS, đồng thời có thể sử dụng thư viện redis-py để kết nối và thao tác với dữ liệu.</p>
+</li>
+<li>
+<p>Phân biệt được Node-based Cluster và Serverless Cache:</p>
+<ul>
+<li><strong>Node-based Cluster:</strong> Cho phép tùy chỉnh Node Type, Shard và Replica, phù hợp với môi trường có tải tương đối ổn định và cần kiểm soát cấu hình chi tiết.</li>
+<li><strong>Serverless Cache:</strong> Tự động mở rộng theo lượng dữ liệu và số lượng yêu cầu, không cần quản lý trực tiếp Node Type, Shard hoặc Replica.</li>
+</ul>
+</li>
+<li>
+<p>Hiểu được vai trò của các thành phần trong kiến trúc ElastiCache:</p>
+<ul>
+<li>Security Groups kiểm soát kết nối mạng đến Cluster.</li>
+<li>IAM Role cấp quyền cho EC2 Client sử dụng AWS Systems Manager và gọi ElastiCache API.</li>
+<li>EC2 Client cung cấp môi trường thực thi <code>valkey-cli</code>, AWS CLI và các Python Scripts.</li>
+<li>Subnet Group xác định các Subnets được ElastiCache sử dụng để triển khai các Node.</li>
+<li>SNS Topic nhận thông báo về các sự kiện liên quan đến Cluster.</li>
+<li>CloudWatch Log Group lưu trữ Slow Log để phục vụ quá trình theo dõi và phân tích.</li>
+</ul>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành tạo Security Groups cho EC2 Client và ElastiCache Cluster, cấu hình cho phép kết nối từ Client Security Group đến Cluster qua TCP Port 6379–6380.</p>
+</li>
+<li>
+<p>Có kinh nghiệm tạo IAM Role <code>FCJ-ElastiCacheClientRole</code> và gắn các IAM Policies theo hướng dẫn workshop, bao gồm:</p>
+<ul>
+<li><code>AmazonSSMManagedInstanceCore</code>.</li>
+<li><code>AmazonElastiCacheFullAccess</code>.</li>
+</ul>
+</li>
+<li>
+<p>Có kinh nghiệm triển khai EC2 Client <code>FCJ-ElastiCache-Client</code> sử dụng Amazon Linux 2023, kết nối bằng AWS Systems Manager Session Manager và chuẩn bị môi trường với <code>valkey-cli</code>, Python 3.12, boto3 và redis-py.</p>
+</li>
+<li>
+<p>Có kinh nghiệm tạo SNS Topic <code>FCJ-ElastiCache-Events</code>, xác nhận Email Subscription và tạo CloudWatch Log Group <code>/elasticache/fcj-slow-log</code> phục vụ giám sát Cluster.</p>
+</li>
+<li>
+<p>Hiểu được vai trò của Subnet Group trong việc phân bổ các Node của ElastiCache giữa nhiều Availability Zones khi sử dụng Multi-AZ.</p>
+</li>
+<li>
+<p>Nắm được cách tạo Subnet Group <code>fcj-subnet-group</code> từ ba Subnets thuộc các Availability Zones của Region Sydney, qua đó chuẩn bị hạ tầng mạng cho Cluster và Serverless Cache.</p>
+</li>
+<li>
+<p>Hiểu được đặc điểm của Cluster Mode Disabled:</p>
+<ul>
+<li>Sử dụng một Shard với một Primary Node và một Replica Node theo cấu hình workshop.</li>
+<li>Primary Node xử lý thao tác ghi dữ liệu.</li>
+<li>Replica Node sao chép dữ liệu để hỗ trợ các thao tác đọc.</li>
+<li>Multi-AZ và Automatic Failover hỗ trợ tăng khả năng sẵn sàng khi Primary Node gặp sự cố.</li>
+<li>Dữ liệu được mã hóa khi lưu trữ và khi truyền tải thông qua TLS.</li>
+</ul>
+</li>
+<li>
+<p>Hiểu được đặc điểm của Cluster Mode Enabled, trong đó dữ liệu được phân bổ trên nhiều Shards thông qua 16.384 Hash Slots, cho phép mở rộng khả năng lưu trữ và xử lý bằng cách bổ sung Shards.</p>
+</li>
+<li>
+<p>Có kiến thức về cấu hình Cluster Mode Enabled theo workshop:</p>
+<ul>
+<li>Tạo Cluster <code>fcj-cluster-enabled</code>.</li>
+<li>Sử dụng Valkey 9.1 và Node Type <code>cache.t4g.micro</code>.</li>
+<li>Cấu hình hai Shards.</li>
+<li>Mỗi Shard có một Primary Node và một Replica Node.</li>
+<li>Sử dụng Multi-AZ để hỗ trợ phân bổ tài nguyên trên nhiều Availability Zones.</li>
+</ul>
+</li>
+<li>
+<p>Có kinh nghiệm kiểm tra và cấu hình Security Group cho ElastiCache Cluster nhằm bảo đảm chỉ các nguồn kết nối được cho phép mới có thể truy cập các cổng dịch vụ tương ứng.</p>
+</li>
+<li>
+<p>Nắm được cách kết nối đến ElastiCache thông qua Endpoint dạng DNS Name thay vì sử dụng địa chỉ IP trực tiếp, do địa chỉ IP của Node có thể thay đổi khi xảy ra Failover hoặc thay thế Node.</p>
+</li>
+<li>
+<p>Có kinh nghiệm sử dụng AWS CLI để truy xuất Primary Endpoint và Configuration Endpoint của các Cluster, phục vụ quá trình kết nối từ EC2 Client.</p>
+</li>
+<li>
+<p>Hiểu được sự khác biệt giữa Cluster Mode Disabled và Cluster Mode Enabled trong cách phân bổ dữ liệu, quản lý Shard và lựa chọn Endpoint kết nối.</p>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành tạo Serverless Cache <code>fcj-serverless</code>, sử dụng Valkey và cấu hình kết nối thông qua Default VPC cùng ba Subnets thuộc các Availability Zones của Region Sydney.</p>
+</li>
+<li>
+<p>Hiểu được đặc điểm của ElastiCache Serverless:</p>
+<ul>
+<li>Tự động mở rộng theo dữ liệu và lưu lượng yêu cầu.</li>
+<li>Hoạt động trên nhiều Availability Zones.</li>
+<li>Sử dụng TLS cho kết nối.</li>
+<li>Tính phí dựa trên dung lượng dữ liệu lưu trữ và ECPUs thay vì tính phí cố định theo từng Node.</li>
+</ul>
+</li>
+<li>
+<p>Nắm được cách sử dụng Amazon SNS để nhận các thông báo sự kiện của ElastiCache, bao gồm quá trình tạo Cluster, Failover và các sự kiện bảo trì.</p>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành kiểm tra Automatic Failover bằng cách kích hoạt Failover trên Primary Node của Cluster <code>fcj-cluster-disabled</code>, theo dõi quá trình Replica Node được nâng cấp thành Primary và kiểm tra email thông báo từ SNS Topic <code>FCJ-ElastiCache-Events</code>.</p>
+</li>
+<li>
+<p>Hiểu được vai trò của Slow Log trong việc theo dõi các lệnh có thời gian thực thi kéo dài, hỗ trợ phân tích hiệu suất và phát hiện những thao tác có khả năng ảnh hưởng đến thời gian phản hồi của hệ thống.</p>
+</li>
+<li>
+<p>Hiểu được vai trò của Role-Based Access Control (RBAC) trong quản lý quyền truy cập ElastiCache, cho phép tạo User, xác định Access String và nhóm các User vào User Group để gắn với Cluster.</p>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành sử dụng boto3 để tạo User và User Group:</p>
+<ul>
+<li>Tạo User Group <code>fcj-user-group</code>.</li>
+<li>Tạo User <code>fcj-default-user</code> và <code>fcj-app-user</code>.</li>
+<li>Thiết lập Access String cho từng User theo yêu cầu của workshop.</li>
+<li>Theo dõi trạng thái User Group cho đến khi chuyển sang Active.</li>
+<li>Hiểu được cách sử dụng User Group để quản lý quyền truy cập của ứng dụng đến ElastiCache.</li>
+</ul>
+</li>
+<li>
+<p>Có kinh nghiệm tạo Cluster <code>fcj-cluster-rbac</code> bằng boto3, tích hợp User Group đã tạo và bật mã hóa dữ liệu trong quá trình truyền tải cũng như khi lưu trữ.</p>
+</li>
+<li>
+<p>Hiểu được cách kiểm tra RBAC thông qua <code>valkey-cli</code>, bao gồm:</p>
+<ul>
+<li>Kiểm tra kết nối khi chưa xác thực.</li>
+<li>Sử dụng thông tin User <code>fcj-app-user</code> để xác thực.</li>
+<li>Sử dụng lệnh <code>ACL WHOAMI</code> nhằm xác định User đang sử dụng cho phiên kết nối.</li>
+</ul>
+</li>
+<li>
+<p>Có kinh nghiệm sử dụng boto3 và redis-py để kết nối đến ElastiCache Cluster thông qua TLS và thực hiện các thao tác đọc/ghi dữ liệu với Valkey.</p>
+</li>
+<li>
+<p>Có kinh nghiệm thực hành bốn nhóm dữ liệu và chức năng phổ biến của Valkey:</p>
+<ul>
+<li><strong>Strings:</strong> Ghi và đọc dữ liệu bằng <code>SET</code> và <code>GET</code>, thiết lập thời gian hết hạn bằng TTL, kiểm tra thời gian còn lại bằng <code>TTL</code> và cập nhật bộ đếm bằng <code>INCR</code>.</li>
+<li><strong>Hashes:</strong> Lưu trữ nhiều cặp Field–Value trong cùng một Key, sử dụng <code>HSET</code>, <code>HGETALL</code>, <code>HGET</code> và <code>HKEYS</code> để ghi, đọc và cập nhật dữ liệu.</li>
+<li><strong>Publish/Subscribe:</strong> Thực hành mô hình Publisher gửi thông điệp đến Channel và Subscriber nhận thông điệp theo thời gian thực, đồng thời hiểu rằng thông điệp Pub/Sub không được lưu trữ để các Subscriber truy xuất lại sau khi kết nối muộn.</li>
+<li><strong>Streams:</strong> Ghi dữ liệu theo dạng luồng sự kiện, tạo Consumer Group và nhiều Worker để xử lý thông điệp, sử dụng <code>XACK</code> để xác nhận các bản ghi đã xử lý.</li>
+</ul>
+</li>
+<li>
+<p>Phân biệt được Pub/Sub và Streams, trong đó Pub/Sub phù hợp với mô hình truyền thông điệp tức thời, còn Streams lưu trữ các thông điệp để phục vụ xử lý sau và hỗ trợ Consumer Groups.</p>
+</li>
+<li>
+<p>Nhận thức được tầm quan trọng của việc bảo mật thông tin xác thực và quyền truy cập vào ElastiCache, đặc biệt là không lưu mật khẩu trực tiếp trong mã nguồn của ứng dụng thực tế; nên sử dụng AWS Secrets Manager hoặc cơ chế xác thực phù hợp.</p>
+</li>
+<li>
+<p>Có kiến thức và kinh nghiệm thực hành dọn dẹp tài nguyên ElastiCache sau khi hoàn thành workshop, bao gồm:</p>
+<ul>
+<li>Xóa các Replication Groups <code>fcj-cluster-disabled</code>, <code>fcj-cluster-enabled</code> và <code>fcj-cluster-rbac</code>.</li>
+<li>Xóa Serverless Cache <code>fcj-serverless</code>.</li>
+<li>Xóa User Group <code>fcj-user-group</code> và các User liên quan.</li>
+<li>Xóa Subnet Group <code>fcj-subnet-group</code>.</li>
+<li>Terminate EC2 Client <code>FCJ-ElastiCache-Client</code>.</li>
+<li>Xóa Security Groups theo đúng thứ tự phụ thuộc giữa các nhóm.</li>
+<li>Xóa IAM Role <code>FCJ-ElastiCacheClientRole</code>.</li>
+<li>Xóa SNS Topic <code>FCJ-ElastiCache-Events</code>, Email Subscription liên quan và CloudWatch Log Group <code>/elasticache/fcj-slow-log</code>.</li>
+</ul>
+</li>
+<li>
+<p>Nhận thức được tầm quan trọng của việc kiểm soát chi phí đối với ElastiCache, đặc biệt là các Node-based Cluster, Serverless Cache và EC2 Client cần được xóa hoặc dừng đúng thời điểm sau khi hoàn thành thực hành.</p>
+</li>
+</ul>
+
+
+
+
+
+<footer class=" footline" >
+	
+</footer>
+
+        
+        </div>
+        
+
+      </div>
+
+    <div id="navigation">
+        
+        
+
+        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+
+        
+
+
+	 
+	 
+		
+			<a class="nav nav-prev" href="/vi/1-worklog/1.10-week10/" title="Worklog Tuần 10"> <i class="fa fa-chevron-left"></i></a>
+		
+		
+			<a class="nav nav-next" href="/vi/2-proposal/" title="Bản đề xuất" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
+		
+	
+    </div>
+
+    </section>
+
+    <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
+      <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
+    </div>
+    <script src="/js/clipboard.min.js?1796808592"></script>
+    <script src="/js/perfect-scrollbar.min.js?1796808592"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1796808592"></script>
+    <script src="/js/jquery.sticky.js?1796808592"></script>
+    <script src="/js/featherlight.min.js?1796808592"></script>
+    <script src="/js/highlight.pack.js?1796808592"></script>
+    <script>hljs.initHighlightingOnLoad();</script>
+    <script src="/js/modernizr.custom-3.6.0.js?1796808592"></script>
+    <script src="/js/learn.js?1796808592"></script>
+    <script src="/js/hugo-learn.js?1796808592"></script>
+    
+        
+            <script src="/mermaid/mermaid.js?1796808592"></script>
+        
+        <script>
+            mermaid.initialize({ startOnLoad: true });
+        </script>
+    
+    <script>
+  (function (i, s, o, g, r, a, m) {
+    i["GoogleAnalyticsObject"] = r;
+    ((i[r] =
+      i[r] ||
+      function () {
+        (i[r].q = i[r].q || []).push(arguments);
+      }),
+      (i[r].l = 1 * new Date()));
+    ((a = s.createElement(o)), (m = s.getElementsByTagName(o)[0]));
+    a.async = 1;
+    a.src = g;
+    m.parentNode.insertBefore(a, m);
+  })(
+    window,
+    document,
+    "script",
+    "https://www.google-analytics.com/analytics.js",
+    "ga",
+  );
+
+  ga("create", "UA-158079754-2", "auto");
+  ga("send", "pageview");
+</script>
+  </body>
+</html>
