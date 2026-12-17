@@ -6,14 +6,6 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
----
-title: "Week 1 Worklog"
-date: 2026-10-01
-weight: 1
-chapter: false
-pre: " <b> 1.1. </b> "
----
-
 ### Week 1 Objectives:
 
 - Learn about the AWS Free Tier 2025 program, including its major changes, account plans, promotional credits, eligibility requirements, and account protection policies.

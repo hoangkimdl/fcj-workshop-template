@@ -6,14 +6,6 @@ chapter: false
 pre: " <b> 1.1. </b> "
 ---
 
----
-title: "Worklog Tuần 1"
-date: 2026-10-01
-weight: 1
-chapter: false
-pre: " <b> 1.1. </b> "
----
-
 ### Mục tiêu tuần 1:
 
 - Tìm hiểu chương trình AWS Free Tier 2025, bao gồm những thay đổi quan trọng, các gói tài khoản, tín dụng khuyến mãi, điều kiện áp dụng và chính sách bảo vệ tài khoản.
