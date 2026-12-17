@@ -1,22 +1,24 @@
 ---
-title: "Blogs Posted"
+title: "Published Blog Articles"
 date: 2024-01-01
 weight: 3
 chapter: false
 pre: " <b> 3. </b> "
 ---
 
-{{% notice warning %}}
-⚠️ **Note:** The information below is for reference purposes only. Please **do not copy verbatim** for your own report, including this warning.
-{{% /notice %}}
+The following section lists and introduces three blog articles published in the [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj):
 
-This section will list and introduce the blogs you have posted to [AWS Study Group](https://www.facebook.com/groups/awsstudygroupfcj). For example:
+### [Blog 1 - Amazon Polly Bidirectional Streaming: Accelerating Speech Synthesis for Conversational AI Applications](3.1-Blog1/)
 
-###  [Blog 1 - SESSION POLICIES IN AMAZON EKS POD IDENTITY](3.1-Blog1/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+This article introduces `StartSpeechSynthesisStream` in Amazon Polly, which allows applications to send text generated incrementally by a Large Language Model (LLM) while simultaneously receiving audio chunks through the same bidirectional HTTP/2 session. It also presents the architecture and processing workflow, compares this approach with the `SynthesizeSpeech` API, and analyzes benchmark results under AWS's experimental configuration, along with important implementation limitations to consider.
+Evidence: 
 
-###  [Blog 2 - ...](3.2-Blog2/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+### [Blog 2 - AWS Cost Control and Optimization Strategies with Budget Controls for AWS](3.2-Blog2/)
 
-###  [Blog 3 - ...](3.3-Blog3/)
-This blog introduces the newly added session policies feature in Amazon EKS Pod Identity, which allows you to narrow IAM permissions flexibly and precisely for each pod without needing to create multiple separate IAM roles. This is an important step forward that helps apply the principle of least privilege more effectively in large-scale Kubernetes environments.
+This article examines how Budget Controls for AWS combines AWS Budgets, AWS Config, and automation services to send notifications or take actions on resources based on the `BudgetControlAction` tag. With default thresholds of 80% and 90%, the solution can send alerts and then trigger the `Inform`, `Stop`, or `Terminate` workflows. The article also demonstrates the deployment process, testing on Amazon EC2, and discusses the supported resource scope, budget update delays, and operational costs.
+Evidence:
+
+### [Blog 3 - Multi-Region Order Processing on AWS: Designing a DNS-Based Failover Mechanism for Event-Driven Applications](3.3-Blog3/)
+
+This article describes an Active-Passive multi-region order processing architecture in which Route 53 monitors endpoint health and directs new DNS queries to the Secondary Region when the Primary Region experiences a failure. Each Region operates its own API Gateway, EventBridge, SQS, and Lambda workflow, while DynamoDB Global Tables replicate data across Regions. The article also analyzes failover and failback procedures, message processing, duplicate order handling, and limitations related to DNS behavior, data consistency, RTO/RPO, and operational costs.
+Evidence: 
