@@ -12,22 +12,22 @@
     <title>Bản đề xuất :: Báo cáo thực tập</title>
 
     
-    <link href="/css/nucleus.css?1797478488" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1797478488" rel="stylesheet">
-    <link href="/css/hybrid.css?1797478488" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1797478488" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1797478488" rel="stylesheet">
-    <link href="/css/auto-complete.css?1797478488" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1797478488" rel="stylesheet">
-    <link href="/css/theme.css?1797478488" rel="stylesheet">
-    <link href="/css/tabs.css?1797478488" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1797478488" rel="stylesheet">
+    <link href="/css/nucleus.css?1797576797" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1797576797" rel="stylesheet">
+    <link href="/css/hybrid.css?1797576797" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1797576797" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1797576797" rel="stylesheet">
+    <link href="/css/auto-complete.css?1797576797" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1797576797" rel="stylesheet">
+    <link href="/css/theme.css?1797576797" rel="stylesheet">
+    <link href="/css/tabs.css?1797576797" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1797576797" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1797478488" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1797576797" rel="stylesheet">
     
-    <link href="/css/vietnamese-font.css?1797478488" rel="stylesheet"><link href="/css/table-borders.css?1797478488" rel="stylesheet">
+    <link href="/css/vietnamese-font.css?1797576797" rel="stylesheet"><link href="/css/table-borders.css?1797576797" rel="stylesheet">
 
-    <script src="/js/jquery-3.3.1.min.js?1797478488"></script>
+    <script src="/js/jquery-3.3.1.min.js?1797576797"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1797478488"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1797478488"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1797576797"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1797576797"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/\/vi";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1797478488"></script>
+<script type="text/javascript" src="/js/search.js?1797576797"></script>
 
     
   </div>
@@ -957,7 +957,7 @@
     <br>
     <b> Last Updated </b> <br>
     <i>
-        <font color=orange>17-12-2026</font>
+        <font color=orange>18-12-2026</font>
     </i>
 </left>
 <left>
@@ -1017,15 +1017,15 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li><a href="#giải-pháp-aws-serverless-hợp-nhất-cho-giám-sát-thời-tiết-thời-gian-thực">Giải pháp AWS Serverless hợp nhất cho giám sát thời tiết thời gian thực</a>
+    <li><a href="#ứng-dụng-serverless-điều-phối-checklist-nghỉ-việc-và-theo-dõi-tuân-thủ">Ứng dụng serverless điều phối checklist nghỉ việc và theo dõi tuân thủ</a>
       <ul>
-        <li><a href="#1-tóm-tắt-điều-hành">1. Tóm tắt điều hành</a></li>
-        <li><a href="#2-tuyên-bố-vấn-đề">2. Tuyên bố vấn đề</a></li>
+        <li><a href="#1-tóm-tắt-workshop">1. Tóm tắt workshop</a></li>
+        <li><a href="#2-vấn-đề-và-giải-pháp">2. Vấn đề và giải pháp</a></li>
         <li><a href="#3-kiến-trúc-giải-pháp">3. Kiến trúc giải pháp</a></li>
-        <li><a href="#4-triển-khai-kỹ-thuật">4. Triển khai kỹ thuật</a></li>
-        <li><a href="#5-lộ-trình--mốc-triển-khai">5. Lộ trình &amp; Mốc triển khai</a></li>
+        <li><a href="#4-nội-dung-và-triển-khai-workshop">4. Nội dung và triển khai workshop</a></li>
+        <li><a href="#5-lộ-trình-và-mốc-hoàn-thành">5. Lộ trình và mốc hoàn thành</a></li>
         <li><a href="#6-ước-tính-ngân-sách">6. Ước tính ngân sách</a></li>
-        <li><a href="#7-đánh-giá-rủi-ro">7. Đánh giá rủi ro</a></li>
+        <li><a href="#7-rủi-ro-và-biện-pháp-giảm-thiểu">7. Rủi ro và biện pháp giảm thiểu</a></li>
         <li><a href="#8-kết-quả-kỳ-vọng">8. Kết quả kỳ vọng</a></li>
       </ul>
     </li>
@@ -1054,105 +1054,83 @@
 
 
 
-	<h1 id="iot-weather-platform-for-lab-research">IoT Weather Platform for Lab Research</h1>
-<h2 id="giải-pháp-aws-serverless-hợp-nhất-cho-giám-sát-thời-tiết-thời-gian-thực">Giải pháp AWS Serverless hợp nhất cho giám sát thời tiết thời gian thực</h2>
-<h3 id="1-tóm-tắt-điều-hành">1. Tóm tắt điều hành</h3>
-<p>IoT Weather Platform được thiết kế dành cho nhóm <em>ITea Lab</em> tại TP. Hồ Chí Minh nhằm nâng cao khả năng thu thập và phân tích dữ liệu thời tiết. Nền tảng hỗ trợ tối đa 5 trạm thời tiết, có khả năng mở rộng lên 10–15 trạm, sử dụng thiết bị biên Raspberry Pi kết hợp cảm biến ESP32 để truyền dữ liệu qua MQTT. Nền tảng tận dụng các dịch vụ AWS Serverless để cung cấp giám sát thời gian thực, phân tích dự đoán và tiết kiệm chi phí, với quyền truy cập giới hạn cho 5 thành viên phòng lab thông qua Amazon Cognito.</p>
-<h3 id="2-tuyên-bố-vấn-đề">2. Tuyên bố vấn đề</h3>
-<p><em>Vấn đề hiện tại</em><br>
-Các trạm thời tiết hiện tại yêu cầu thu thập dữ liệu thủ công, khó quản lý khi có nhiều trạm. Không có hệ thống tập trung cho dữ liệu hoặc phân tích thời gian thực, và các nền tảng bên thứ ba thường tốn kém và quá phức tạp.</p>
-<p><em>Giải pháp</em><br>
-Nền tảng sử dụng AWS IoT Core để tiếp nhận dữ liệu MQTT, AWS Lambda và API Gateway để xử lý, Amazon S3 để lưu trữ (bao gồm data lake), và AWS Glue Crawlers cùng các tác vụ ETL để trích xuất, chuyển đổi, tải dữ liệu từ S3 data lake sang một S3 bucket khác để phân tích. AWS Amplify với Next.js cung cấp giao diện web, và Amazon Cognito đảm bảo quyền truy cập an toàn. Tương tự như Thingsboard và CoreIoT, người dùng có thể đăng ký thiết bị mới và quản lý kết nối, nhưng nền tảng này hoạt động ở quy mô nhỏ hơn và phục vụ mục đích sử dụng nội bộ. Các tính năng chính bao gồm bảng điều khiển thời gian thực, phân tích xu hướng và chi phí vận hành thấp.</p>
-<p><em>Lợi ích và hoàn vốn đầu tư (ROI)</em><br>
-Giải pháp tạo nền tảng cơ bản để các thành viên phòng lab phát triển một nền tảng IoT lớn hơn, đồng thời cung cấp nguồn dữ liệu cho những người nghiên cứu AI phục vụ huấn luyện mô hình hoặc phân tích. Nền tảng giảm bớt báo cáo thủ công cho từng trạm thông qua hệ thống tập trung, đơn giản hóa quản lý và bảo trì, đồng thời cải thiện độ tin cậy dữ liệu. Chi phí hàng tháng ước tính 0,66 USD (theo AWS Pricing Calculator), tổng cộng 7,92 USD cho 12 tháng. Tất cả thiết bị IoT đã được trang bị từ hệ thống trạm thời tiết hiện tại, không phát sinh chi phí phát triển thêm. Thời gian hoàn vốn 6–12 tháng nhờ tiết kiệm đáng kể thời gian thao tác thủ công.</p>
+	<h1 id="offboarding-gatekeeper-lite">Offboarding Gatekeeper Lite</h1>
+<h2 id="ứng-dụng-serverless-điều-phối-checklist-nghỉ-việc-và-theo-dõi-tuân-thủ">Ứng dụng serverless điều phối checklist nghỉ việc và theo dõi tuân thủ</h2>
+<h3 id="1-tóm-tắt-workshop">1. Tóm tắt workshop</h3>
+<p>Workshop giới thiệu Offboarding Gatekeeper Lite, ứng dụng nội bộ hỗ trợ HR, IT và Finance phối hợp thực hiện checklist khi một nhân viên nghỉ việc. Người tham dự sẽ theo dõi luồng tạo hồ sơ nghỉ việc, giao việc theo vai trò, cập nhật trạng thái, ghi nhận lịch sử và nhắc các nhiệm vụ gần đến hạn hoặc quá hạn.</p>
+<p>Nội dung bám theo mã nguồn trong đồ án: API Python chạy trên AWS Lambda, Amazon API Gateway và Amazon DynamoDB; Amazon Cognito xác thực và phân nhóm người dùng; một Lambda worker được gọi theo lịch EventBridge Scheduler để kiểm tra hạn và gửi thông báo qua Amazon SNS. Giao diện dùng React/Vite và thư viện AWS Amplify. Mẫu checklist hiện có gồm 8 nhiệm vụ cho HR, IT và Finance.</p>
+<p>Phạm vi cần trình bày chính xác: ứng dụng ghi nhận và điều phối công việc. Dù checklist có các việc như vô hiệu hóa tài khoản hay thu hồi quyền, ứng dụng không tự thực hiện những thao tác đó. Repo hiện là bản nháp tài liệu và mã nguồn; kết quả triển khai AWS, sơ đồ kiến trúc do sinh viên tự vẽ, video demo và chi phí thực tế cần được bổ sung bằng bằng chứng thật.</p>
+<h3 id="2-vấn-đề-và-giải-pháp">2. Vấn đề và giải pháp</h3>
+<p><em>Vấn đề</em><br>
+Quy trình nghỉ việc thường liên quan nhiều bộ phận và nhiều đầu việc có hạn hoàn thành khác nhau. Khi theo dõi bằng trao đổi rời rạc hoặc bảng tính, HR khó nắm tình trạng tổng thể; IT và Finance khó biết việc nào thuộc trách nhiệm của mình; lịch sử xử lý và lý do bỏ qua nhiệm vụ cũng khó được tập trung.</p>
+<p><em>Giải pháp trong đồ án</em><br>
+HR tạo hồ sơ nghỉ việc. Hệ thống tạo các nhiệm vụ theo checklist, gán mỗi nhiệm vụ cho HR, IT hoặc Finance và lưu thời hạn. Thành viên có đúng vai trò có thể hoàn thành nhiệm vụ của mình; HR xem toàn bộ hồ sơ và có thể miễn trừ một nhiệm vụ đang mở kèm lý do. Các thay đổi trạng thái được ghi vào bản ghi audit. Worker định kỳ tìm nhiệm vụ đến hạn hoặc quá hạn và phát thông báo qua SNS.</p>
+<p><em>Giá trị kỳ vọng</em><br>
+Một nơi tập trung để theo dõi tiến độ, quyền xử lý theo vai trò, dấu vết thay đổi và nhắc hạn giúp các nhóm phối hợp nhất quán hơn. Workshop không đưa ra con số tiết kiệm thời gian, ROI hoặc chi phí đã xác nhận vì repo chưa có số liệu triển khai thực tế.</p>
 <h3 id="3-kiến-trúc-giải-pháp">3. Kiến trúc giải pháp</h3>
-<p>Nền tảng áp dụng kiến trúc AWS Serverless để quản lý dữ liệu từ 5 trạm dựa trên Raspberry Pi, có thể mở rộng lên 15 trạm. Dữ liệu được tiếp nhận qua AWS IoT Core, lưu trữ trong S3 data lake và xử lý bởi AWS Glue Crawlers và ETL jobs để chuyển đổi và tải vào một S3 bucket khác cho mục đích phân tích. Lambda và API Gateway xử lý bổ sung, trong khi Amplify với Next.js cung cấp bảng điều khiển được bảo mật bởi Cognito.</p>
-<p><img alt="IoT Weather Station Architecture" src="/images/2-Proposal/edge_architecture.jpeg"></p>
-<p><img alt="IoT Weather Platform Architecture" src="/images/2-Proposal/platform_architecture.jpeg"></p>
-<p><em>Dịch vụ AWS sử dụng</em></p>
+<p>Ứng dụng được chia thành giao diện web, API nghiệp vụ và worker nhắc hạn. Dữ liệu nhân viên trong demo phải là dữ liệu giả.</p>
+<p><em>Dịch vụ và thành phần</em></p>
 <ul>
-<li><em>AWS IoT Core</em>: Tiếp nhận dữ liệu MQTT từ 5 trạm, mở rộng lên 15.</li>
-<li><em>AWS Lambda</em>: Xử lý dữ liệu và kích hoạt Glue jobs (2 hàm).</li>
-<li><em>Amazon API Gateway</em>: Giao tiếp với ứng dụng web.</li>
-<li><em>Amazon S3</em>: Lưu trữ dữ liệu thô (data lake) và dữ liệu đã xử lý (2 bucket).</li>
-<li><em>AWS Glue</em>: Crawlers lập chỉ mục dữ liệu, ETL jobs chuyển đổi và tải dữ liệu.</li>
-<li><em>AWS Amplify</em>: Lưu trữ giao diện web Next.js.</li>
-<li><em>Amazon Cognito</em>: Quản lý quyền truy cập cho người dùng phòng lab.</li>
+<li><em>Amazon Cognito</em>: xác thực người dùng và cung cấp nhóm <code>hr</code>, <code>it</code>, <code>finance</code> trong JWT.</li>
+<li><em>Amazon API Gateway HTTP API</em>: kiểm tra JWT bằng authorizer trước khi chuyển yêu cầu đến API.</li>
+<li><em>AWS Lambda (API)</em>: xử lý tạo, liệt kê và xem hồ sơ nghỉ việc; hoàn thành hoặc miễn trừ nhiệm vụ; kiểm tra quyền ở tầng nghiệp vụ.</li>
+<li><em>Amazon DynamoDB</em>: lưu hồ sơ, nhiệm vụ và audit trong một bảng; Global Secondary Index <code>OpenTasksDueIndex</code> hỗ trợ worker tìm nhiệm vụ đang mở theo hạn.</li>
+<li><em>Amazon EventBridge Scheduler</em>: gọi Lambda worker theo lịch một giờ. Trong template hiện tại, lịch ở trạng thái <code>DISABLED</code> mặc định.</li>
+<li><em>Amazon SNS</em>: nhận thông báo do worker phát. Kênh nhận thực tế cần được cấu hình subscription.</li>
+<li><em>CloudWatch Logs</em>: lưu log cho API và worker theo cấu hình template.</li>
+<li><em>React, Vite và AWS Amplify JS</em>: giao diện web và tích hợp xác thực. Hosting giao diện chưa được tạo trong <code>template.yaml</code>, nên cần triển khai/cấu hình riêng.</li>
+<li><em>AWS SAM/CloudFormation</em>: mô tả và triển khai các tài nguyên backend. Tài nguyên lõi được bảo vệ bằng tham số <code>DeployCoreResources</code>, mặc định là <code>false</code>.</li>
 </ul>
-<p><em>Thiết kế thành phần</em></p>
-<ul>
-<li><em>Thiết bị biên</em>: Raspberry Pi thu thập và lọc dữ liệu cảm biến, gửi tới IoT Core.</li>
-<li><em>Tiếp nhận dữ liệu</em>: AWS IoT Core nhận tin nhắn MQTT từ thiết bị biên.</li>
-<li><em>Lưu trữ dữ liệu</em>: Dữ liệu thô lưu trong S3 data lake; dữ liệu đã xử lý lưu ở một S3 bucket khác.</li>
-<li><em>Xử lý dữ liệu</em>: AWS Glue Crawlers lập chỉ mục dữ liệu; ETL jobs chuyển đổi để phân tích.</li>
-<li><em>Giao diện web</em>: AWS Amplify lưu trữ ứng dụng Next.js cho bảng điều khiển và phân tích thời gian thực.</li>
-<li><em>Quản lý người dùng</em>: Amazon Cognito giới hạn 5 tài khoản hoạt động.</li>
-</ul>
-<h3 id="4-triển-khai-kỹ-thuật">4. Triển khai kỹ thuật</h3>
-<p><em>Các giai đoạn triển khai</em><br>
-Dự án gồm 2 phần — thiết lập trạm thời tiết biên và xây dựng nền tảng thời tiết — mỗi phần trải qua 4 giai đoạn:</p>
+<p><em>Luồng dữ liệu</em></p>
 <ol>
-<li><em>Nghiên cứu và vẽ kiến trúc</em>: Nghiên cứu Raspberry Pi với cảm biến ESP32 và thiết kế kiến trúc AWS Serverless (1 tháng trước kỳ thực tập).</li>
-<li><em>Tính toán chi phí và kiểm tra tính khả thi</em>: Sử dụng AWS Pricing Calculator để ước tính và điều chỉnh (Tháng 1).</li>
-<li><em>Điều chỉnh kiến trúc để tối ưu chi phí/giải pháp</em>: Tinh chỉnh (ví dụ tối ưu Lambda với Next.js) để đảm bảo hiệu quả (Tháng 2).</li>
-<li><em>Phát triển, kiểm thử, triển khai</em>: Lập trình Raspberry Pi, AWS services với CDK/SDK và ứng dụng Next.js, sau đó kiểm thử và đưa vào vận hành (Tháng 2–3).</li>
+<li>Người dùng đăng nhập; API Gateway xác thực JWT Cognito.</li>
+<li>Lambda lấy danh tính và nhóm từ claim đã xác thực rồi kiểm tra quyền cho từng thao tác.</li>
+<li>Khi HR tạo hồ sơ, API ghi metadata, các nhiệm vụ checklist, audit ban đầu và khóa ngăn tạo trùng hồ sơ đang hoạt động trong DynamoDB.</li>
+<li>Khi nhiệm vụ được hoàn thành hoặc miễn trừ, giao dịch DynamoDB cập nhật trạng thái, số nhiệm vụ còn mở và bản ghi audit một cách nguyên tử.</li>
+<li>Worker truy vấn chỉ mục nhiệm vụ đến hạn, dùng điều kiện cập nhật để chiếm quyền xử lý nhắc hạn, rồi phát thông báo lên SNS và lưu kết quả/audit.</li>
+</ol>
+<h3 id="4-nội-dung-và-triển-khai-workshop">4. Nội dung và triển khai workshop</h3>
+<p><em>Các phần thực hành dự kiến</em></p>
+<ol>
+<li><strong>Đọc kiến trúc và phạm vi</strong>: lần theo luồng từ giao diện đến API và DynamoDB; phân biệt theo dõi nhiệm vụ với tự động thao tác trên tài khoản nhân viên.</li>
+<li><strong>Danh tính và phân quyền</strong>: xem Cognito groups, JWT authorizer, quyền HR/IT/Finance và cách API chỉ trả các nhiệm vụ mà vai trò được phép xem.</li>
+<li><strong>Vòng đời hồ sơ và nhiệm vụ</strong>: tạo hồ sơ bằng checklist 8 việc, xem hạn, hoàn thành nhiệm vụ đúng vai trò và miễn trừ có lý do bằng tài khoản HR.</li>
+<li><strong>Tính toàn vẹn và audit</strong>: xem cách giao dịch DynamoDB giữ nhất quán trạng thái nhiệm vụ, số việc còn mở và lịch sử; thảo luận tình huống hai người cập nhật cùng lúc.</li>
+<li><strong>Nhắc hạn và quan sát hệ thống</strong>: giải thích các mốc trước hạn, đến hạn, quá hạn 24 giờ và 72 giờ; xem EventBridge Scheduler, SNS, log và giới hạn giao nhận at-least-once.</li>
+<li><strong>Triển khai và bằng chứng</strong>: nếu có môi trường AWS dev phù hợp, triển khai theo template SAM, kiểm tra đầu ra và ghi lại bằng chứng đã che thông tin nhạy cảm. Không bật lịch nhắc hoặc tạo tài nguyên lõi nếu chưa xác nhận cấu hình và chi phí của môi trường.</li>
 </ol>
 <p><em>Yêu cầu kỹ thuật</em></p>
 <ul>
-<li><em>Trạm thời tiết biên</em>: Cảm biến (nhiệt độ, độ ẩm, lượng mưa, tốc độ gió), vi điều khiển ESP32, Raspberry Pi làm thiết bị biên. Raspberry Pi chạy Raspbian, sử dụng Docker để lọc dữ liệu và gửi 1 MB/ngày/trạm qua MQTT qua Wi-Fi.</li>
-<li><em>Nền tảng thời tiết</em>: Kiến thức thực tế về AWS Amplify (lưu trữ Next.js), Lambda (giảm thiểu do Next.js xử lý), AWS Glue (ETL), S3 (2 bucket), IoT Core (gateway và rules), và Cognito (5 người dùng). Sử dụng AWS CDK/SDK để lập trình (ví dụ IoT Core rules tới S3). Next.js giúp giảm tải Lambda cho ứng dụng web fullstack.</li>
+<li>Python 3.12, AWS SAM CLI và cấu hình AWS CLI phù hợp để làm việc với backend.</li>
+<li>Node.js và npm để chạy giao diện React/Vite.</li>
+<li>Tài khoản/môi trường AWS dev với quyền giới hạn cần thiết nếu thực hiện triển khai; dùng dữ liệu giả trong toàn bộ demo.</li>
+<li>Hiểu cơ bản về REST API, JSON, Lambda, DynamoDB và xác thực JWT là hữu ích.</li>
 </ul>
-<h3 id="5-lộ-trình--mốc-triển-khai">5. Lộ trình &amp; Mốc triển khai</h3>
+<h3 id="5-lộ-trình-và-mốc-hoàn-thành">5. Lộ trình và mốc hoàn thành</h3>
 <ul>
-<li><em>Trước thực tập (Tháng 0)</em>: 1 tháng lên kế hoạch và đánh giá trạm cũ.</li>
-<li><em>Thực tập (Tháng 1–3)</em>:
-<ul>
-<li>Tháng 1: Học AWS và nâng cấp phần cứng.</li>
-<li>Tháng 2: Thiết kế và điều chỉnh kiến trúc.</li>
-<li>Tháng 3: Triển khai, kiểm thử, đưa vào sử dụng.</li>
-</ul>
-</li>
-<li><em>Sau triển khai</em>: Nghiên cứu thêm trong vòng 1 năm.</li>
+<li><strong>Chuẩn bị</strong>: rà soát template SAM, checklist, cấu hình môi trường và vẽ sơ đồ kiến trúc khớp với mã nguồn.</li>
+<li><strong>Trình bày nghiệp vụ</strong>: demo luồng HR tạo hồ sơ; IT/Finance xử lý phần việc của mình; HR theo dõi và miễn trừ có lý do.</li>
+<li><strong>Trình bày kỹ thuật</strong>: giải thích phân quyền, giao dịch/audit DynamoDB và quy trình worker nhắc hạn.</li>
+<li><strong>Triển khai (nếu được cấu hình)</strong>: triển khai trong môi trường dev, kiểm tra API và log; lịch nhắc mặc định tắt cần được xác nhận trước khi bật.</li>
+<li><strong>Hoàn thiện báo cáo</strong>: bổ sung sơ đồ tự vẽ, ảnh chụp đã khử thông tin nhạy cảm, video/demo và ước tính chi phí có căn cứ. Không ghi kết quả chưa thực hiện như kết quả thật.</li>
 </ul>
 <h3 id="6-ước-tính-ngân-sách">6. Ước tính ngân sách</h3>
-<p>Có thể xem chi phí trên <a href="https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01">AWS Pricing Calculator</a><br>
-Hoặc tải <a href="../attachments/budget_estimation.pdf">tệp ước tính ngân sách</a>.</p>
-<p><em>Chi phí hạ tầng</em></p>
-<ul>
-<li>AWS Lambda: 0,00 USD/tháng (1.000 request, 512 MB lưu trữ).</li>
-<li>S3 Standard: 0,15 USD/tháng (6 GB, 2.100 request, 1 GB quét).</li>
-<li>Truyền dữ liệu: 0,02 USD/tháng (1 GB vào, 1 GB ra).</li>
-<li>AWS Amplify: 0,35 USD/tháng (256 MB, request 500 ms).</li>
-<li>Amazon API Gateway: 0,01 USD/tháng (2.000 request).</li>
-<li>AWS Glue ETL Jobs: 0,02 USD/tháng (2 DPU).</li>
-<li>AWS Glue Crawlers: 0,07 USD/tháng (1 crawler).</li>
-<li>MQTT (IoT Core): 0,08 USD/tháng (5 thiết bị, 45.000 tin nhắn).</li>
-</ul>
-<p><em>Tổng</em>: 0,7 USD/tháng, 8,40 USD/12 tháng</p>
-<ul>
-<li><em>Phần cứng</em>: 265 USD một lần (Raspberry Pi 5 và cảm biến).</li>
-</ul>
-<h3 id="7-đánh-giá-rủi-ro">7. Đánh giá rủi ro</h3>
-<p><em>Ma trận rủi ro</em></p>
-<ul>
-<li>Mất mạng: Ảnh hưởng trung bình, xác suất trung bình.</li>
-<li>Hỏng cảm biến: Ảnh hưởng cao, xác suất thấp.</li>
-<li>Vượt ngân sách: Ảnh hưởng trung bình, xác suất thấp.</li>
-</ul>
-<p><em>Chiến lược giảm thiểu</em></p>
-<ul>
-<li>Mạng: Lưu trữ cục bộ trên Raspberry Pi với Docker.</li>
-<li>Cảm biến: Kiểm tra định kỳ, dự phòng linh kiện.</li>
-<li>Chi phí: Cảnh báo ngân sách AWS, tối ưu dịch vụ.</li>
-</ul>
-<p><em>Kế hoạch dự phòng</em></p>
-<ul>
-<li>Quay lại thu thập thủ công nếu AWS gặp sự cố.</li>
-<li>Sử dụng CloudFormation để khôi phục cấu hình liên quan đến chi phí.</li>
-</ul>
+<p>Repo chưa có bản ước tính AWS Pricing Calculator đã lưu, nên workshop không khẳng định một mức chi phí hàng tháng hoặc ROI. Người thực hiện cần lập estimate theo region, mức sử dụng API, số hồ sơ/nhiệm vụ, dung lượng và thời gian lưu log, tần suất chạy worker, lượt gọi DynamoDB, số thông báo SNS và cách hosting giao diện.</p>
+<p>Khi trình bày estimate, cần ghi rõ giả định đầu vào, tài nguyên được tính, thời gian sử dụng và ngày lập. Phân biệt chi phí dự kiến trong calculator với hóa đơn AWS thực tế; bật cảnh báo ngân sách cho môi trường demo nếu có triển khai.</p>
+<h3 id="7-rủi-ro-và-biện-pháp-giảm-thiểu">7. Rủi ro và biện pháp giảm thiểu</h3>
+<p><em>Dữ liệu nhân sự nhạy cảm</em>: chỉ dùng hồ sơ giả; không đưa tên, email, mã nhân viên, JWT, access key hoặc thông tin tài khoản thật vào ảnh và video.</p>
+<p><em>Cấp quyền quá rộng hoặc sai vai trò</em>: kiểm tra nhóm Cognito và quyền ở backend; dùng IAM tối thiểu cần thiết; demo cả trường hợp bị từ chối truy cập.</p>
+<p><em>Thông báo lặp</em>: gửi SNS và cập nhật DynamoDB không nằm trong cùng một giao dịch. Worker giảm nguy cơ xử lý đồng thời bằng claim có thời hạn, nhưng một lần gửi lặp vẫn có thể xảy ra nếu tiến trình dừng sau khi SNS nhận tin mà trước khi DynamoDB ghi nhận hoàn tất.</p>
+<p><em>Cấu hình triển khai gây phát sinh tài nguyên</em>: tài nguyên lõi mặc định không được tạo và lịch worker mặc định bị tắt. Đọc changeset, xác nhận region/tài khoản, estimate và cấu hình trước khi triển khai hoặc bật lịch.</p>
+<p><em>Gián đoạn dịch vụ hoặc mạng</em>: thông báo tự động có thể chậm; nhóm vận hành cần tiếp tục theo dõi thủ công quy trình nghỉ việc khi hệ thống không khả dụng.</p>
 <h3 id="8-kết-quả-kỳ-vọng">8. Kết quả kỳ vọng</h3>
-<p><em>Cải tiến kỹ thuật</em>: Dữ liệu và phân tích thời gian thực thay thế quy trình thủ công. Có thể mở rộng tới 10–15 trạm.<br>
-<em>Giá trị dài hạn</em>: Nền tảng dữ liệu 1 năm cho nghiên cứu AI, có thể tái sử dụng cho các dự án tương lai.</p>
+<ul>
+<li>Người tham dự mô tả được luồng nghiệp vụ và kiến trúc đang có trong repo.</li>
+<li>Demo bằng dữ liệu giả cho thấy phân quyền theo HR/IT/Finance, xử lý nhiệm vụ, miễn trừ có lý do và audit.</li>
+<li>Giải thích được worker tìm việc đến hạn, gửi SNS và các giới hạn giao nhận.</li>
+<li>Hoàn thiện sơ đồ kiến trúc cùng checklist bằng chứng triển khai; mọi kết quả AWS, chi phí và hiệu quả chỉ được điền sau khi đo hoặc xác minh thực tế.</li>
+</ul>
+<p>Kết quả của đồ án là công cụ điều phối và ghi nhận checklist nghỉ việc. Các hành động như khóa tài khoản, thu hồi quyền, thu hồi thiết bị hoặc tính lương vẫn do bộ phận phụ trách thực hiện và xác nhận trong quy trình.</p>
 
 
 
@@ -1657,19 +1635,19 @@ Hoặc tải <a href="../attachments/budget_estimation.pdf">tệp ước tính n
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1797478488"></script>
-    <script src="/js/perfect-scrollbar.min.js?1797478488"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1797478488"></script>
-    <script src="/js/jquery.sticky.js?1797478488"></script>
-    <script src="/js/featherlight.min.js?1797478488"></script>
-    <script src="/js/highlight.pack.js?1797478488"></script>
+    <script src="/js/clipboard.min.js?1797576797"></script>
+    <script src="/js/perfect-scrollbar.min.js?1797576797"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1797576797"></script>
+    <script src="/js/jquery.sticky.js?1797576797"></script>
+    <script src="/js/featherlight.min.js?1797576797"></script>
+    <script src="/js/highlight.pack.js?1797576797"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1797478488"></script>
-    <script src="/js/learn.js?1797478488"></script>
-    <script src="/js/hugo-learn.js?1797478488"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1797576797"></script>
+    <script src="/js/learn.js?1797576797"></script>
+    <script src="/js/hugo-learn.js?1797576797"></script>
     
         
-            <script src="/mermaid/mermaid.js?1797478488"></script>
+            <script src="/mermaid/mermaid.js?1797576797"></script>
         
         <script>
             mermaid.initialize({ startOnLoad: true });

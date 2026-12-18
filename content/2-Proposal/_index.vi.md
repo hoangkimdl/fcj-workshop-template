@@ -1,103 +1,116 @@
 ---
-title: "Bản đề xuất"
-date: 2024-01-01
-weight: 2
+title: "Workshop - Offboarding Gatekeeper Lite"
+date: 2026-11-30
+weight: 5
 chapter: false
-pre: " <b> 2. </b> "
+pre: " <b> 5. </b> "
 ---
 
-# IoT Weather Platform for Lab Research  
-## Giải pháp AWS Serverless hợp nhất cho giám sát thời tiết thời gian thực  
+# Offboarding Gatekeeper Lite
+## Ứng dụng serverless điều phối checklist nghỉ việc và theo dõi tuân thủ
 
-### 1. Tóm tắt điều hành  
-IoT Weather Platform được thiết kế dành cho nhóm *ITea Lab* tại TP. Hồ Chí Minh nhằm nâng cao khả năng thu thập và phân tích dữ liệu thời tiết. Nền tảng hỗ trợ tối đa 5 trạm thời tiết, có khả năng mở rộng lên 10–15 trạm, sử dụng thiết bị biên Raspberry Pi kết hợp cảm biến ESP32 để truyền dữ liệu qua MQTT. Nền tảng tận dụng các dịch vụ AWS Serverless để cung cấp giám sát thời gian thực, phân tích dự đoán và tiết kiệm chi phí, với quyền truy cập giới hạn cho 5 thành viên phòng lab thông qua Amazon Cognito.  
+### 1. Tóm tắt workshop
+Workshop giới thiệu Offboarding Gatekeeper Lite, ứng dụng nội bộ hỗ trợ HR, IT và Finance phối hợp thực hiện checklist khi một nhân viên nghỉ việc. Người tham dự sẽ theo dõi luồng tạo hồ sơ nghỉ việc, giao việc theo vai trò, cập nhật trạng thái, ghi nhận lịch sử và nhắc các nhiệm vụ gần đến hạn hoặc quá hạn.
 
-### 2. Tuyên bố vấn đề  
-*Vấn đề hiện tại*  
-Các trạm thời tiết hiện tại yêu cầu thu thập dữ liệu thủ công, khó quản lý khi có nhiều trạm. Không có hệ thống tập trung cho dữ liệu hoặc phân tích thời gian thực, và các nền tảng bên thứ ba thường tốn kém và quá phức tạp.  
+Nội dung bám theo mã nguồn trong đồ án: API Python chạy trên AWS Lambda, Amazon API Gateway và Amazon DynamoDB; Amazon Cognito xác thực và phân nhóm người dùng; một Lambda worker được gọi theo lịch EventBridge Scheduler để kiểm tra hạn và gửi thông báo qua Amazon SNS. Giao diện dùng React/Vite và thư viện AWS Amplify. Mẫu checklist hiện có gồm 8 nhiệm vụ cho HR, IT và Finance.
 
-*Giải pháp*  
-Nền tảng sử dụng AWS IoT Core để tiếp nhận dữ liệu MQTT, AWS Lambda và API Gateway để xử lý, Amazon S3 để lưu trữ (bao gồm data lake), và AWS Glue Crawlers cùng các tác vụ ETL để trích xuất, chuyển đổi, tải dữ liệu từ S3 data lake sang một S3 bucket khác để phân tích. AWS Amplify với Next.js cung cấp giao diện web, và Amazon Cognito đảm bảo quyền truy cập an toàn. Tương tự như Thingsboard và CoreIoT, người dùng có thể đăng ký thiết bị mới và quản lý kết nối, nhưng nền tảng này hoạt động ở quy mô nhỏ hơn và phục vụ mục đích sử dụng nội bộ. Các tính năng chính bao gồm bảng điều khiển thời gian thực, phân tích xu hướng và chi phí vận hành thấp.  
+Phạm vi cần trình bày chính xác: ứng dụng ghi nhận và điều phối công việc. Dù checklist có các việc như vô hiệu hóa tài khoản hay thu hồi quyền, ứng dụng không tự thực hiện những thao tác đó. Workshop trình bày lộ trình triển khai, sơ đồ kiến trúc và dự toán ngân sách theo kịch bản sử dụng dự kiến.
 
-*Lợi ích và hoàn vốn đầu tư (ROI)*  
-Giải pháp tạo nền tảng cơ bản để các thành viên phòng lab phát triển một nền tảng IoT lớn hơn, đồng thời cung cấp nguồn dữ liệu cho những người nghiên cứu AI phục vụ huấn luyện mô hình hoặc phân tích. Nền tảng giảm bớt báo cáo thủ công cho từng trạm thông qua hệ thống tập trung, đơn giản hóa quản lý và bảo trì, đồng thời cải thiện độ tin cậy dữ liệu. Chi phí hàng tháng ước tính 0,66 USD (theo AWS Pricing Calculator), tổng cộng 7,92 USD cho 12 tháng. Tất cả thiết bị IoT đã được trang bị từ hệ thống trạm thời tiết hiện tại, không phát sinh chi phí phát triển thêm. Thời gian hoàn vốn 6–12 tháng nhờ tiết kiệm đáng kể thời gian thao tác thủ công.  
+### 2. Vấn đề và giải pháp
+*Vấn đề*  
+Quy trình nghỉ việc thường liên quan nhiều bộ phận và nhiều đầu việc có hạn hoàn thành khác nhau. Khi theo dõi bằng trao đổi rời rạc hoặc bảng tính, HR khó nắm tình trạng tổng thể; IT và Finance khó biết việc nào thuộc trách nhiệm của mình; lịch sử xử lý và lý do bỏ qua nhiệm vụ cũng khó được tập trung.
 
-### 3. Kiến trúc giải pháp  
-Nền tảng áp dụng kiến trúc AWS Serverless để quản lý dữ liệu từ 5 trạm dựa trên Raspberry Pi, có thể mở rộng lên 15 trạm. Dữ liệu được tiếp nhận qua AWS IoT Core, lưu trữ trong S3 data lake và xử lý bởi AWS Glue Crawlers và ETL jobs để chuyển đổi và tải vào một S3 bucket khác cho mục đích phân tích. Lambda và API Gateway xử lý bổ sung, trong khi Amplify với Next.js cung cấp bảng điều khiển được bảo mật bởi Cognito.  
+*Giải pháp trong đồ án*  
+HR tạo hồ sơ nghỉ việc. Hệ thống tạo các nhiệm vụ theo checklist, gán mỗi nhiệm vụ cho HR, IT hoặc Finance và lưu thời hạn. Thành viên có đúng vai trò có thể hoàn thành nhiệm vụ của mình; HR xem toàn bộ hồ sơ và có thể miễn trừ một nhiệm vụ đang mở kèm lý do. Các thay đổi trạng thái được ghi vào bản ghi audit. Worker định kỳ tìm nhiệm vụ đến hạn hoặc quá hạn và phát thông báo qua SNS.
 
-![IoT Weather Station Architecture](/images/2-Proposal/edge_architecture.jpeg)
+*Giá trị kỳ vọng*  
+Một nơi tập trung để theo dõi tiến độ, quyền xử lý theo vai trò, dấu vết thay đổi và nhắc hạn giúp các nhóm phối hợp nhất quán hơn. Workshop không đưa ra con số tiết kiệm thời gian, ROI hoặc chi phí đã xác nhận vì repo chưa có số liệu triển khai thực tế.
 
-![IoT Weather Platform Architecture](/images/2-Proposal/platform_architecture.jpeg)
+### 3. Kiến trúc giải pháp
+Ứng dụng được chia thành giao diện web, API nghiệp vụ và worker nhắc hạn. Dữ liệu nhân viên trong demo phải là dữ liệu giả.
 
-*Dịch vụ AWS sử dụng*  
-- *AWS IoT Core*: Tiếp nhận dữ liệu MQTT từ 5 trạm, mở rộng lên 15.  
-- *AWS Lambda*: Xử lý dữ liệu và kích hoạt Glue jobs (2 hàm).  
-- *Amazon API Gateway*: Giao tiếp với ứng dụng web.  
-- *Amazon S3*: Lưu trữ dữ liệu thô (data lake) và dữ liệu đã xử lý (2 bucket).  
-- *AWS Glue*: Crawlers lập chỉ mục dữ liệu, ETL jobs chuyển đổi và tải dữ liệu.  
-- *AWS Amplify*: Lưu trữ giao diện web Next.js.  
-- *Amazon Cognito*: Quản lý quyền truy cập cho người dùng phòng lab.  
+*Dịch vụ và thành phần*  
+- *Amazon Cognito*: xác thực người dùng và cung cấp nhóm `hr`, `it`, `finance` trong JWT.
+- *Amazon API Gateway HTTP API*: kiểm tra JWT bằng authorizer trước khi chuyển yêu cầu đến API.
+- *AWS Lambda (API)*: xử lý tạo, liệt kê và xem hồ sơ nghỉ việc; hoàn thành hoặc miễn trừ nhiệm vụ; kiểm tra quyền ở tầng nghiệp vụ.
+- *Amazon DynamoDB*: lưu hồ sơ, nhiệm vụ và audit trong một bảng; Global Secondary Index `OpenTasksDueIndex` hỗ trợ worker tìm nhiệm vụ đang mở theo hạn.
+- *Amazon EventBridge Scheduler*: gọi Lambda worker theo lịch một giờ. Trong template hiện tại, lịch ở trạng thái `DISABLED` mặc định.
+- *Amazon SNS*: nhận thông báo do worker phát. Kênh nhận thực tế cần được cấu hình subscription.
+- *CloudWatch Logs*: lưu log cho API và worker theo cấu hình template.
+- *React, Vite và AWS Amplify JS*: giao diện web và tích hợp xác thực. Hosting giao diện chưa được tạo trong `template.yaml`, nên cần triển khai/cấu hình riêng.
+- *AWS SAM/CloudFormation*: mô tả và triển khai các tài nguyên backend. Tài nguyên lõi được bảo vệ bằng tham số `DeployCoreResources`, mặc định là `false`.
 
-*Thiết kế thành phần*  
-- *Thiết bị biên*: Raspberry Pi thu thập và lọc dữ liệu cảm biến, gửi tới IoT Core.  
-- *Tiếp nhận dữ liệu*: AWS IoT Core nhận tin nhắn MQTT từ thiết bị biên.  
-- *Lưu trữ dữ liệu*: Dữ liệu thô lưu trong S3 data lake; dữ liệu đã xử lý lưu ở một S3 bucket khác.  
-- *Xử lý dữ liệu*: AWS Glue Crawlers lập chỉ mục dữ liệu; ETL jobs chuyển đổi để phân tích.  
-- *Giao diện web*: AWS Amplify lưu trữ ứng dụng Next.js cho bảng điều khiển và phân tích thời gian thực.  
-- *Quản lý người dùng*: Amazon Cognito giới hạn 5 tài khoản hoạt động.  
+*Luồng dữ liệu*  
+1. Người dùng đăng nhập; API Gateway xác thực JWT Cognito.
+2. Lambda lấy danh tính và nhóm từ claim đã xác thực rồi kiểm tra quyền cho từng thao tác.
+3. Khi HR tạo hồ sơ, API ghi metadata, các nhiệm vụ checklist, audit ban đầu và khóa ngăn tạo trùng hồ sơ đang hoạt động trong DynamoDB.
+4. Khi nhiệm vụ được hoàn thành hoặc miễn trừ, giao dịch DynamoDB cập nhật trạng thái, số nhiệm vụ còn mở và bản ghi audit một cách nguyên tử.
+5. Worker truy vấn chỉ mục nhiệm vụ đến hạn, dùng điều kiện cập nhật để chiếm quyền xử lý nhắc hạn, rồi phát thông báo lên SNS và lưu kết quả/audit.
 
-### 4. Triển khai kỹ thuật  
-*Các giai đoạn triển khai*  
-Dự án gồm 2 phần — thiết lập trạm thời tiết biên và xây dựng nền tảng thời tiết — mỗi phần trải qua 4 giai đoạn:  
-1. *Nghiên cứu và vẽ kiến trúc*: Nghiên cứu Raspberry Pi với cảm biến ESP32 và thiết kế kiến trúc AWS Serverless (1 tháng trước kỳ thực tập).  
-2. *Tính toán chi phí và kiểm tra tính khả thi*: Sử dụng AWS Pricing Calculator để ước tính và điều chỉnh (Tháng 1).  
-3. *Điều chỉnh kiến trúc để tối ưu chi phí/giải pháp*: Tinh chỉnh (ví dụ tối ưu Lambda với Next.js) để đảm bảo hiệu quả (Tháng 2).  
-4. *Phát triển, kiểm thử, triển khai*: Lập trình Raspberry Pi, AWS services với CDK/SDK và ứng dụng Next.js, sau đó kiểm thử và đưa vào vận hành (Tháng 2–3).  
+### 4. Nội dung và triển khai workshop
+*Các phần thực hành dự kiến*  
+1. **Đọc kiến trúc và phạm vi**: lần theo luồng từ giao diện đến API và DynamoDB; phân biệt theo dõi nhiệm vụ với tự động thao tác trên tài khoản nhân viên.
+2. **Danh tính và phân quyền**: xem Cognito groups, JWT authorizer, quyền HR/IT/Finance và cách API chỉ trả các nhiệm vụ mà vai trò được phép xem.
+3. **Vòng đời hồ sơ và nhiệm vụ**: tạo hồ sơ bằng checklist 8 việc, xem hạn, hoàn thành nhiệm vụ đúng vai trò và miễn trừ có lý do bằng tài khoản HR.
+4. **Tính toàn vẹn và audit**: xem cách giao dịch DynamoDB giữ nhất quán trạng thái nhiệm vụ, số việc còn mở và lịch sử; thảo luận tình huống hai người cập nhật cùng lúc.
+5. **Nhắc hạn và quan sát hệ thống**: giải thích các mốc trước hạn, đến hạn, quá hạn 24 giờ và 72 giờ; xem EventBridge Scheduler, SNS, log và giới hạn giao nhận at-least-once.
+6. **Triển khai và bằng chứng**: nếu có môi trường AWS dev phù hợp, triển khai theo template SAM, kiểm tra đầu ra và ghi lại bằng chứng đã che thông tin nhạy cảm. Không bật lịch nhắc hoặc tạo tài nguyên lõi nếu chưa xác nhận cấu hình và chi phí của môi trường.
 
 *Yêu cầu kỹ thuật*  
-- *Trạm thời tiết biên*: Cảm biến (nhiệt độ, độ ẩm, lượng mưa, tốc độ gió), vi điều khiển ESP32, Raspberry Pi làm thiết bị biên. Raspberry Pi chạy Raspbian, sử dụng Docker để lọc dữ liệu và gửi 1 MB/ngày/trạm qua MQTT qua Wi-Fi.  
-- *Nền tảng thời tiết*: Kiến thức thực tế về AWS Amplify (lưu trữ Next.js), Lambda (giảm thiểu do Next.js xử lý), AWS Glue (ETL), S3 (2 bucket), IoT Core (gateway và rules), và Cognito (5 người dùng). Sử dụng AWS CDK/SDK để lập trình (ví dụ IoT Core rules tới S3). Next.js giúp giảm tải Lambda cho ứng dụng web fullstack.  
+- Python 3.12, AWS SAM CLI và cấu hình AWS CLI phù hợp để làm việc với backend.
+- Node.js và npm để chạy giao diện React/Vite.
+- Tài khoản/môi trường AWS dev với quyền giới hạn cần thiết nếu thực hiện triển khai; dùng dữ liệu giả trong toàn bộ demo.
+- Hiểu cơ bản về REST API, JSON, Lambda, DynamoDB và xác thực JWT là hữu ích.
 
-### 5. Lộ trình & Mốc triển khai  
-- *Trước thực tập (Tháng 0)*: 1 tháng lên kế hoạch và đánh giá trạm cũ.  
-- *Thực tập (Tháng 1–3)*:  
-    - Tháng 1: Học AWS và nâng cấp phần cứng.  
-    - Tháng 2: Thiết kế và điều chỉnh kiến trúc.  
-    - Tháng 3: Triển khai, kiểm thử, đưa vào sử dụng.  
-- *Sau triển khai*: Nghiên cứu thêm trong vòng 1 năm.  
+### 5. Lộ trình và mốc hoàn thành
+*Lộ trình dự kiến*  
+- **Trước thực tập, tháng 0** dành 1 tháng khảo sát quy trình nghỉ việc, xác định phạm vi và xây dựng checklist cho HR, IT, Finance.
+- **Thực tập, tháng 1–3** dự kiến kéo dài 3 tháng.
+  - **Tháng 1** thiết kế kiến trúc serverless, mô hình dữ liệu DynamoDB, API và giao diện. Mốc hoàn thành là sơ đồ kiến trúc và checklist.
+  - **Tháng 2** phát triển API Lambda, giao diện React/Vite và worker nhắc hạn qua SNS. Mốc hoàn thành là luồng tạo hồ sơ, cập nhật nhiệm vụ và nhắc hạn.
+  - **Tháng 3** kiểm tra luồng nghiệp vụ bằng dữ liệu giả, triển khai môi trường phát triển và hoàn thiện bản demo, tài liệu, dự toán chi phí.
+- **Sau triển khai** dự kiến theo dõi hoạt động, bảo trì và điều chỉnh checklist theo nhu cầu sử dụng.
 
-### 6. Ước tính ngân sách  
-Có thể xem chi phí trên [AWS Pricing Calculator](https://calculator.aws/#/estimate?id=621f38b12a1ef026842ba2ddfe46ff936ed4ab01)  
-Hoặc tải [tệp ước tính ngân sách](../attachments/budget_estimation.pdf).  
+### 6. Ước tính ngân sách
+#### Chi phí hạ tầng dự kiến
+Kịch bản dự kiến dùng khu vực Singapore, `ap-southeast-1`, với 6 người dùng, 100 hồ sơ nghỉ việc và 10.000 lượt gọi API mỗi tháng 30 ngày. Giao diện React/Vite chạy trên máy tính. Worker được giả định chạy mỗi giờ, tương đương 720 lần mỗi tháng.
 
-*Chi phí hạ tầng*  
-- AWS Lambda: 0,00 USD/tháng (1.000 request, 512 MB lưu trữ).  
-- S3 Standard: 0,15 USD/tháng (6 GB, 2.100 request, 1 GB quét).  
-- Truyền dữ liệu: 0,02 USD/tháng (1 GB vào, 1 GB ra).  
-- AWS Amplify: 0,35 USD/tháng (256 MB, request 500 ms).  
-- Amazon API Gateway: 0,01 USD/tháng (2.000 request).  
-- AWS Glue ETL Jobs: 0,02 USD/tháng (2 DPU).  
-- AWS Glue Crawlers: 0,07 USD/tháng (1 crawler).  
-- MQTT (IoT Core): 0,08 USD/tháng (5 thiết bị, 45.000 tin nhắn).  
+Các mức ước tính dùng đơn giá tham khảo ngày 18/12/2026. Hạn mức miễn phí chưa được trừ, ngoại trừ Cognito với giả định còn đủ hạn mức phù hợp.
 
-*Tổng*: 0,7 USD/tháng, 8,40 USD/12 tháng  
-- *Phần cứng*: 265 USD một lần (Raspberry Pi 5 và cảm biến).  
+- AWS Lambda ước tính **0,01348 USD/tháng** cho 10.720 lượt gọi và 680 GB-giây. API dùng 256 MB trong 0,2 giây/lượt, worker dùng 256 MB trong 1 giây/lượt.
+- Amazon API Gateway ước tính **0,01250 USD/tháng** cho 10.000 lượt HTTP API.
+- Amazon DynamoDB ước tính **0,05695 USD/tháng** cho 100.000 đơn vị đọc, 20.000 đơn vị ghi và 0,1 GB lưu trữ. Số đơn vị đã tính phần giao dịch và chỉ mục.
+- CloudWatch Logs ước tính **0,07150 USD/tháng** cho 0,1 GB log nhập và 0,05 GB-tháng lưu trữ.
+- EventBridge Scheduler ước tính **0,00072 USD/tháng** cho 720 lần gọi.
+- Amazon SNS ước tính **0,02050 USD/tháng** cho 1.000 lượt phát và 1.000 lượt gửi email khi có subscription phù hợp.
+- Amazon S3 ước tính **0,00340 USD/tháng** cho 0,1 GB gói triển khai SAM, 100 lượt PUT và 1.000 lượt GET.
+- Truyền dữ liệu ra Internet ước tính **0,12000 USD/tháng** cho 1 GB.
+- Amazon Cognito ước tính **0,00 USD/tháng** cho 6 người dùng đăng nhập trực tiếp, với giả định còn hạn mức miễn phí phù hợp.
 
-### 7. Đánh giá rủi ro  
-*Ma trận rủi ro*  
-- Mất mạng: Ảnh hưởng trung bình, xác suất trung bình.  
-- Hỏng cảm biến: Ảnh hưởng cao, xác suất thấp.  
-- Vượt ngân sách: Ảnh hưởng trung bình, xác suất thấp.  
+**Tổng dự toán khoảng 0,30 USD/tháng**, tương đương **3,59 USD cho 12 tháng** nếu lặp lại kịch bản 30 ngày. Tổng năm dùng số chưa làm tròn. Chưa tính hosting giao diện trên AWS, sao lưu tùy chọn, thuế và lưu lượng ngoài giả định.
 
-*Chiến lược giảm thiểu*  
-- Mạng: Lưu trữ cục bộ trên Raspberry Pi với Docker.  
-- Cảm biến: Kiểm tra định kỳ, dự phòng linh kiện.  
-- Chi phí: Cảnh báo ngân sách AWS, tối ưu dịch vụ.  
+#### Chi phí phần cứng dự kiến
+**0 USD** cho phần cứng bổ sung nếu sử dụng máy tính sẵn có để phát triển và chạy giao diện.
 
-*Kế hoạch dự phòng*  
-- Quay lại thu thập thủ công nếu AWS gặp sự cố.  
-- Sử dụng CloudFormation để khôi phục cấu hình liên quan đến chi phí.  
+Có thể nhập các giả định vào [AWS Pricing Calculator](https://calculator.aws/) để lập bản dự toán riêng. Đơn giá tham khảo từ AWS cho [Lambda](https://aws.amazon.com/lambda/pricing/), [API Gateway](https://aws.amazon.com/api-gateway/pricing/), [DynamoDB](https://aws.amazon.com/dynamodb/pricing/), [CloudWatch](https://aws.amazon.com/cloudwatch/pricing/), [EventBridge](https://aws.amazon.com/eventbridge/pricing/), [SNS](https://aws.amazon.com/sns/pricing/), [S3](https://aws.amazon.com/s3/pricing/), [Cognito](https://aws.amazon.com/cognito/pricing/) và [truyền dữ liệu](https://aws.amazon.com/ec2/pricing/on-demand/).
 
-### 8. Kết quả kỳ vọng  
-*Cải tiến kỹ thuật*: Dữ liệu và phân tích thời gian thực thay thế quy trình thủ công. Có thể mở rộng tới 10–15 trạm.  
-*Giá trị dài hạn*: Nền tảng dữ liệu 1 năm cho nghiên cứu AI, có thể tái sử dụng cho các dự án tương lai.
+Có thể đối chiếu mức giá Singapore qua các bảng khu vực của [Lambda](https://tools.getfinops.cloud/lambda-cost-calculator/), [HTTP API](https://clowdey.ai/aws-bill/api-gateway/apigatewayhttprequest/), [DynamoDB](https://instances.usage.ai/dynamodb?region=ap-southeast-1) và [CloudWatch Logs](https://clowdey.ai/aws-bill/cloudwatch/cloudwatch-dataprocessing-bytes/).
+
+### 7. Rủi ro và biện pháp giảm thiểu
+*Dữ liệu nhân sự nhạy cảm*: chỉ dùng hồ sơ giả; không đưa tên, email, mã nhân viên, JWT, access key hoặc thông tin tài khoản thật vào ảnh và video.
+
+*Cấp quyền quá rộng hoặc sai vai trò*: kiểm tra nhóm Cognito và quyền ở backend; dùng IAM tối thiểu cần thiết; demo cả trường hợp bị từ chối truy cập.
+
+*Thông báo lặp*: gửi SNS và cập nhật DynamoDB không nằm trong cùng một giao dịch. Worker giảm nguy cơ xử lý đồng thời bằng claim có thời hạn, nhưng một lần gửi lặp vẫn có thể xảy ra nếu tiến trình dừng sau khi SNS nhận tin mà trước khi DynamoDB ghi nhận hoàn tất.
+
+*Cấu hình triển khai gây phát sinh tài nguyên*: tài nguyên lõi mặc định không được tạo và lịch worker mặc định bị tắt. Đọc changeset, xác nhận region/tài khoản, estimate và cấu hình trước khi triển khai hoặc bật lịch.
+
+*Gián đoạn dịch vụ hoặc mạng*: thông báo tự động có thể chậm; nhóm vận hành cần tiếp tục theo dõi thủ công quy trình nghỉ việc khi hệ thống không khả dụng.
+
+### 8. Kết quả kỳ vọng
+- Người tham dự mô tả được luồng nghiệp vụ và kiến trúc đang có trong repo.
+- Demo bằng dữ liệu giả cho thấy phân quyền theo HR/IT/Finance, xử lý nhiệm vụ, miễn trừ có lý do và audit.
+- Giải thích được worker tìm việc đến hạn, gửi SNS và các giới hạn giao nhận.
+- Hoàn thiện sơ đồ kiến trúc, checklist bằng chứng triển khai và dự toán chi phí theo giả định sử dụng.
+
+Kết quả của đồ án là công cụ điều phối và ghi nhận checklist nghỉ việc. Các hành động như khóa tài khoản, thu hồi quyền, thu hồi thiết bị hoặc tính lương vẫn do bộ phận phụ trách thực hiện và xác nhận trong quy trình.
