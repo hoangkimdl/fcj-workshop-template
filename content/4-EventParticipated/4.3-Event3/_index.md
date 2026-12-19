@@ -1,9 +1,9 @@
 ---
 title: "Event 3"
-date: 2024-11-14
+date: 2026-11-14
 weight: 3
 chapter: false
-pre: "4.3."
+pre: " <b> 4.3. </b> "
 ---
 
 # Event Report: First Cloud AI Journey – Weekly Meet Up 14/11
@@ -16,7 +16,7 @@ pre: "4.3."
 
 ## List of Speakers
 
-- **AWS Experts and FCJ (First Cloud Journey) Solution Engineers:** A team of Cloud and AI architecture experts from AWS, together with representatives from the FCJ community, sharing practical implementation experience and solutions to large-scale system challenges.
+- **AWS Experts and FCJ (First Cloud Journey) Solution Engineers:** A team of Cloud and AI architecture experts from AWS, together with representatives from the FCJ community, sharing practical implementation experience and solutions to large-scale system challenges such as Khang Duong, Bao Nguyen, Khuong Huynh, Phuong Huyen 
 
 ## Key Highlights
 

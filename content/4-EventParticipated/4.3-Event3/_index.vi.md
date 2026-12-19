@@ -1,9 +1,9 @@
 ---
 title: "Event 3"
-date: 2024-11-14
+date: 2026-11-14
 weight: 3
 chapter: false
-pre: "4.3."
+pre: " <b> 4.3. </b> "
 ---
 
 # Bài thu hoạch: First Cloud AI Journey – Weekly Meet Up 14/11
@@ -16,7 +16,7 @@ pre: "4.3."
 
 ## Danh sách diễn giả
 
-- **Các chuyên gia AWS và kỹ sư giải pháp FCJ (First Cloud Journey):** Đội ngũ chuyên gia về kiến trúc Cloud và AI đến từ AWS cùng các đại diện cộng đồng FCJ, chia sẻ kinh nghiệm triển khai thực tế và giải quyết những bài toán hệ thống ở quy mô lớn.
+- **Các chuyên gia AWS và kỹ sư giải pháp FCJ (First Cloud Journey):** Đội ngũ chuyên gia về kiến trúc Cloud và AI đến từ AWS cùng các đại diện cộng đồng FCJ, chia sẻ kinh nghiệm triển khai thực tế và giải quyết những bài toán hệ thống ở quy mô lớn như chị Phúc Khang, anh Bảo Nguyễn, anh Khương Huỳnh, chị Phương Huyền
 
 
 ## Nội dung nổi bật
