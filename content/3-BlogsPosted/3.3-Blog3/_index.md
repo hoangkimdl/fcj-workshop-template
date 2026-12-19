@@ -1,9 +1,9 @@
 ---
 title: "Blog 3"
-date: 2026-12-
-weight: 1
+date: 2026-12-18
+weight: 3
 chapter: false
-pre: " <b> 3.1. </b> "
+pre: " <b> 3.3. </b> "
 ---
 
 # MULTI-REGION ORDER PROCESSING ON AWS: DESIGNING DNS-BASED FAILOVER FOR EVENT-DRIVEN APPLICATIONS

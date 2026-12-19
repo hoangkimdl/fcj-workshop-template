@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4.3. </b> "
 ---
 
-# Bài thu hoạch: First Cloud AI Journey – Weekly Meet Up 14/11
+# Bài thu hoạch: FCAJ x FPTU: Cloud Mastery 1
 
 ## Mục đích của sự kiện
 
@@ -312,6 +312,9 @@ Phần trình bày giới thiệu một khung xác thực tổng quát nhằm ki
 - Người phát triển cần có tư duy thiết kế hệ thống tổng thể, hiểu rõ giới hạn của AI và xây dựng cơ chế kiểm soát phù hợp trước khi đưa Agent vào vận hành thực tế.
 
 ## Một số hình ảnh khi tham gia sự kiện
+![Ảnh tham gia sư kiện](../../../images/event3_1.jpg)
+![Ảnh tham gia sư kiện](../../../images/event3_2.jpg)
+![Ảnh tham gia sư kiện](../../../images/event3_3.jpg)
 ![Ảnh tham gia sư kiện](../../../images/event3_18.jpg)
 ![Ảnh tham gia sư kiện](../../../images/event3_19.jpg)
 ![Ảnh tham gia sư kiện](../../../images/event3_20.jpg)

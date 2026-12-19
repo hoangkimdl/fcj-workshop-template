@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 4.3. </b> "
 ---
 
-# Event Report: First Cloud AI Journey – Weekly Meet Up 14/11
+# Event Report: FCAJ x FPTU: Cloud Mastery 1
 
 ## Event Objectives
 
@@ -311,6 +311,9 @@ The presentation introduced a general authentication framework for controlling h
 - Developers need an overall system-design mindset, a clear understanding of AI's limitations, and appropriate control mechanisms before deploying Agents in real-world environments.
 
 ## Event Photos
+![Ảnh tham gia sư kiện](../../../images/event3_1.jpg)
+![Ảnh tham gia sư kiện](../../../images/event3_2.jpg)
+![Ảnh tham gia sư kiện](../../../images/event3_3.jpg)
 ![Ảnh tham gia sư kiện](../../../images/event3_18.jpg)
 ![Ảnh tham gia sư kiện](../../../images/event3_19.jpg)
 ![Ảnh tham gia sư kiện](../../../images/event3_20.jpg)
