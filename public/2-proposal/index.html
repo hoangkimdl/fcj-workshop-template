@@ -12,22 +12,22 @@
     <title>Proposal :: Internship Report</title>
 
     
-    <link href="/css/nucleus.css?1797576797" rel="stylesheet">
-    <link href="/css/fontawesome-all.min.css?1797576797" rel="stylesheet">
-    <link href="/css/hybrid.css?1797576797" rel="stylesheet">
-    <link href="/css/featherlight.min.css?1797576797" rel="stylesheet">
-    <link href="/css/perfect-scrollbar.min.css?1797576797" rel="stylesheet">
-    <link href="/css/auto-complete.css?1797576797" rel="stylesheet">
-    <link href="/css/atom-one-dark-reasonable.css?1797576797" rel="stylesheet">
-    <link href="/css/theme.css?1797576797" rel="stylesheet">
-    <link href="/css/tabs.css?1797576797" rel="stylesheet">
-    <link href="/css/hugo-theme.css?1797576797" rel="stylesheet">
+    <link href="/css/nucleus.css?1797638844" rel="stylesheet">
+    <link href="/css/fontawesome-all.min.css?1797638844" rel="stylesheet">
+    <link href="/css/hybrid.css?1797638844" rel="stylesheet">
+    <link href="/css/featherlight.min.css?1797638844" rel="stylesheet">
+    <link href="/css/perfect-scrollbar.min.css?1797638844" rel="stylesheet">
+    <link href="/css/auto-complete.css?1797638844" rel="stylesheet">
+    <link href="/css/atom-one-dark-reasonable.css?1797638844" rel="stylesheet">
+    <link href="/css/theme.css?1797638844" rel="stylesheet">
+    <link href="/css/tabs.css?1797638844" rel="stylesheet">
+    <link href="/css/hugo-theme.css?1797638844" rel="stylesheet">
     
-    <link href="/css/theme-workshop.css?1797576797" rel="stylesheet">
+    <link href="/css/theme-workshop.css?1797638844" rel="stylesheet">
     
-    <link href="/css/vietnamese-font.css?1797576797" rel="stylesheet"><link href="/css/table-borders.css?1797576797" rel="stylesheet">
+    <link href="/css/vietnamese-font.css?1797638844" rel="stylesheet"><link href="/css/table-borders.css?1797638844" rel="stylesheet">
 
-    <script src="/js/jquery-3.3.1.min.js?1797576797"></script>
+    <script src="/js/jquery-3.3.1.min.js?1797638844"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="/js/lunr.min.js?1797576797"></script>
-<script type="text/javascript" src="/js/auto-complete.js?1797576797"></script>
+<script type="text/javascript" src="/js/lunr.min.js?1797638844"></script>
+<script type="text/javascript" src="/js/auto-complete.js?1797638844"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/";
     
 </script>
-<script type="text/javascript" src="/js/search.js?1797576797"></script>
+<script type="text/javascript" src="/js/search.js?1797638844"></script>
 
     
   </div>
@@ -957,7 +957,7 @@
     <br>
     <b> Last Updated </b> <br>
     <i>
-        <font color=orange>18-12-2026</font>
+        <font color=orange>19-12-2026</font>
     </i>
 </left>
 <left>
@@ -1017,16 +1017,16 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li><a href="#a-serverless-application-for-coordinating-offboarding-checklists-and-tracking-completion">A serverless application for coordinating offboarding checklists and tracking completion</a>
+    <li><a href="#ứng-dụng-serverless-điều-phối-checklist-nghỉ-việc-và-theo-dõi-tuân-thủ">Ứng dụng serverless điều phối checklist nghỉ việc và theo dõi tuân thủ</a>
       <ul>
-        <li><a href="#1-workshop-summary">1. Workshop summary</a></li>
-        <li><a href="#2-problem-and-solution">2. Problem and solution</a></li>
-        <li><a href="#3-solution-architecture">3. Solution architecture</a></li>
-        <li><a href="#4-workshop-content-and-implementation">4. Workshop content and implementation</a></li>
-        <li><a href="#5-roadmap-and-milestones">5. Roadmap and milestones</a></li>
-        <li><a href="#6-budget-estimate">6. Budget estimate</a></li>
-        <li><a href="#7-risks-and-mitigations">7. Risks and mitigations</a></li>
-        <li><a href="#8-expected-outcomes">8. Expected outcomes</a></li>
+        <li><a href="#1-tóm-tắt-workshop">1. Tóm tắt workshop</a></li>
+        <li><a href="#2-vấn-đề-và-giải-pháp">2. Vấn đề và giải pháp</a></li>
+        <li><a href="#3-kiến-trúc-giải-pháp">3. Kiến trúc giải pháp</a></li>
+        <li><a href="#4-nội-dung-và-triển-khai-workshop">4. Nội dung và triển khai workshop</a></li>
+        <li><a href="#5-lộ-trình-và-mốc-hoàn-thành">5. Lộ trình và mốc hoàn thành</a></li>
+        <li><a href="#6-ước-tính-ngân-sách">6. Ước tính ngân sách</a></li>
+        <li><a href="#7-rủi-ro-và-biện-pháp-giảm-thiểu">7. Rủi ro và biện pháp giảm thiểu</a></li>
+        <li><a href="#8-kết-quả-kỳ-vọng">8. Kết quả kỳ vọng</a></li>
       </ul>
     </li>
   </ul>
@@ -1055,82 +1055,104 @@
 
 
 	<h1 id="offboarding-gatekeeper-lite">Offboarding Gatekeeper Lite</h1>
-<h2 id="a-serverless-application-for-coordinating-offboarding-checklists-and-tracking-completion">A serverless application for coordinating offboarding checklists and tracking completion</h2>
-<h3 id="1-workshop-summary">1. Workshop summary</h3>
-<p>This workshop introduces Offboarding Gatekeeper Lite, an internal application that helps HR, IT, and Finance coordinate the checklist for an employee departure. Participants follow the flow for creating a departure record, assigning work by role, updating task status, recording history, and sending reminders for tasks that are due or overdue.</p>
-<p>The content follows the project source code: a Python API on AWS Lambda, Amazon API Gateway, and Amazon DynamoDB; Amazon Cognito for authentication and user groups; and a scheduled Lambda worker that checks due dates and publishes notifications through Amazon SNS. The web interface uses React/Vite and the AWS Amplify library. The current checklist template contains eight tasks assigned to HR, IT, and Finance.</p>
-<p>The scope must be represented accurately: the application records and coordinates work. Although the checklist includes items such as disabling accounts or revoking access, the application does not perform those actions automatically. The repository contains draft documentation and source code; AWS deployment results, a student-created architecture diagram, a demo video, and actual costs must be added using real evidence.</p>
-<h3 id="2-problem-and-solution">2. Problem and solution</h3>
-<p><em>Problem</em><br>
-Offboarding involves several teams and tasks with different deadlines. When work is tracked through separate conversations or spreadsheets, HR can have difficulty seeing overall progress, IT and Finance may not know which tasks belong to them, and it can be difficult to keep a central record of actions or reasons for waiving a task.</p>
-<p><em>Solution in the project</em><br>
-HR creates a departure record. The system creates tasks from a checklist, assigns each task to HR, IT, or Finance, and stores its deadline. A member with the appropriate role can complete their tasks; HR can see the full record and waive an open task with a reason. Status changes are written to audit records. A scheduled worker finds tasks that are due or overdue and publishes notifications through SNS.</p>
-<p><em>Expected value</em><br>
-A shared place to track progress, role-based permissions, an audit trail, and deadline reminders can make coordination more consistent. The workshop does not claim measured time savings, ROI, or confirmed operating costs because the repository does not contain real deployment data.</p>
-<h3 id="3-solution-architecture">3. Solution architecture</h3>
-<p>The application has a web interface, a business API, and a reminder worker. Demo employee records must use synthetic data.</p>
-<p><em>AWS services and components</em></p>
+<h2 id="ứng-dụng-serverless-điều-phối-checklist-nghỉ-việc-và-theo-dõi-tuân-thủ">Ứng dụng serverless điều phối checklist nghỉ việc và theo dõi tuân thủ</h2>
+<h3 id="1-tóm-tắt-workshop">1. Tóm tắt workshop</h3>
+<p>Workshop giới thiệu Offboarding Gatekeeper Lite, ứng dụng nội bộ hỗ trợ HR, IT và Finance phối hợp thực hiện checklist khi một nhân viên nghỉ việc. Người tham dự sẽ theo dõi luồng tạo hồ sơ nghỉ việc, giao việc theo vai trò, cập nhật trạng thái, ghi nhận lịch sử và nhắc các nhiệm vụ gần đến hạn hoặc quá hạn.</p>
+<p>Nội dung bám theo mã nguồn trong đồ án: API Python chạy trên AWS Lambda, Amazon API Gateway và Amazon DynamoDB; Amazon Cognito xác thực và phân nhóm người dùng; một Lambda worker được gọi theo lịch EventBridge Scheduler để kiểm tra hạn và gửi thông báo qua Amazon SNS. Giao diện dùng React/Vite và thư viện AWS Amplify. Mẫu checklist hiện có gồm 8 nhiệm vụ cho HR, IT và Finance.</p>
+<p>Phạm vi cần trình bày chính xác: ứng dụng ghi nhận và điều phối công việc. Dù checklist có các việc như vô hiệu hóa tài khoản hay thu hồi quyền, ứng dụng không tự thực hiện những thao tác đó. Workshop trình bày lộ trình triển khai, sơ đồ kiến trúc và dự toán ngân sách theo kịch bản sử dụng dự kiến.</p>
+<h3 id="2-vấn-đề-và-giải-pháp">2. Vấn đề và giải pháp</h3>
+<p><em>Vấn đề</em><br>
+Quy trình nghỉ việc thường liên quan nhiều bộ phận và nhiều đầu việc có hạn hoàn thành khác nhau. Khi theo dõi bằng trao đổi rời rạc hoặc bảng tính, HR khó nắm tình trạng tổng thể; IT và Finance khó biết việc nào thuộc trách nhiệm của mình; lịch sử xử lý và lý do bỏ qua nhiệm vụ cũng khó được tập trung.</p>
+<p><em>Giải pháp trong đồ án</em><br>
+HR tạo hồ sơ nghỉ việc. Hệ thống tạo các nhiệm vụ theo checklist, gán mỗi nhiệm vụ cho HR, IT hoặc Finance và lưu thời hạn. Thành viên có đúng vai trò có thể hoàn thành nhiệm vụ của mình; HR xem toàn bộ hồ sơ và có thể miễn trừ một nhiệm vụ đang mở kèm lý do. Các thay đổi trạng thái được ghi vào bản ghi audit. Worker định kỳ tìm nhiệm vụ đến hạn hoặc quá hạn và phát thông báo qua SNS.</p>
+<p><em>Giá trị kỳ vọng</em><br>
+Một nơi tập trung để theo dõi tiến độ, quyền xử lý theo vai trò, dấu vết thay đổi và nhắc hạn giúp các nhóm phối hợp nhất quán hơn. Workshop không đưa ra con số tiết kiệm thời gian, ROI hoặc chi phí đã xác nhận vì repo chưa có số liệu triển khai thực tế.</p>
+<h3 id="3-kiến-trúc-giải-pháp">3. Kiến trúc giải pháp</h3>
+<p>Ứng dụng được chia thành giao diện web, API nghiệp vụ và worker nhắc hạn. Dữ liệu nhân viên trong demo phải là dữ liệu giả.</p>
+<p><em>Dịch vụ và thành phần</em></p>
 <ul>
-<li><em>Amazon Cognito</em>: authenticates users and provides the <code>hr</code>, <code>it</code>, and <code>finance</code> groups in JWT claims.</li>
-<li><em>Amazon API Gateway HTTP API</em>: validates JWTs with an authorizer before forwarding requests to the API.</li>
-<li><em>AWS Lambda (API)</em>: creates, lists, and reads departure records; completes or waives tasks; and enforces business permissions.</li>
-<li><em>Amazon DynamoDB</em>: stores departure records, tasks, and audit records in one table. The <code>OpenTasksDueIndex</code> Global Secondary Index helps the worker find open tasks by deadline.</li>
-<li><em>Amazon EventBridge Scheduler</em>: invokes the worker on an hourly schedule. In the current template, the schedule defaults to <code>DISABLED</code>.</li>
-<li><em>Amazon SNS</em>: receives notifications published by the worker. A subscription must be configured for an actual delivery channel.</li>
-<li><em>CloudWatch Logs</em>: stores API and worker logs as configured in the template.</li>
-<li><em>React, Vite, and AWS Amplify JS</em>: provide the web interface and authentication integration. The interface hosting is not defined in <code>template.yaml</code> and must be deployed/configured separately.</li>
-<li><em>AWS SAM/CloudFormation</em>: describes and deploys backend resources. Core resources are guarded by the <code>DeployCoreResources</code> parameter, which defaults to <code>false</code>.</li>
+<li><em>Amazon Cognito</em>: xác thực người dùng và cung cấp nhóm <code>hr</code>, <code>it</code>, <code>finance</code> trong JWT.</li>
+<li><em>Amazon API Gateway HTTP API</em>: kiểm tra JWT bằng authorizer trước khi chuyển yêu cầu đến API.</li>
+<li><em>AWS Lambda (API)</em>: xử lý tạo, liệt kê và xem hồ sơ nghỉ việc; hoàn thành hoặc miễn trừ nhiệm vụ; kiểm tra quyền ở tầng nghiệp vụ.</li>
+<li><em>Amazon DynamoDB</em>: lưu hồ sơ, nhiệm vụ và audit trong một bảng; Global Secondary Index <code>OpenTasksDueIndex</code> hỗ trợ worker tìm nhiệm vụ đang mở theo hạn.</li>
+<li><em>Amazon EventBridge Scheduler</em>: gọi Lambda worker theo lịch một giờ. Trong template hiện tại, lịch ở trạng thái <code>DISABLED</code> mặc định.</li>
+<li><em>Amazon SNS</em>: nhận thông báo do worker phát. Kênh nhận thực tế cần được cấu hình subscription.</li>
+<li><em>CloudWatch Logs</em>: lưu log cho API và worker theo cấu hình template.</li>
+<li><em>React, Vite và AWS Amplify JS</em>: giao diện web và tích hợp xác thực. Hosting giao diện chưa được tạo trong <code>template.yaml</code>, nên cần triển khai/cấu hình riêng.</li>
+<li><em>AWS SAM/CloudFormation</em>: mô tả và triển khai các tài nguyên backend. Tài nguyên lõi được bảo vệ bằng tham số <code>DeployCoreResources</code>, mặc định là <code>false</code>.</li>
 </ul>
-<p><em>Data flow</em></p>
+<p><em>Luồng dữ liệu</em></p>
 <ol>
-<li>A user signs in; API Gateway validates the Cognito JWT.</li>
-<li>Lambda reads the identity and groups from validated claims and checks permission for each operation.</li>
-<li>When HR creates a record, the API writes metadata, checklist tasks, an initial audit record, and a guard against duplicate active departures to DynamoDB.</li>
-<li>When a task is completed or waived, a DynamoDB transaction atomically updates its status, the number of open tasks, and the audit record.</li>
-<li>The worker queries the due-task index, conditionally claims reminder work, publishes a notification to SNS, and records the result/audit.</li>
+<li>Người dùng đăng nhập; API Gateway xác thực JWT Cognito.</li>
+<li>Lambda lấy danh tính và nhóm từ claim đã xác thực rồi kiểm tra quyền cho từng thao tác.</li>
+<li>Khi HR tạo hồ sơ, API ghi metadata, các nhiệm vụ checklist, audit ban đầu và khóa ngăn tạo trùng hồ sơ đang hoạt động trong DynamoDB.</li>
+<li>Khi nhiệm vụ được hoàn thành hoặc miễn trừ, giao dịch DynamoDB cập nhật trạng thái, số nhiệm vụ còn mở và bản ghi audit một cách nguyên tử.</li>
+<li>Worker truy vấn chỉ mục nhiệm vụ đến hạn, dùng điều kiện cập nhật để chiếm quyền xử lý nhắc hạn, rồi phát thông báo lên SNS và lưu kết quả/audit.</li>
 </ol>
-<h3 id="4-workshop-content-and-implementation">4. Workshop content and implementation</h3>
-<p><em>Planned hands-on sections</em></p>
+<h3 id="4-nội-dung-và-triển-khai-workshop">4. Nội dung và triển khai workshop</h3>
+<p><em>Các phần thực hành dự kiến</em></p>
 <ol>
-<li><strong>Architecture and scope</strong>: trace a request from the interface through the API to DynamoDB; distinguish task tracking from automatic employee account actions.</li>
-<li><strong>Identity and permissions</strong>: review Cognito groups, the JWT authorizer, HR/IT/Finance permissions, and how the API filters tasks by role.</li>
-<li><strong>Departure and task lifecycle</strong>: create a record using the eight-task checklist, inspect deadlines, complete a task with the correct role, and waive a task with a reason using an HR account.</li>
-<li><strong>Data integrity and audit</strong>: examine how DynamoDB transactions keep task status, open-task count, and history consistent; discuss concurrent updates.</li>
-<li><strong>Reminders and observability</strong>: explain the reminder thresholds before the deadline, at the deadline, and 24 and 72 hours overdue; inspect EventBridge Scheduler, SNS, logs, and at-least-once delivery limits.</li>
-<li><strong>Deployment and evidence</strong>: if an appropriate AWS development environment is available, deploy with the SAM template, inspect outputs, and capture redacted evidence. Do not enable reminders or create core resources until the environment and cost are reviewed.</li>
+<li><strong>Đọc kiến trúc và phạm vi</strong>: lần theo luồng từ giao diện đến API và DynamoDB; phân biệt theo dõi nhiệm vụ với tự động thao tác trên tài khoản nhân viên.</li>
+<li><strong>Danh tính và phân quyền</strong>: xem Cognito groups, JWT authorizer, quyền HR/IT/Finance và cách API chỉ trả các nhiệm vụ mà vai trò được phép xem.</li>
+<li><strong>Vòng đời hồ sơ và nhiệm vụ</strong>: tạo hồ sơ bằng checklist 8 việc, xem hạn, hoàn thành nhiệm vụ đúng vai trò và miễn trừ có lý do bằng tài khoản HR.</li>
+<li><strong>Tính toàn vẹn và audit</strong>: xem cách giao dịch DynamoDB giữ nhất quán trạng thái nhiệm vụ, số việc còn mở và lịch sử; thảo luận tình huống hai người cập nhật cùng lúc.</li>
+<li><strong>Nhắc hạn và quan sát hệ thống</strong>: giải thích các mốc trước hạn, đến hạn, quá hạn 24 giờ và 72 giờ; xem EventBridge Scheduler, SNS, log và giới hạn giao nhận at-least-once.</li>
+<li><strong>Triển khai và bằng chứng</strong>: nếu có môi trường AWS dev phù hợp, triển khai theo template SAM, kiểm tra đầu ra và ghi lại bằng chứng đã che thông tin nhạy cảm. Không bật lịch nhắc hoặc tạo tài nguyên lõi nếu chưa xác nhận cấu hình và chi phí của môi trường.</li>
 </ol>
-<p><em>Technical requirements</em></p>
+<p><em>Yêu cầu kỹ thuật</em></p>
 <ul>
-<li>Python 3.12, AWS SAM CLI, and suitable AWS CLI configuration for backend work.</li>
-<li>Node.js and npm to run the React/Vite interface.</li>
-<li>A development AWS account/environment with only the required permissions if deploying; use synthetic data throughout the demo.</li>
-<li>Familiarity with REST APIs, JSON, Lambda, DynamoDB, and JWT authentication is helpful.</li>
+<li>Python 3.12, AWS SAM CLI và cấu hình AWS CLI phù hợp để làm việc với backend.</li>
+<li>Node.js và npm để chạy giao diện React/Vite.</li>
+<li>Tài khoản/môi trường AWS dev với quyền giới hạn cần thiết nếu thực hiện triển khai; dùng dữ liệu giả trong toàn bộ demo.</li>
+<li>Hiểu cơ bản về REST API, JSON, Lambda, DynamoDB và xác thực JWT là hữu ích.</li>
 </ul>
-<h3 id="5-roadmap-and-milestones">5. Roadmap and milestones</h3>
+<h3 id="5-lộ-trình-và-mốc-hoàn-thành">5. Lộ trình và mốc hoàn thành</h3>
+<p><em>Lộ trình dự kiến</em></p>
 <ul>
-<li><strong>Preparation</strong>: review the SAM template and checklist, configure the environment, and draw an architecture diagram that matches the source code.</li>
-<li><strong>Business flow walkthrough</strong>: demo HR creating a record, IT/Finance handling their tasks, and HR reviewing or waiving a task with a reason.</li>
-<li><strong>Technical walkthrough</strong>: explain role enforcement, DynamoDB transactions/audit, and the reminder worker.</li>
-<li><strong>Deployment (if configured)</strong>: deploy to a development environment and inspect the API and logs; the reminder schedule is disabled by default and must be reviewed before enabling.</li>
-<li><strong>Report completion</strong>: add a student-created diagram, redacted screenshots, demo/video, and a supported cost estimate. Do not report work that has not been performed as a result.</li>
-</ul>
-<h3 id="6-budget-estimate">6. Budget estimate</h3>
-<p>The repository does not contain a saved AWS Pricing Calculator estimate, so the workshop does not state a monthly cost or ROI. Prepare an estimate for the selected Region, API usage, number of departure records/tasks, storage and log retention, worker frequency, DynamoDB requests, SNS notifications, and separate interface hosting.</p>
-<p>Document the input assumptions, included resources, usage period, and estimate date. Distinguish a calculator estimate from an actual AWS bill, and configure a budget alert for the demo environment if it is deployed.</p>
-<h3 id="7-risks-and-mitigations">7. Risks and mitigations</h3>
-<p><em>Sensitive employee data</em>: use synthetic records only; exclude real names, emails, employee IDs, JWTs, access keys, and account information from screenshots and videos.</p>
-<p><em>Excessive or incorrect permissions</em>: verify Cognito groups and backend checks, use least-privilege IAM permissions, and demonstrate a denied request.</p>
-<p><em>Duplicate notifications</em>: SNS publishing and DynamoDB updates cannot be part of one transaction. The worker uses a time-limited claim to reduce concurrent processing, but a duplicate can still occur if execution stops after SNS accepts a message and before DynamoDB records completion.</p>
-<p><em>Deployment creating unexpected resources or costs</em>: core resources are not created by default and the worker schedule is disabled by default. Review the change set, Region/account, estimate, and configuration before deployment or enabling the schedule.</p>
-<p><em>Service or network interruption</em>: automated notifications may be delayed; the operations team must continue to track the offboarding process manually while the system is unavailable.</p>
-<h3 id="8-expected-outcomes">8. Expected outcomes</h3>
+<li><strong>Trước thực tập, tháng 0</strong> dành 1 tháng khảo sát quy trình nghỉ việc, xác định phạm vi và xây dựng checklist cho HR, IT, Finance.</li>
+<li><strong>Thực tập, tháng 1–3</strong> dự kiến kéo dài 3 tháng.
 <ul>
-<li>Participants can describe the business flow and architecture represented in the repository.</li>
-<li>A synthetic-data demo shows HR/IT/Finance permissions, task completion, reasoned waivers, and audit records.</li>
-<li>Participants can explain how the worker finds due tasks, publishes SNS notifications, and the limits of delivery guarantees.</li>
-<li>The architecture diagram and deployment evidence checklist are completed; AWS results, cost, and effectiveness are added only after they are measured or verified.</li>
+<li><strong>Tháng 1</strong> thiết kế kiến trúc serverless, mô hình dữ liệu DynamoDB, API và giao diện. Mốc hoàn thành là sơ đồ kiến trúc và checklist.</li>
+<li><strong>Tháng 2</strong> phát triển API Lambda, giao diện React/Vite và worker nhắc hạn qua SNS. Mốc hoàn thành là luồng tạo hồ sơ, cập nhật nhiệm vụ và nhắc hạn.</li>
+<li><strong>Tháng 3</strong> kiểm tra luồng nghiệp vụ bằng dữ liệu giả, triển khai môi trường phát triển và hoàn thiện bản demo, tài liệu, dự toán chi phí.</li>
 </ul>
-<p>The project outcome is a tool for coordinating and recording an offboarding checklist. Actions such as disabling accounts, revoking access, collecting equipment, or calculating payroll remain the responsibility of the relevant teams and must be performed and confirmed through the process.</p>
+</li>
+<li><strong>Sau triển khai</strong> dự kiến theo dõi hoạt động, bảo trì và điều chỉnh checklist theo nhu cầu sử dụng.</li>
+</ul>
+<h3 id="6-ước-tính-ngân-sách">6. Ước tính ngân sách</h3>
+<h4 id="chi-phí-hạ-tầng-dự-kiến">Chi phí hạ tầng dự kiến</h4>
+<p>Kịch bản dự kiến dùng khu vực Singapore, <code>ap-southeast-1</code>, với 6 người dùng, 100 hồ sơ nghỉ việc và 10.000 lượt gọi API mỗi tháng 30 ngày. Giao diện React/Vite chạy trên máy tính. Worker được giả định chạy mỗi giờ, tương đương 720 lần mỗi tháng.</p>
+<p>Các mức ước tính dùng đơn giá tham khảo ngày 18/12/2026. Hạn mức miễn phí chưa được trừ, ngoại trừ Cognito với giả định còn đủ hạn mức phù hợp.</p>
+<ul>
+<li>AWS Lambda ước tính <strong>0,01348 USD/tháng</strong> cho 10.720 lượt gọi và 680 GB-giây. API dùng 256 MB trong 0,2 giây/lượt, worker dùng 256 MB trong 1 giây/lượt.</li>
+<li>Amazon API Gateway ước tính <strong>0,01250 USD/tháng</strong> cho 10.000 lượt HTTP API.</li>
+<li>Amazon DynamoDB ước tính <strong>0,05695 USD/tháng</strong> cho 100.000 đơn vị đọc, 20.000 đơn vị ghi và 0,1 GB lưu trữ. Số đơn vị đã tính phần giao dịch và chỉ mục.</li>
+<li>CloudWatch Logs ước tính <strong>0,07150 USD/tháng</strong> cho 0,1 GB log nhập và 0,05 GB-tháng lưu trữ.</li>
+<li>EventBridge Scheduler ước tính <strong>0,00072 USD/tháng</strong> cho 720 lần gọi.</li>
+<li>Amazon SNS ước tính <strong>0,02050 USD/tháng</strong> cho 1.000 lượt phát và 1.000 lượt gửi email khi có subscription phù hợp.</li>
+<li>Amazon S3 ước tính <strong>0,00340 USD/tháng</strong> cho 0,1 GB gói triển khai SAM, 100 lượt PUT và 1.000 lượt GET.</li>
+<li>Truyền dữ liệu ra Internet ước tính <strong>0,12000 USD/tháng</strong> cho 1 GB.</li>
+<li>Amazon Cognito ước tính <strong>0,00 USD/tháng</strong> cho 6 người dùng đăng nhập trực tiếp, với giả định còn hạn mức miễn phí phù hợp.</li>
+</ul>
+<p><strong>Tổng dự toán khoảng 0,30 USD/tháng</strong>, tương đương <strong>3,59 USD cho 12 tháng</strong> nếu lặp lại kịch bản 30 ngày. Tổng năm dùng số chưa làm tròn. Chưa tính hosting giao diện trên AWS, sao lưu tùy chọn, thuế và lưu lượng ngoài giả định.</p>
+<h4 id="chi-phí-phần-cứng-dự-kiến">Chi phí phần cứng dự kiến</h4>
+<p><strong>0 USD</strong> cho phần cứng bổ sung nếu sử dụng máy tính sẵn có để phát triển và chạy giao diện.</p>
+<p>Có thể nhập các giả định vào <a href="https://calculator.aws/">AWS Pricing Calculator</a> để lập bản dự toán riêng. Đơn giá tham khảo từ AWS cho <a href="https://aws.amazon.com/lambda/pricing/">Lambda</a>, <a href="https://aws.amazon.com/api-gateway/pricing/">API Gateway</a>, <a href="https://aws.amazon.com/dynamodb/pricing/">DynamoDB</a>, <a href="https://aws.amazon.com/cloudwatch/pricing/">CloudWatch</a>, <a href="https://aws.amazon.com/eventbridge/pricing/">EventBridge</a>, <a href="https://aws.amazon.com/sns/pricing/">SNS</a>, <a href="https://aws.amazon.com/s3/pricing/">S3</a>, <a href="https://aws.amazon.com/cognito/pricing/">Cognito</a> và <a href="https://aws.amazon.com/ec2/pricing/on-demand/">truyền dữ liệu</a>.</p>
+<p>Có thể đối chiếu mức giá Singapore qua các bảng khu vực của <a href="https://tools.getfinops.cloud/lambda-cost-calculator/">Lambda</a>, <a href="https://clowdey.ai/aws-bill/api-gateway/apigatewayhttprequest/">HTTP API</a>, <a href="https://instances.usage.ai/dynamodb?region=ap-southeast-1">DynamoDB</a> và <a href="https://clowdey.ai/aws-bill/cloudwatch/cloudwatch-dataprocessing-bytes/">CloudWatch Logs</a>.</p>
+<h3 id="7-rủi-ro-và-biện-pháp-giảm-thiểu">7. Rủi ro và biện pháp giảm thiểu</h3>
+<p><em>Dữ liệu nhân sự nhạy cảm</em>: chỉ dùng hồ sơ giả; không đưa tên, email, mã nhân viên, JWT, access key hoặc thông tin tài khoản thật vào ảnh và video.</p>
+<p><em>Cấp quyền quá rộng hoặc sai vai trò</em>: kiểm tra nhóm Cognito và quyền ở backend; dùng IAM tối thiểu cần thiết; demo cả trường hợp bị từ chối truy cập.</p>
+<p><em>Thông báo lặp</em>: gửi SNS và cập nhật DynamoDB không nằm trong cùng một giao dịch. Worker giảm nguy cơ xử lý đồng thời bằng claim có thời hạn, nhưng một lần gửi lặp vẫn có thể xảy ra nếu tiến trình dừng sau khi SNS nhận tin mà trước khi DynamoDB ghi nhận hoàn tất.</p>
+<p><em>Cấu hình triển khai gây phát sinh tài nguyên</em>: tài nguyên lõi mặc định không được tạo và lịch worker mặc định bị tắt. Đọc changeset, xác nhận region/tài khoản, estimate và cấu hình trước khi triển khai hoặc bật lịch.</p>
+<p><em>Gián đoạn dịch vụ hoặc mạng</em>: thông báo tự động có thể chậm; nhóm vận hành cần tiếp tục theo dõi thủ công quy trình nghỉ việc khi hệ thống không khả dụng.</p>
+<h3 id="8-kết-quả-kỳ-vọng">8. Kết quả kỳ vọng</h3>
+<ul>
+<li>Người tham dự mô tả được luồng nghiệp vụ và kiến trúc đang có trong repo.</li>
+<li>Demo bằng dữ liệu giả cho thấy phân quyền theo HR/IT/Finance, xử lý nhiệm vụ, miễn trừ có lý do và audit.</li>
+<li>Giải thích được worker tìm việc đến hạn, gửi SNS và các giới hạn giao nhận.</li>
+<li>Hoàn thiện sơ đồ kiến trúc, checklist bằng chứng triển khai và dự toán chi phí theo giả định sử dụng.</li>
+</ul>
+<p>Kết quả của đồ án là công cụ điều phối và ghi nhận checklist nghỉ việc. Các hành động như khóa tài khoản, thu hồi quyền, thu hồi thiết bị hoặc tính lương vẫn do bộ phận phụ trách thực hiện và xác nhận trong quy trình.</p>
 
 
 
@@ -1635,19 +1657,19 @@ A shared place to track progress, role-based permissions, an audit trail, and de
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="/js/clipboard.min.js?1797576797"></script>
-    <script src="/js/perfect-scrollbar.min.js?1797576797"></script>
-    <script src="/js/perfect-scrollbar.jquery.min.js?1797576797"></script>
-    <script src="/js/jquery.sticky.js?1797576797"></script>
-    <script src="/js/featherlight.min.js?1797576797"></script>
-    <script src="/js/highlight.pack.js?1797576797"></script>
+    <script src="/js/clipboard.min.js?1797638844"></script>
+    <script src="/js/perfect-scrollbar.min.js?1797638844"></script>
+    <script src="/js/perfect-scrollbar.jquery.min.js?1797638844"></script>
+    <script src="/js/jquery.sticky.js?1797638844"></script>
+    <script src="/js/featherlight.min.js?1797638844"></script>
+    <script src="/js/highlight.pack.js?1797638844"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="/js/modernizr.custom-3.6.0.js?1797576797"></script>
-    <script src="/js/learn.js?1797576797"></script>
-    <script src="/js/hugo-learn.js?1797576797"></script>
+    <script src="/js/modernizr.custom-3.6.0.js?1797638844"></script>
+    <script src="/js/learn.js?1797638844"></script>
+    <script src="/js/hugo-learn.js?1797638844"></script>
     
         
-            <script src="/mermaid/mermaid.js?1797576797"></script>
+            <script src="/mermaid/mermaid.js?1797638844"></script>
         
         <script>
             mermaid.initialize({ startOnLoad: true });

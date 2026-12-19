@@ -1,9 +1,9 @@
 ---
-title: "Workshop - Offboarding Gatekeeper Lite"
+title: "Proposal"
 date: 2026-11-30
-weight: 5
+weight: 2
 chapter: false
-pre: " <b> 5. </b> "
+pre: " <b> 2. </b> "
 ---
 
 # Offboarding Gatekeeper Lite
