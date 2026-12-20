@@ -217,7 +217,7 @@ Sơ đồ kiến trúc cần thể hiện đầy đủ các thành phần và m�
 
 **Hình 5.1. Sơ đồ kiến trúc triển khai Offboarding Gatekeeper-Lite trên AWS.**
 
-![Kiến trúc triển khai Offboarding Gatekeeper-Lite trên AWS](../../../images/Kientructongquat.png)
+![Kiến trúc triển khai Offboarding Gatekeeper-Lite trên AWS](../../../images/Kientructongquat-architecture-v2.png)
 
 *Hình 5.1. Kiến trúc tổng thể và luồng xử lý của hệ thống Offboarding Gatekeeper-Lite.*
 
