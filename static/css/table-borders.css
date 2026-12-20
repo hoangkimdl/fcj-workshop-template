@@ -54,3 +54,54 @@
 #body-inner table tbody td {
     background-color: #ffffff;
 }
+
+/* Self-assessment form: six columns with a readable description area. */
+.self-assessment-form {
+    width: 100%;
+    margin: 1.25rem 0;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+}
+
+#body-inner table.self-assessment-table {
+    width: 100%;
+    min-width: 860px;
+    table-layout: fixed;
+}
+
+#body-inner table.self-assessment-table th:nth-child(1),
+#body-inner table.self-assessment-table td:nth-child(1) {
+    width: 6%;
+    text-align: center;
+}
+
+#body-inner table.self-assessment-table th:nth-child(2),
+#body-inner table.self-assessment-table td:nth-child(2) {
+    width: 25%;
+}
+
+#body-inner table.self-assessment-table th:nth-child(3),
+#body-inner table.self-assessment-table td:nth-child(3) {
+    width: 42%;
+}
+
+#body-inner table.self-assessment-table th:nth-child(n + 4),
+#body-inner table.self-assessment-table td:nth-child(n + 4) {
+    width: 9%;
+    text-align: center;
+    white-space: nowrap;
+}
+
+#body-inner table.self-assessment-table tbody th[scope="row"],
+#body-inner table.self-assessment-table tbody td:nth-child(2),
+#body-inner table.self-assessment-table tbody td:nth-child(3) {
+    vertical-align: top;
+}
+
+#body-inner table.self-assessment-table .self-assessment-checkbox {
+    width: 1.1rem;
+    height: 1.1rem;
+    margin: 0;
+    accent-color: #238636;
+    vertical-align: middle;
+}

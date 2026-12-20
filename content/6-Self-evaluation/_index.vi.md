@@ -14,20 +14,120 @@ Bên cạnh nhật ký và đề xuất đồ án, tôi đã biên soạn các b
 
 Dựa trên quá trình học tập và các sản phẩm được ghi nhận trong kỳ thực tập, tôi tự đánh giá như sau:
 
-| STT | Tiêu chí | Mô tả đánh giá | Tốt | Khá | Trung bình |
-| --- | --- | --- | --- | --- | --- |
-| 1 | **Kiến thức và kỹ năng chuyên môn** | Nắm được các kiến thức AWS đã học và bước đầu vận dụng vào đề xuất kiến trúc; cần thêm kinh nghiệm triển khai thực tế. | ☐ | ✅ | ☐ |
-| 2 | **Khả năng học hỏi** | Chủ động tiếp cận dịch vụ và khái niệm mới, tra cứu tài liệu để hoàn thành nội dung thực hành. | ✅ | ☐ | ☐ |
-| 3 | **Tính chủ động** | Tự tìm hiểu thêm nội dung liên quan và tổng hợp thành nhật ký, bài viết, đề xuất đồ án. | ✅ | ☐ | ☐ |
-| 4 | **Tinh thần trách nhiệm** | Theo dõi các đầu việc học tập và hoàn thiện những nội dung được ghi nhận trong báo cáo. | ✅ | ☐ | ☐ |
-| 5 | **Kỷ luật và quản lý thời gian** | Có ý thức thực hiện theo kế hoạch; cần duy trì đều đặn hơn việc sắp xếp thời gian và cập nhật tiến độ. | ☐ | ✅ | ☐ |
-| 6 | **Tiếp thu và áp dụng góp ý** | Sẵn sàng xem xét góp ý, chỉnh sửa nội dung và bổ sung kiến thức còn thiếu. | ✅ | ☐ | ☐ |
-| 7 | **Giao tiếp và trình bày** | Có thể trình bày nội dung qua báo cáo, nhưng cần diễn đạt súc tích và tự tin hơn khi trao đổi trực tiếp. | ☐ | ✅ | ☐ |
-| 8 | **Hợp tác** | Có tham gia các hoạt động học tập và workshop; cần tiếp tục rèn luyện việc phối hợp, chia sẻ tiến độ trong nhóm. | ☐ | ✅ | ☐ |
-| 9 | **Tác phong chuyên nghiệp** | Tôn trọng quy trình làm việc, chú ý tính rõ ràng và khả năng kiểm chứng của nội dung kỹ thuật. | ✅ | ☐ | ☐ |
-| 10 | **Giải quyết vấn đề** | Biết chia nhỏ nội dung cần tìm hiểu và cân nhắc kiến trúc, chi phí, rủi ro; cần thực hành thêm với tình huống phát sinh. | ☐ | ✅ | ☐ |
-| 11 | **Đóng góp vào kết quả thực tập** | Hoàn thiện nhật ký, bài viết kỹ thuật và đề xuất kiến trúc đồ án theo phạm vi đã thực hiện. | ✅ | ☐ | ☐ |
-| 12 | **Tự đánh giá chung** | Hoàn thành được các mục tiêu học tập chính và có định hướng cụ thể để tiếp tục nâng cao năng lực. | ✅ | ☐ | ☐ |
+Dấu tích cho biết mức tự đánh giá đã chọn; các ô còn lại không được chọn.
+
+<div class="self-assessment-form" role="region" aria-label="Biểu mẫu tự đánh giá; có thể cuộn ngang trên màn hình nhỏ">
+  <table class="self-assessment-table">
+    <thead>
+      <tr>
+        <th scope="col">STT</th>
+        <th scope="col">Tiêu chí</th>
+        <th scope="col">Mô tả đánh giá</th>
+        <th scope="col">Tốt</th>
+        <th scope="col">Khá</th>
+        <th scope="col">Trung bình</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th scope="row">1</th>
+        <td><strong>Kiến thức và kỹ năng chuyên môn</strong></td>
+        <td>Nắm được các kiến thức AWS đã học và bước đầu vận dụng vào đề xuất kiến trúc; cần thêm kinh nghiệm triển khai thực tế.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">2</th>
+        <td><strong>Khả năng học hỏi</strong></td>
+        <td>Chủ động tiếp cận dịch vụ và khái niệm mới, tra cứu tài liệu để hoàn thành nội dung thực hành.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">3</th>
+        <td><strong>Tính chủ động</strong></td>
+        <td>Tự tìm hiểu thêm nội dung liên quan và tổng hợp thành nhật ký, bài viết, đề xuất đồ án.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">4</th>
+        <td><strong>Tinh thần trách nhiệm</strong></td>
+        <td>Theo dõi các đầu việc học tập và hoàn thiện những nội dung được ghi nhận trong báo cáo.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">5</th>
+        <td><strong>Kỷ luật và quản lý thời gian</strong></td>
+        <td>Có ý thức thực hiện theo kế hoạch; cần duy trì đều đặn hơn việc sắp xếp thời gian và cập nhật tiến độ.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">6</th>
+        <td><strong>Tiếp thu và áp dụng góp ý</strong></td>
+        <td>Sẵn sàng xem xét góp ý, chỉnh sửa nội dung và bổ sung kiến thức còn thiếu.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">7</th>
+        <td><strong>Giao tiếp và trình bày</strong></td>
+        <td>Có thể trình bày nội dung qua báo cáo, nhưng cần diễn đạt súc tích và tự tin hơn khi trao đổi trực tiếp.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">8</th>
+        <td><strong>Hợp tác</strong></td>
+        <td>Có tham gia các hoạt động học tập và workshop; cần tiếp tục rèn luyện việc phối hợp, chia sẻ tiến độ trong nhóm.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">9</th>
+        <td><strong>Tác phong chuyên nghiệp</strong></td>
+        <td>Tôn trọng quy trình làm việc, chú ý tính rõ ràng và khả năng kiểm chứng của nội dung kỹ thuật.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">10</th>
+        <td><strong>Giải quyết vấn đề</strong></td>
+        <td>Biết chia nhỏ nội dung cần tìm hiểu và cân nhắc kiến trúc, chi phí, rủi ro; cần thực hành thêm với tình huống phát sinh.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">11</th>
+        <td><strong>Đóng góp vào kết quả thực tập</strong></td>
+        <td>Hoàn thiện nhật ký, bài viết kỹ thuật và đề xuất kiến trúc đồ án theo phạm vi đã thực hiện.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+      <tr>
+        <th scope="row">12</th>
+        <td><strong>Tự đánh giá chung</strong></td>
+        <td>Hoàn thành được các mục tiêu học tập chính và có định hướng cụ thể để tiếp tục nâng cao năng lực.</td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Tốt (đã chọn)" checked></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Khá (không chọn)"></td>
+        <td class="self-assessment-choice"><input class="self-assessment-checkbox" type="checkbox" disabled aria-label="Trung bình (không chọn)"></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
 
 ### Nội dung cần tiếp tục cải thiện
 
