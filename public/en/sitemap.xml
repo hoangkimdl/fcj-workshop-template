@@ -2,19 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.1-iam/</loc>
-    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
-    <xhtml:link
-                rel="alternate"
-                hreflang="vi"
-                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.1-iam/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.1-iam/"
-                />
-  </url><url>
     <loc>http://localhost:1313/3-blogsposted/3.1-blog1/</loc>
     <lastmod>2026-11-10T00:00:00+07:00</lastmod>
     <xhtml:link
@@ -366,6 +353,19 @@
                 href="http://localhost:1313/1-worklog/1.7-week7/"
                 />
   </url><url>
+    <loc>http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.8-cloudformation/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.8-cloudformation/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.8-cloudformation/"
+                />
+  </url><url>
     <loc>http://localhost:1313/1-worklog/1.8-week8/</loc>
     <lastmod>2026-11-23T00:00:00+07:00</lastmod>
     <xhtml:link
@@ -468,6 +468,32 @@
                 rel="alternate"
                 hreflang="en"
                 href="http://localhost:1313/5-workshop/5.3-aws-core-resources/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.1-iam/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.1-iam/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.1-iam/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/5-workshop/5.6-cleanup/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.6-cleanup/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.6-cleanup/"
                 />
   </url><url>
     <loc>http://localhost:1313/categories/</loc>

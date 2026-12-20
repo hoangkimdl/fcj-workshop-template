@@ -70,6 +70,4 @@ Các ảnh kiểm tra cũng cho thấy một số tài nguyên API vẫn còn sa
 
 ## 5.6.5. Kết luận
 
-Các ảnh xác nhận lịch Sweeper đã bị vô hiệu hóa, CloudFormation đã khởi tạo thao tác xóa stack Sweeper, CloudWatch alarm và SNS topic đã bị xóa, đồng thời danh sách EventBridge Schedules đã về 0. Tuy nhiên, các ảnh chưa xác nhận stack Sweeper đạt trạng thái `DELETE_COMPLETE`; Lambda API và log group API vẫn còn. Vì vậy, kết quả này thể hiện **đã dọn các tài nguyên Sweeper và cảnh báo trong phạm vi minh chứng**, chưa chứng minh toàn bộ tài nguyên của môi trường dev đã được xóa. Nếu cần kết thúc toàn bộ môi trường, cần xác định stack sở hữu Lambda API và dọn tài nguyên đó sau khi xác nhận không còn phụ thuộc.
-
-Không đưa ra con số tiết kiệm chi phí vì ảnh không có dữ liệu Billing sau khi dọn dẹp.
+Các ảnh xác nhận lịch Sweeper đã bị vô hiệu hóa, CloudFormation đã khởi tạo thao tác xóa stack Sweeper, CloudWatch alarm và SNS topic đã bị xóa, đồng thời danh sách EventBridge Schedules đã về 0. Tuy nhiên, các ảnh chưa xác nhận stack Sweeper đạt trạng thái `DELETE_COMPLETE`; Lambda API và log group API vẫn còn. Vì vậy, kết quả này thể hiện **đã dọn các tài nguyên Sweeper và cảnh báo trong phạm vi minh chứng**.
