@@ -12,22 +12,22 @@
     <title>Workshop :: Báo cáo thực tập</title>
 
     
-    <link href="http://localhost:1313/css/nucleus.css?1797753748" rel="stylesheet">
-    <link href="http://localhost:1313/css/fontawesome-all.min.css?1797753748" rel="stylesheet">
-    <link href="http://localhost:1313/css/hybrid.css?1797753748" rel="stylesheet">
-    <link href="http://localhost:1313/css/featherlight.min.css?1797753748" rel="stylesheet">
-    <link href="http://localhost:1313/css/perfect-scrollbar.min.css?1797753748" rel="stylesheet">
-    <link href="http://localhost:1313/css/auto-complete.css?1797753748" rel="stylesheet">
-    <link href="http://localhost:1313/css/atom-one-dark-reasonable.css?1797753748" rel="stylesheet">
-    <link href="http://localhost:1313/css/theme.css?1797753748" rel="stylesheet">
-    <link href="http://localhost:1313/css/tabs.css?1797753748" rel="stylesheet">
-    <link href="http://localhost:1313/css/hugo-theme.css?1797753748" rel="stylesheet">
+    <link href="http://localhost:1313/css/nucleus.css?1797757436" rel="stylesheet">
+    <link href="http://localhost:1313/css/fontawesome-all.min.css?1797757436" rel="stylesheet">
+    <link href="http://localhost:1313/css/hybrid.css?1797757436" rel="stylesheet">
+    <link href="http://localhost:1313/css/featherlight.min.css?1797757436" rel="stylesheet">
+    <link href="http://localhost:1313/css/perfect-scrollbar.min.css?1797757436" rel="stylesheet">
+    <link href="http://localhost:1313/css/auto-complete.css?1797757436" rel="stylesheet">
+    <link href="http://localhost:1313/css/atom-one-dark-reasonable.css?1797757436" rel="stylesheet">
+    <link href="http://localhost:1313/css/theme.css?1797757436" rel="stylesheet">
+    <link href="http://localhost:1313/css/tabs.css?1797757436" rel="stylesheet">
+    <link href="http://localhost:1313/css/hugo-theme.css?1797757436" rel="stylesheet">
     
-    <link href="http://localhost:1313/css/theme-workshop.css?1797753748" rel="stylesheet">
+    <link href="http://localhost:1313/css/theme-workshop.css?1797757436" rel="stylesheet">
     
-    <link href="http://localhost:1313/css/vietnamese-font.css?1797753748" rel="stylesheet"><link href="http://localhost:1313/css/table-borders.css?1797753748" rel="stylesheet">
+    <link href="http://localhost:1313/css/vietnamese-font.css?1797757436" rel="stylesheet"><link href="http://localhost:1313/css/table-borders.css?1797757436" rel="stylesheet">
 
-    <script src="http://localhost:1313/js/jquery-3.3.1.min.js?1797753748"></script>
+    <script src="http://localhost:1313/js/jquery-3.3.1.min.js?1797757436"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="http://localhost:1313/js/lunr.min.js?1797753748"></script>
-<script type="text/javascript" src="http://localhost:1313/js/auto-complete.js?1797753748"></script>
+<script type="text/javascript" src="http://localhost:1313/js/lunr.min.js?1797757436"></script>
+<script type="text/javascript" src="http://localhost:1313/js/auto-complete.js?1797757436"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/\/vi";
     
 </script>
-<script type="text/javascript" src="http://localhost:1313/js/search.js?1797753748"></script>
+<script type="text/javascript" src="http://localhost:1313/js/search.js?1797757436"></script>
 
     
   </div>
@@ -1365,11 +1365,18 @@
     <div class="wrapper">
 <nav id="TableOfContents">
   <ul>
-    <li>
+    <li><a href="#tổng-quan">Tổng quan</a></li>
+    <li><a href="#1-problem-statement">1. Problem Statement</a></li>
+    <li><a href="#2-proposed-solution">2. Proposed Solution</a></li>
+    <li><a href="#3-end-to-end-workflow">3. End-to-End Workflow</a>
       <ul>
-        <li></li>
+        <li><a href="#luồng-tạo-và-xử-lý-departure">Luồng tạo và xử lý departure</a></li>
+        <li><a href="#luồng-nhắc-việc-tự-động">Luồng nhắc việc tự động</a></li>
       </ul>
     </li>
+    <li><a href="#4-additional-optional">4. Additional (Optional)</a></li>
+    <li><a href="#5-cost">5. Cost</a></li>
+    <li><a href="#nội-dung-workshop">Nội dung Workshop</a></li>
   </ul>
 </nav>
     </div>
@@ -1395,26 +1402,151 @@
 
 
 
-	
-<div class="notices warning" ><p>⚠️ <strong>Lưu ý:</strong> Các thông tin dưới đây chỉ nhằm mục đích tham khảo, vui lòng <strong>không sao chép nguyên văn</strong> cho bài báo cáo của bạn kể cả warning này.</p>
-</div>
-
-<h1 id="đảm-bảo-truy-cập-hybrid-an-toàn-đến-s3-bằng-cách-sử-dụng-vpc-endpoint">Đảm bảo truy cập Hybrid an toàn đến S3 bằng cách sử dụng VPC endpoint</h1>
-<h4 id="tổng-quan">Tổng quan</h4>
-<p><strong>AWS PrivateLink</strong> cung cấp kết nối riêng tư đến các dịch vụ aws từ VPCs hoặc trung tâm dữ liệu (on-premise) mà không làm lộ lưu lượng truy cập ra ngoài public internet.</p>
-<p>Trong bài lab này, chúng ta sẽ học cách tạo, cấu hình, và kiểm tra VPC endpoints để cho phép workload của bạn tiếp cận các dịch vụ AWS mà không cần đi qua Internet công cộng.</p>
-<p>Chúng ta sẽ tạo hai loại endpoints để truy cập đến Amazon S3: gateway vpc endpoint và interface vpc endpoint. Hai loại vpc endpoints này mang đến nhiều lợi ích tùy thuộc vào việc bạn truy cập đến S3 từ môi trường cloud hay từ trung tâm dữ liệu (on-premise).</p>
-<ul>
-<li><strong>Gateway</strong> - Tạo gateway endpoint để gửi lưu lượng đến Amazon S3 hoặc DynamoDB using private IP addresses. Bạn điều hướng lưu lượng từ VPC của bạn đến gateway endpoint bằng các bảng định tuyến (route tables)</li>
-<li><strong>Interface</strong> - Tạo interface endpoint để gửi lưu lượng đến các dịch vụ điểm cuối (endpoints) sử dụng Network Load Balancer để phân phối lưu lượng. Lưu lượng dành cho dịch vụ điểm cuối được resolved bằng DNS.</li>
-</ul>
-<h4 id="nội-dung">Nội dung</h4>
+	<h1 id="offboarding-gatekeeper-lite">Offboarding Gatekeeper-Lite</h1>
+<h2 id="tổng-quan">Tổng quan</h2>
+<p>Offboarding Gatekeeper-Lite là ứng dụng minh họa quy trình quản lý nhân viên nghỉ việc. Hệ thống tập trung thông tin departure, tạo checklist công việc cho các bộ phận HR, IT và Finance, theo dõi tiến độ xử lý và hỗ trợ gửi email nhắc việc tự động.</p>
+<p>Frontend được xây dựng bằng React và Vite, chạy trên máy local trong phiên demo. Backend cùng các dịch vụ hỗ trợ được triển khai trên AWS tại Region Singapore (<code>ap-southeast-1</code>). Dữ liệu nhân viên trong phần kiểm thử là dữ liệu giả lập.</p>
+<h2 id="1-problem-statement">1. Problem Statement</h2>
+<p>Quy trình nghỉ việc cần sự phối hợp giữa nhiều bộ phận. HR ghi nhận thông tin nhân viên và ngày làm việc cuối cùng; IT xử lý tài khoản, quyền truy cập và tài sản được cấp; Finance kiểm tra lương cuối cùng cùng các khoản chi phí còn tồn đọng.</p>
+<p>Khi các công việc này được theo dõi qua email hoặc bảng tính riêng lẻ, tiến độ tổng thể có thể khó nắm bắt. Nhiệm vụ có nguy cơ bị bỏ sót hoặc trễ hạn, còn lịch sử xử lý phải được tổng hợp thủ công khi cần kiểm tra. Việc nhắc các bộ phận về thời hạn cũng có thể thiếu nhất quán.</p>
+<p>Dự án hướng đến một workflow tập trung, trong đó từng nhiệm vụ được gán cho bộ phận phụ trách, có trạng thái theo dõi và có thể lưu lại lịch sử thao tác.</p>
+<h2 id="2-proposed-solution">2. Proposed Solution</h2>
+<p>Ứng dụng sử dụng kiến trúc serverless trên AWS:</p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Thành phần</th>
+          <th style="text-align: left">Dịch vụ hoặc công nghệ</th>
+          <th style="text-align: left">Vai trò</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">Frontend</td>
+          <td style="text-align: left">React, Vite</td>
+          <td style="text-align: left">Cung cấp giao diện tạo, tra cứu departure và xử lý task; chạy local trong phiên demo.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Xác thực</td>
+          <td style="text-align: left">Amazon Cognito</td>
+          <td style="text-align: left">Quản lý đăng nhập và các nhóm người dùng <code>hr</code>, <code>it</code>, <code>finance</code>.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">API</td>
+          <td style="text-align: left">Amazon API Gateway HTTP API</td>
+          <td style="text-align: left">Tiếp nhận request và kiểm tra JWT bằng Cognito JWT Authorizer.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Xử lý nghiệp vụ</td>
+          <td style="text-align: left">AWS Lambda API</td>
+          <td style="text-align: left">Kiểm tra quyền theo role, tạo departure và xử lý cập nhật task.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Lưu trữ</td>
+          <td style="text-align: left">Amazon DynamoDB</td>
+          <td style="text-align: left">Lưu metadata, task, trạng thái workflow và audit events.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Nhắc việc định kỳ</td>
+          <td style="text-align: left">Amazon EventBridge Scheduler và Sweeper Lambda</td>
+          <td style="text-align: left">Kiểm tra task đang mở theo lịch mỗi giờ trong giai đoạn kiểm thử.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Gửi thông báo</td>
+          <td style="text-align: left">Amazon SNS</td>
+          <td style="text-align: left">Phân phối email nhắc việc đến các địa chỉ đã đăng ký.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Nhật ký</td>
+          <td style="text-align: left">Amazon CloudWatch Logs</td>
+          <td style="text-align: left">Lưu log thực thi Lambda để hỗ trợ kiểm tra hoạt động.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Phân quyền dịch vụ</td>
+          <td style="text-align: left">AWS IAM</td>
+          <td style="text-align: left">Quản lý quyền triển khai và quyền thực thi giữa các thành phần.</td>
+      </tr>
+  </tbody>
+</table>
+<p>Khi HR tạo một departure, hệ thống khởi tạo checklist gồm tám task. Người dùng chỉ xem và xử lý task thuộc phạm vi role được phân công. HR có thể hoàn tất hoặc miễn một task và nhập lý do miễn.</p>
+<h2 id="3-end-to-end-workflow">3. End-to-End Workflow</h2>
+<h3 id="luồng-tạo-và-xử-lý-departure">Luồng tạo và xử lý departure</h3>
 <ol>
-<li><a href="http://localhost:1313/vi/5-workshop/5.1-workshop-overview/">Tổng quan về workshop</a></li>
-<li><a href="http://localhost:1313/vi/5-workshop/5.2-prerequiste/">Chuẩn bị</a></li>
-<li><a href="5.3-S3-vpc/">Truy cập đến S3 từ VPC</a></li>
-<li><a href="5.4-S3-onprem/">Truy cập đến S3 từ TTDL On-premises</a></li>
-<li><a href="5.5-Policy/">VPC Endpoint Policies (làm thêm)</a></li>
+<li>Người dùng đăng nhập vào Frontend bằng tài khoản Amazon Cognito thuộc nhóm HR, IT hoặc Finance.</li>
+<li>HR nhập thông tin departure, bao gồm Employee ID, tên nhân viên, phòng ban, chức danh và ngày làm việc cuối cùng.</li>
+<li>Frontend gửi request đến API Gateway cùng JWT trong header <code>Authorization</code>.</li>
+<li>API Gateway xác thực JWT rồi chuyển request hợp lệ đến Lambda API.</li>
+<li>Lambda API xác định role, kiểm tra quyền và xử lý nghiệp vụ. Khi tạo departure, Lambda khởi tạo tám task và ghi dữ liệu workflow vào DynamoDB.</li>
+<li>IT và Finance xem các task thuộc bộ phận của mình rồi cập nhật trạng thái. HR có thể hoàn tất hoặc miễn task; thao tác quan trọng được ghi vào audit history.</li>
+</ol>
+<h3 id="luồng-nhắc-việc-tự-động">Luồng nhắc việc tự động</h3>
+<ol>
+<li>Trong giai đoạn kiểm thử, EventBridge Scheduler được cấu hình chạy mỗi giờ để gọi Sweeper Lambda.</li>
+<li>Sweeper Lambda truy vấn <code>OpenTasksDueIndex</code> để tìm các task đang mở cần kiểm tra.</li>
+<li>Worker phân loại mức nhắc việc theo thời hạn: trong vòng 24 giờ trước hạn, mới đến hạn hoặc quá hạn theo các khoảng dưới 24 giờ, 24–72 giờ và từ 72 giờ trở lên.</li>
+<li>Worker sử dụng cập nhật có điều kiện trong DynamoDB để giảm việc gửi lặp cùng cấp độ nhắc việc.</li>
+<li>Với task đủ điều kiện, worker gửi thông báo qua SNS. Kết quả thực thi được ghi vào CloudWatch Logs.</li>
+</ol>
+<p>Luồng nhắc việc sử dụng cơ chế at-least-once có kiểm soát trùng lặp; báo cáo không khẳng định việc gửi qua nhiều dịch vụ đạt exactly-once tuyệt đối.</p>
+<h2 id="4-additional-optional">4. Additional (Optional)</h2>
+<p>Các mục sau là hướng phát triển thêm, chưa được xác nhận là đã triển khai trong phạm vi hiện tại:</p>
+<ul>
+<li>Hosting Frontend trên Amazon S3 và Amazon CloudFront; phiên demo hiện chạy Frontend local.</li>
+<li>Tích hợp với hệ thống HRIS bên ngoài; hiện chưa có tích hợp này.</li>
+<li>Thu hẹp IAM permissions theo nguyên tắc quyền tối thiểu sau khi rà soát các quyền thực sự cần thiết.</li>
+<li>Bổ sung dashboard hoặc cảnh báo CloudWatch cho lỗi API và hoạt động của Sweeper.</li>
+<li>Bổ sung cơ chế phục hồi hoặc xử lý thông báo lỗi nếu yêu cầu vận hành cần đến.</li>
+</ul>
+<h2 id="5-cost">5. Cost</h2>
+<p>Các ảnh Billing được dùng trong báo cáo hiển thị số liệu cấp tài khoản. Chúng chưa có bộ lọc theo project, service, tag hoặc stack nên không thể dùng để kết luận chi phí riêng của Offboarding Gatekeeper-Lite.</p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Chỉ số Billing</th>
+          <th style="text-align: right">Giá trị trên ảnh</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">Month-to-date cost</td>
+          <td style="text-align: right">$29.00</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Chi phí cùng kỳ tháng trước</td>
+          <td style="text-align: right">$29.00</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Thay đổi so với cùng kỳ</td>
+          <td style="text-align: right">0%</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Forecast tháng hiện tại</td>
+          <td style="text-align: right">$54.84</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Tổng chi phí tháng trước</td>
+          <td style="text-align: right">$29.41</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Budget đang hoạt động</td>
+          <td style="text-align: right">2, trạng thái OK</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Cost anomaly trong MTD</td>
+          <td style="text-align: right">Không phát hiện</td>
+      </tr>
+  </tbody>
+</table>
+<p>Trang Credits hiển thị $137.91 credit khả dụng, $62.09 đã dùng, $108.88 ước tính còn lại và $91.12 ước tính đã dùng. Đây cũng là số liệu cấp tài khoản; không nên xem các số này là chi phí của riêng ứng dụng.</p>
+<p>Để ước tính chi phí riêng cho dự án, cần dùng cùng một khoảng thời gian khi đối chiếu và lọc theo service hoặc tag dự án, chẳng hạn <code>Project=OffboardingGatekeeper</code> và <code>Environment=dev</code>, sau khi các tag được hỗ trợ đã được kích hoạt làm cost allocation tags.</p>
+<p>Sau kiểm thử, ảnh dọn dẹp xác nhận lịch Sweeper đã bị vô hiệu hóa, alarm CloudWatch và SNS topic cảnh báo đã bị xóa, đồng thời thao tác xóa CloudFormation stack Sweeper đã được khởi tạo. Ảnh chưa xác nhận stack đạt <code>DELETE_COMPLETE</code>; Lambda API và log group của API vẫn còn tại thời điểm chụp.</p>
+<h2 id="nội-dung-workshop">Nội dung Workshop</h2>
+<ol>
+<li><a href="http://localhost:1313/vi/5-workshop/5.1-workshop-overview/">Giới thiệu Workshop</a></li>
+<li><a href="http://localhost:1313/vi/5-workshop/5.2-prerequiste/">Điều kiện tiên quyết và chuẩn bị môi trường</a></li>
+<li><a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/">Kiểm tra các tài nguyên AWS lõi</a></li>
+<li><a href="http://localhost:1313/vi/5-workshop/5.4-testing-and-frontend/">Kiểm thử và chạy giao diện Frontend</a></li>
+<li><a href="http://localhost:1313/vi/5-workshop/5.5-cost-estimation-optimization/">Ước tính và tối ưu chi phí</a></li>
 <li><a href="http://localhost:1313/vi/5-workshop/5.6-cleanup/">Dọn dẹp tài nguyên</a></li>
 </ol>
 
@@ -2115,19 +2247,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="http://localhost:1313/js/clipboard.min.js?1797753748"></script>
-    <script src="http://localhost:1313/js/perfect-scrollbar.min.js?1797753748"></script>
-    <script src="http://localhost:1313/js/perfect-scrollbar.jquery.min.js?1797753748"></script>
-    <script src="http://localhost:1313/js/jquery.sticky.js?1797753748"></script>
-    <script src="http://localhost:1313/js/featherlight.min.js?1797753748"></script>
-    <script src="http://localhost:1313/js/highlight.pack.js?1797753748"></script>
+    <script src="http://localhost:1313/js/clipboard.min.js?1797757436"></script>
+    <script src="http://localhost:1313/js/perfect-scrollbar.min.js?1797757436"></script>
+    <script src="http://localhost:1313/js/perfect-scrollbar.jquery.min.js?1797757436"></script>
+    <script src="http://localhost:1313/js/jquery.sticky.js?1797757436"></script>
+    <script src="http://localhost:1313/js/featherlight.min.js?1797757436"></script>
+    <script src="http://localhost:1313/js/highlight.pack.js?1797757436"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="http://localhost:1313/js/modernizr.custom-3.6.0.js?1797753748"></script>
-    <script src="http://localhost:1313/js/learn.js?1797753748"></script>
-    <script src="http://localhost:1313/js/hugo-learn.js?1797753748"></script>
+    <script src="http://localhost:1313/js/modernizr.custom-3.6.0.js?1797757436"></script>
+    <script src="http://localhost:1313/js/learn.js?1797757436"></script>
+    <script src="http://localhost:1313/js/hugo-learn.js?1797757436"></script>
     
         
-            <script src="http://localhost:1313/mermaid/mermaid.js?1797753748"></script>
+            <script src="http://localhost:1313/mermaid/mermaid.js?1797757436"></script>
         
         <script>
             mermaid.initialize({ startOnLoad: true });
