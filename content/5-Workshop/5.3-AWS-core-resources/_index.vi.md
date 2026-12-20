@@ -8,7 +8,7 @@ pre: " <b> 5.3. </b> "
 
 Sau khi hoàn thành việc chuẩn bị tài khoản AWS, các công cụ phát triển và mã nguồn dự án, bước tiếp theo là kiểm tra những tài nguyên AWS đang được Offboarding Gatekeeper-Lite sử dụng.
 
-Hệ thống được xây dựng bằng cách kết hợp nhiều dịch vụ AWS, trong đó mỗi dịch vụ đảm nhiệm một chức năng riêng. Amazon DynamoDB chịu trách nhiệm lưu trữ dữ liệu workflow; Amazon Cognito quản lý danh tính và xác thực người dùng; AWS IAM kiểm soát quyền truy cập; AWS Lambda xử lý nghiệp vụ; Amazon API Gateway tiếp nhận yêu cầu từ Frontend; Amazon CloudWatch hỗ trợ giám sát; Amazon SNS phân phối thông báo; AWS CloudFormation quản lý stack Sweeper cùng các tài nguyên được khai báo trong template.
+Hệ thống được xây dựng bằng cách kết hợp nhiều dịch vụ AWS, trong đó mỗi dịch vụ đảm nhiệm một chức năng riêng. Amazon DynamoDB chịu trách nhiệm lưu trữ dữ liệu workflow; Amazon Cognito quản lý danh tính và xác thực người dùng; AWS IAM kiểm soát quyền truy cập; AWS Lambda xử lý nghiệp vụ; Amazon API Gateway tiếp nhận yêu cầu từ Frontend; Amazon CloudWatch hỗ trợ giám sát; Amazon SNS phân phối thông báo; AWS CloudFormation quản lý stack Sweeper; Amazon EventBridge Scheduler kích hoạt Sweeper Lambda theo lịch trong giai đoạn kiểm thử.
 
 Mục này hướng dẫn kiểm tra cấu hình, trạng thái và mối liên kết giữa các tài nguyên AWS lõi trước khi tiếp tục vận hành ứng dụng và kiểm thử quy trình nghiệp vụ.
 
@@ -26,6 +26,7 @@ Các dịch vụ được kiểm tra trong mục này bao gồm:
 | 6 | Amazon CloudWatch | Log Groups, Log Streams và Metrics | Lưu nhật ký và hỗ trợ theo dõi hoạt động của Lambda. |
 | 7 | Amazon SNS | SNS Topic và Email Subscription | Phân phối email nhắc nhở đến địa chỉ đã đăng ký. |
 | 8 | AWS CloudFormation | Stack `offboarding-gatekeeper-dev-sweeper` | Quản lý Lambda Sweeper, IAM roles, log group, SNS topic và lịch chạy Scheduler bằng stack. |
+| 9 | Amazon EventBridge Scheduler | Schedule `offboarding-gatekeeper-dev-sweeper-hourly` | Kích hoạt Sweeper Lambda mỗi giờ trong giai đoạn kiểm thử; lịch đã được vô hiệu hóa trong bước dọn dẹp. |
 
 ## 5.3.2. Thông tin môi trường tham chiếu
 
@@ -74,6 +75,7 @@ Các dịch vụ được kiểm tra theo thứ tự đã tổ chức trong thư
 6. **Amazon CloudWatch:** Kiểm tra nhật ký và thông tin giám sát của các Lambda Function.
 7. **Amazon SNS:** Kiểm tra Topic và Email Subscription phục vụ thông báo.
 8. **AWS CloudFormation:** Đối chiếu stack Sweeper, change set, danh sách tài nguyên và các sự kiện triển khai.
+9. **Amazon EventBridge:** Phân biệt Event bus mặc định với Scheduler; đối chiếu lịch Sweeper, target và trạng thái lịch trong các ảnh minh chứng.
 
 Đối với mỗi dịch vụ, người thực hiện cần ghi nhận kết quả từ AWS Console và sử dụng AWS CLI khi cần kiểm tra thêm thông tin kỹ thuật.
 

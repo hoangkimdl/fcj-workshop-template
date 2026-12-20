@@ -8,7 +8,7 @@ pre: " <b> 5.3. </b> "
 
 After preparing the AWS account, development tools, and project source code, the next step is to inspect the AWS resources currently used by Offboarding Gatekeeper-Lite.
 
-The system is built by integrating multiple AWS services, each of which performs a specific responsibility. Amazon DynamoDB stores workflow data; Amazon Cognito manages user identities and authentication; AWS IAM controls access permissions; AWS Lambda processes business logic; Amazon API Gateway receives requests from the frontend; Amazon CloudWatch supports monitoring; and Amazon SNS distributes email notifications.
+The system is built by integrating multiple AWS services, each of which performs a specific responsibility. Amazon DynamoDB stores workflow data; Amazon Cognito manages user identities and authentication; AWS IAM controls access permissions; AWS Lambda processes business logic; Amazon API Gateway receives requests from the frontend; Amazon CloudWatch supports monitoring; Amazon SNS distributes email notifications; AWS CloudFormation manages the Sweeper stack; and Amazon EventBridge Scheduler invokes the Sweeper Lambda on a schedule during testing.
 
 This section provides instructions for inspecting the configuration, status, and relationships between the core AWS resources before proceeding with application operation and business workflow testing.
 
@@ -25,6 +25,8 @@ The AWS services inspected in this section include:
 | 5 | Amazon API Gateway | HTTP API `3winvwsc90` | Receives requests, validates JWTs, and forwards requests to the Lambda API. |
 | 6 | Amazon CloudWatch | Log Groups, Log Streams, and Metrics | Stores execution logs and supports Lambda activity monitoring. |
 | 7 | Amazon SNS | SNS Topic and Email Subscription | Distributes reminder emails to registered email addresses. |
+| 8 | AWS CloudFormation | Stack `offboarding-gatekeeper-dev-sweeper` | Manages the Sweeper Lambda, IAM roles, log group, SNS topic, and Scheduler resources declared in the stack. |
+| 9 | Amazon EventBridge Scheduler | Schedule `offboarding-gatekeeper-dev-sweeper-hourly` | Invokes the Sweeper Lambda hourly during testing; the schedule was disabled during cleanup. |
 
 ## 5.3.2. Reference Environment Information
 
@@ -71,6 +73,8 @@ The services are inspected in the same order as they are organized in the Worksh
 5. **Amazon API Gateway:** Inspect the HTTP API, Routes, JWT Authorizer, Integration, and Stage.
 6. **Amazon CloudWatch:** Inspect execution logs and monitoring information for the Lambda functions.
 7. **Amazon SNS:** Inspect the Topic and Email Subscription used for notifications.
+8. **AWS CloudFormation:** Review the Sweeper stack, change set, resource list, and deployment events.
+9. **Amazon EventBridge:** Distinguish the default event bus from Scheduler; verify the Sweeper schedule, target, and schedule state using the relevant evidence.
 
 For each service, the developer should record the verification results from the AWS Management Console and use AWS CLI commands when additional technical inspection is required.
 
