@@ -2,6 +2,8 @@ baseURL = "http://localhost:1313/"
 relativeURLs = false
 canonifyURLs = true
 defaultContentLanguage = "en"
+timeZone = "Asia/Ho_Chi_Minh"
+buildFuture = true
 
 title = "Internship Report"
 theme = "hugo-theme-learn"

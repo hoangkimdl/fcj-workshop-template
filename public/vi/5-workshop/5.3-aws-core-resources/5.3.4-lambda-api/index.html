@@ -1,0 +1,2216 @@
+<!DOCTYPE html>
+<html lang="vi" class="js csstransforms3d">
+  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="generator" content="Hugo 0.134.3">
+    <meta name="description" content="">
+
+
+    <link rel="icon" href="http://localhost:1313/images/favicon.png" type="image/png">
+
+    <title>AWS Lambda :: Báo cáo thực tập</title>
+
+    
+    <link href="http://localhost:1313/css/nucleus.css?1797741238" rel="stylesheet">
+    <link href="http://localhost:1313/css/fontawesome-all.min.css?1797741238" rel="stylesheet">
+    <link href="http://localhost:1313/css/hybrid.css?1797741238" rel="stylesheet">
+    <link href="http://localhost:1313/css/featherlight.min.css?1797741238" rel="stylesheet">
+    <link href="http://localhost:1313/css/perfect-scrollbar.min.css?1797741238" rel="stylesheet">
+    <link href="http://localhost:1313/css/auto-complete.css?1797741238" rel="stylesheet">
+    <link href="http://localhost:1313/css/atom-one-dark-reasonable.css?1797741238" rel="stylesheet">
+    <link href="http://localhost:1313/css/theme.css?1797741238" rel="stylesheet">
+    <link href="http://localhost:1313/css/tabs.css?1797741238" rel="stylesheet">
+    <link href="http://localhost:1313/css/hugo-theme.css?1797741238" rel="stylesheet">
+    
+    <link href="http://localhost:1313/css/theme-workshop.css?1797741238" rel="stylesheet">
+    
+    <link href="http://localhost:1313/css/vietnamese-font.css?1797741238" rel="stylesheet"><link href="http://localhost:1313/css/table-borders.css?1797741238" rel="stylesheet">
+
+    <script src="http://localhost:1313/js/jquery-3.3.1.min.js?1797741238"></script>
+
+    <style>
+      :root #header + #content > #left > #rlblock_left{
+          display:none !important;
+      }
+      
+    </style>
+    
+  </head>
+  <body class="" data-url="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.4-lambda-api/">
+    <nav id="sidebar" class="showVisitedLinks">
+
+
+
+  <div id="header-wrapper">
+    <div id="header">
+      <a id="logo" href="http://localhost:1313/">
+
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" width="30%"><defs><style>.cls-1{fill:#fff;}.cls-2{fill:#fff;fill-rule:evenodd;}</style></defs><title>AWS-Logo_White-Color</title><path class="cls-1" d="M14.09,10.85a4.7,4.7,0,0,0,.19,1.48,7.73,7.73,0,0,0,.54,1.19.77.77,0,0,1,.12.38.64.64,0,0,1-.32.49l-1,.7a.83.83,0,0,1-.44.15.69.69,0,0,1-.49-.23,3.8,3.8,0,0,1-.6-.77q-.25-.42-.51-1a6.14,6.14,0,0,1-4.89,2.3,4.54,4.54,0,0,1-3.32-1.19,4.27,4.27,0,0,1-1.22-3.2A4.28,4.28,0,0,1,3.61,7.75,6.06,6.06,0,0,1,7.69,6.46a12.47,12.47,0,0,1,1.76.13q.92.13,1.91.36V5.73a3.65,3.65,0,0,0-.79-2.66A3.81,3.81,0,0,0,7.86,2.3a7.71,7.71,0,0,0-1.79.22,12.78,12.78,0,0,0-1.79.57,4.55,4.55,0,0,1-.58.22l-.26,0q-.35,0-.35-.52V2a1.09,1.09,0,0,1,.12-.58,1.2,1.2,0,0,1,.47-.35A10.88,10.88,0,0,1,5.77.32,10.19,10.19,0,0,1,8.36,0a6,6,0,0,1,4.35,1.35,5.49,5.49,0,0,1,1.38,4.09ZM7.34,13.38a5.36,5.36,0,0,0,1.72-.31A3.63,3.63,0,0,0,10.63,12,2.62,2.62,0,0,0,11.19,11a5.63,5.63,0,0,0,.16-1.44v-.7a14.35,14.35,0,0,0-1.53-.28,12.37,12.37,0,0,0-1.56-.1,3.84,3.84,0,0,0-2.47.67A2.34,2.34,0,0,0,5,11a2.35,2.35,0,0,0,.61,1.76A2.4,2.4,0,0,0,7.34,13.38Zm13.35,1.8a1,1,0,0,1-.64-.16,1.3,1.3,0,0,1-.35-.65L15.81,1.51a3,3,0,0,1-.15-.67.36.36,0,0,1,.41-.41H17.7a1,1,0,0,1,.65.16,1.4,1.4,0,0,1,.33.65l2.79,11,2.59-11A1.17,1.17,0,0,1,24.39.6a1.1,1.1,0,0,1,.67-.16H26.4a1.1,1.1,0,0,1,.67.16,1.17,1.17,0,0,1,.32.65L30,12.39,32.88,1.25A1.39,1.39,0,0,1,33.22.6a1,1,0,0,1,.65-.16h1.54a.36.36,0,0,1,.41.41,1.36,1.36,0,0,1,0,.26,3.64,3.64,0,0,1-.12.41l-4,12.86a1.3,1.3,0,0,1-.35.65,1,1,0,0,1-.64.16H29.25a1,1,0,0,1-.67-.17,1.26,1.26,0,0,1-.32-.67L25.67,3.64,23.11,14.34a1.26,1.26,0,0,1-.32.67,1,1,0,0,1-.67.17Zm21.36.44a11.28,11.28,0,0,1-2.56-.29,7.44,7.44,0,0,1-1.92-.67,1,1,0,0,1-.61-.93v-.84q0-.52.38-.52a.9.9,0,0,1,.31.06l.42.17a8.77,8.77,0,0,0,1.83.58,9.78,9.78,0,0,0,2,.2,4.48,4.48,0,0,0,2.43-.55,1.76,1.76,0,0,0,.86-1.57,1.61,1.61,0,0,0-.45-1.16A4.29,4.29,0,0,0,43,9.22l-2.41-.76A5.15,5.15,0,0,1,38,6.78a3.94,3.94,0,0,1-.83-2.41,3.7,3.7,0,0,1,.45-1.85,4.47,4.47,0,0,1,1.19-1.37A5.27,5.27,0,0,1,40.51.29,7.4,7.4,0,0,1,42.6,0a8.87,8.87,0,0,1,1.12.07q.57.07,1.08.19t.95.26a4.27,4.27,0,0,1,.7.29,1.59,1.59,0,0,1,.49.41.94.94,0,0,1,.15.55v.79q0,.52-.38.52a1.76,1.76,0,0,1-.64-.2,7.74,7.74,0,0,0-3.2-.64,4.37,4.37,0,0,0-2.21.47,1.6,1.6,0,0,0-.79,1.48,1.58,1.58,0,0,0,.49,1.18,4.94,4.94,0,0,0,1.83.92L44.55,7a5.08,5.08,0,0,1,2.57,1.6A3.76,3.76,0,0,1,47.9,11a4.21,4.21,0,0,1-.44,1.93,4.4,4.4,0,0,1-1.21,1.47,5.43,5.43,0,0,1-1.85.93A8.25,8.25,0,0,1,42.05,15.62Z"></path><path class="cls-2" d="M45.19,23.81C39.72,27.85,31.78,30,25,30A36.64,36.64,0,0,1,.22,20.57c-.51-.46-.06-1.09.56-.74A49.78,49.78,0,0,0,25.53,26.4,49.23,49.23,0,0,0,44.4,22.53C45.32,22.14,46.1,23.14,45.19,23.81Z"></path><path class="cls-2" d="M47.47,21.21c-.7-.9-4.63-.42-6.39-.21-.53.06-.62-.4-.14-.74,3.13-2.2,8.27-1.57,8.86-.83s-.16,5.89-3.09,8.35c-.45.38-.88.18-.68-.32C46.69,25.8,48.17,22.11,47.47,21.21Z"></path></svg>
+
+</a>
+    </div>
+    
+        <div class="searchbox">
+    <label for="search-by"><i class="fas fa-search"></i></label>
+    <input data-search-input id="search-by" type="search" placeholder="Search...">
+    <span data-search-clear=""><i class="fas fa-times"></i></span>
+</div>
+
+<script type="text/javascript" src="http://localhost:1313/js/lunr.min.js?1797741238"></script>
+<script type="text/javascript" src="http://localhost:1313/js/auto-complete.js?1797741238"></script>
+<script type="text/javascript">
+    
+        var baseurl = "http:\/\/localhost:1313\/\/vi";
+    
+</script>
+<script type="text/javascript" src="http://localhost:1313/js/search.js?1797741238"></script>
+
+    
+  </div>
+  
+    <section id="homelinks">
+      <ul>
+        <li>
+            <a class="padding" href='http://localhost:1313/'><i class='fas fa-home'></i> Home</a>
+        </li>
+      </ul>
+    </section>
+  
+
+    <div class="highlightable">
+    <ul class="topics">
+
+        
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/" title="Nhật ký công việc" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/">
+           <b> 1. </b> Nhật ký công việc
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+        <ul>
+          
+          
+            
+          
+          
+
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.1-week1/" title="Worklog Tuần 1" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.1-week1/">
+           <b> 1.1. </b> Worklog Tuần 1
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.2-week2/" title="Worklog Tuần 2" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.2-week2/">
+           <b> 1.2. </b> Worklog Tuần 2
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.3-week3/" title="Worklog Tuần 3" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.3-week3/">
+           <b> 1.3. </b> Worklog Tuần 3
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.4-week4/" title="Worklog Tuần 4" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.4-week4/">
+           <b> 1.4. </b> Worklog Tuần 4
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.5-week5/" title="Worklog Tuần 5" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.5-week5/">
+           <b> 1.5. </b> Worklog Tuần 5
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.6-week6/" title="Worklog Tuần 6" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.6-week6/">
+           <b> 1.6. </b> Worklog Tuần 6
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.7-week7/" title="Worklog Tuần 7" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.7-week7/">
+           <b> 1.7. </b> Worklog Tuần 7
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.8-week8/" title="Worklog Tuần 8" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.8-week8/">
+           <b> 1.8. </b> Worklog Tuần 8
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.9-week9/" title="Worklog Tuần 9" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.9-week9/">
+           <b> 1.9. </b> Worklog Tuần 9
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.10-week10/" title="Worklog Tuần 10" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.10-week10/">
+           <b> 1.10. </b> Worklog Tuần 10
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.11-week11/" title="Worklog Tuần 11" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.11-week11/">
+           <b> 1.11. </b> Worklog Tuần 11
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/1-worklog/1.12-week12/" title="Worklog Tuần 12" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/1-worklog/1.12-week12/">
+           <b> 1.12. </b> Worklog Tuần 12
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/2-proposal/" title="Bản đề xuất" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/2-proposal/">
+           <b> 2. </b> Bản đề xuất
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-blogsposted/" title="Các bài blogs đã đăng" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/3-blogsposted/">
+           <b> 3. </b> Các bài blogs đã đăng
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+        <ul>
+          
+          
+            
+          
+          
+
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-blogsposted/3.1-blog1/" title="Blog 1" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/3-blogsposted/3.1-blog1/">
+           <b> 3.1. </b> Blog 1
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-blogsposted/3.2-blog2/" title="Blog 2" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/3-blogsposted/3.2-blog2/">
+           <b> 3.2. </b> Blog 2
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/3-blogsposted/3.3-blog3/" title="Blog 3" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/3-blogsposted/3.3-blog3/">
+           <b> 3.3. </b> Blog 3
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/4-eventparticipated/" title="Các events đã tham gia" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/4-eventparticipated/">
+           <b> 4. </b> Các events đã tham gia
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+        <ul>
+          
+          
+            
+          
+          
+
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/4-eventparticipated/4.1-event1/" title="Event 1" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/4-eventparticipated/4.1-event1/">
+           <b> 4.1. </b> Event 1
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/4-eventparticipated/4.2-event2/" title="Event 2" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/4-eventparticipated/4.2-event2/">
+           <b> 4.2. </b> Event 2
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/4-eventparticipated/4.3-event3/" title="Event 3" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/4-eventparticipated/4.3-event3/">
+           <b> 4.3. </b> Event 3
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/" title="Workshop" class="dd-item
+        parent
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/">
+           <b> 5. </b> Workshop
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+        <ul>
+          
+          
+            
+          
+          
+
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.1-workshop-overview/" title="Giới thiệu Workshop" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.1-workshop-overview/">
+           <b> 5.1. </b> Giới thiệu Workshop
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.2-prerequiste/" title="Điều kiện tiên quyết và chuẩn bị môi trường" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.2-prerequiste/">
+           <b> 5.2. </b> Điều kiện tiên quyết và chuẩn bị môi trường
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.3-aws-core-resources/" title="Kiểm tra các tài nguyên AWS lõi" class="dd-item
+        parent
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/">
+           <b> 5.3. </b> Kiểm tra các tài nguyên AWS lõi
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+        <ul>
+          
+          
+            
+          
+          
+
+        
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.3-aws-core-resources/5.3.2-dynamodb/" title="Amazon DynamoDB" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.2-dynamodb/">
+           <b> 5.3.2. </b> Amazon DynamoDB
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.3-aws-core-resources/5.3.3-cognito/" title="Amazon Cognito" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.3-cognito/">
+           <b> 5.3.3. </b> Amazon Cognito
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.3-aws-core-resources/5.3.4-lambda-api/" title="AWS Lambda" class="dd-item
+        
+        active
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.4-lambda-api/">
+           <b> 5.3.4. </b> AWS Lambda
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.3-aws-core-resources/5.3.5-api-gateway/" title="Amazon API Gateway" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.5-api-gateway/">
+           <b> 5.3.5. </b> Amazon API Gateway
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.3-aws-core-resources/5.3.6-cloudwatch/" title="Amazon CloudWatch" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.6-cloudwatch/">
+           <b> 5.3.6. </b> Amazon CloudWatch
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.3-aws-core-resources/5.3.7-sns/" title="Amazon SNS" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.7-sns/">
+           <b> 5.3.7. </b> Amazon SNS
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.3-aws-core-resources/5.3.8-cloudformation/" title="AWS CloudFormation" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.8-cloudformation/">
+           <b> 5.3.8. </b> AWS CloudFormation
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.3-aws-core-resources/5.3.1-iam/" title="AWS Identity and Access Management (IAM)" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.1-iam/">
+           <b> 5.3.1. </b> AWS Identity and Access Management (IAM)
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.4-testing-and-frontend/" title="Kiểm thử và chạy giao diện Frontend" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.4-testing-and-frontend/">
+           <b> 5.4. </b> Kiểm thử và chạy giao diện Frontend
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.5-cost-estimation-optimization/" title="Cost Estimation and Optimization" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.5-cost-estimation-optimization/">
+           <b> 5.5. </b> Cost Estimation and Optimization
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
+        
+        </ul>
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/6-self-evaluation/" title="Tự đánh giá" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/6-self-evaluation/">
+           <b> 6. </b> Tự đánh giá
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+          
+          
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/7-feedback/" title="Chia sẻ, đóng góp ý kiến" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/7-feedback/">
+           <b> 7. </b> Chia sẻ, đóng góp ý kiến
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+          
+        
+    </ul>
+
+    
+    
+      <section id="shortcuts">
+        <h3>More</h3>
+        <ul>
+          
+              <li>
+                  <a class="padding" href="https://awsstudygroup.com"><i class='fab fa-aws'></i> AWS Study Group - Blog</a>
+              </li>
+          
+              <li>
+                  <a class="padding" href="https://www.facebook.com/groups/awsstudygroupfcj"><i class='fab fa-facebook'></i> AWS Study Group - Nhóm FB</a>
+              </li>
+          
+        </ul>
+      </section>
+    
+
+    
+    <section id="prefooter">
+      <hr/>
+      <ul>
+      
+        <li>
+          <a class="padding">
+            <i class="fas fa-language fa-fw"></i>
+          <div class="select-style">
+            <select id="select-language" onchange="location = this.value;">
+          
+          
+          
+              
+              
+                  
+                    
+                    
+                      <option id="en" value="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.4-lambda-api/">English</option>
+                    
+                  
+              
+                  
+              
+          
+              
+              
+                  
+              
+                  
+                    
+                    
+                      <option id="vi" value="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.4-lambda-api/" selected>Tiếng Việt</option>
+                    
+                  
+              
+          
+        </select>
+        <svg version="1.1" id="Capa_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+          width="255px" height="255px" viewBox="0 0 255 255" style="enable-background:new 0 0 255 255;" xml:space="preserve">
+          <g>
+            <g id="arrow-drop-down">
+              <polygon points="0,63.75 127.5,191.25 255,63.75 		" />
+            </g>
+          </g>
+        </svg>
+        </div>
+        </a>
+        </li>
+      
+
+      
+        <li><a class="padding" href="#" data-clear-history-toggle=""><i class="fas fa-history fa-fw"></i> Clear History</a></li>
+      
+      </ul>
+    </section>
+    
+    <section id="footer">
+      <left>
+    <br>
+    <br>
+    <b> Last Updated </b> <br>
+    <i>
+        <font color=orange>20-12-2026</font>
+    </i>
+</left>
+<left>
+    <br>
+    <br>
+    <b> Team </b> <br>
+    <i>
+        <a href="https://www.facebook.com/groups/660548818043427" style="color:orange">First Cloud AI Journey</a>
+    </i>
+</left>
+
+<script async defer src="https://buttons.github.io/buttons.js"></script>
+    </section>
+  </div>
+</nav>
+
+
+
+
+        <section id="body">
+        <div id="overlay"></div>
+        <div class="padding highlightable">
+              
+              <div>
+                <div id="top-bar">
+                
+                
+                <div id="breadcrumbs" itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb">
+                    <span id="sidebar-toggle-span">
+                        <a href="#" id="sidebar-toggle" data-sidebar-toggle="">
+                          <i class="fas fa-bars"></i>
+                        </a>
+                    </span>
+                  
+                  <span id="toc-menu"><i class="fas fa-list-alt"></i></span>
+                  
+                  <span class="links">
+                 
+                 
+                    
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            <a href='http://localhost:1313/vi/'>Báo cáo thực tập</a> > <a href='http://localhost:1313/vi/5-workshop/'>Workshop</a> > <a href='http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/'>Kiểm tra các tài nguyên AWS lõi</a> > AWS Lambda
+          
+        
+          
+        
+          
+        
+          
+        
+                 
+                  </span>
+                </div>
+                
+                    <div class="progress">
+    <div class="wrapper">
+<nav id="TableOfContents">
+  <ul>
+    <li><a href="#a-tạo-lambda-function">a. Tạo Lambda Function</a></li>
+    <li><a href="#b-cập-nhật-mã-và-cấu-hình-function">b. Cập nhật mã và cấu hình Function</a></li>
+    <li><a href="#c-tạo-và-chạy-lambda-test-event">c. Tạo và chạy Lambda test event</a></li>
+    <li><a href="#d-kết-quả-và-giới-hạn-của-minh-chứng">d. Kết quả và giới hạn của minh chứng</a></li>
+  </ul>
+</nav>
+    </div>
+</div>
+
+                
+              </div>
+            </div>
+            
+        <div id="head-tags">
+        
+        </div>
+        
+        <div id="body-inner">
+          
+            <h1>
+              
+              AWS Lambda
+            </h1>
+          
+
+        
+
+
+
+	<h1 id="534-triển-khai-và-kiểm-thử-aws-lambda-cho-api">5.3.4. Triển khai và kiểm thử AWS Lambda cho API</h1>
+<h2 id="a-tạo-lambda-function">a. Tạo Lambda Function</h2>
+<p>Trong AWS Console tại Region Singapore (<code>ap-southeast-1</code>), Function <code>offboarding-gatekeeper-dev-api</code> được tạo theo lựa chọn <strong>Author from scratch</strong>. Console sau đó hiển thị thông báo tạo Function thành công.</p>
+<p><img alt="Biểu mẫu tạo Lambda Function từ đầu" src="../../../../images/lambda-function-create-form.png"></p>
+<p><em>Hình 5.3.4.1. Tùy chọn tạo Function từ đầu và tên <code>offboarding-gatekeeper-dev-api</code> trong biểu mẫu.</em></p>
+<p><img alt="AWS Console xác nhận Function đã được tạo" src="../../../../images/lambda-function-created.png"></p>
+<p><em>Hình 5.3.4.2. AWS Console xác nhận tạo thành công Function <code>offboarding-gatekeeper-dev-api</code>.</em></p>
+<p>Trong cấu hình Function, mục <strong>Custom execution role</strong> hiển thị role <code>offboarding-gatekeeper-dev-lambda-role</code> được chọn. Role này cũng được mô tả trong mục IAM 5.3.1; ảnh ở đây ghi nhận lựa chọn role trên cấu hình Lambda.</p>
+<p><img alt="Custom execution role được chọn cho Function" src="../../../../images/lambda-execution-role-setting.png"></p>
+<p><em>Hình 5.3.4.3. Role <code>offboarding-gatekeeper-dev-lambda-role</code> được chọn trong cấu hình Function.</em></p>
+<h2 id="b-cập-nhật-mã-và-cấu-hình-function">b. Cập nhật mã và cấu hình Function</h2>
+<p>Màn hình cập nhật mã cho thấy gói <code>offboarding-gatekeeper-lambda.zip</code> đã được chọn để tải lên; dung lượng hiển thị là <strong>19.44 MB</strong>. Sau bước này, AWS Console báo cập nhật Function thành công.</p>
+<p><img alt="Gói ZIP được chọn để cập nhật mã Lambda" src="../../../../images/lambda-package-selected.png"></p>
+<p><em>Hình 5.3.4.4. Gói <code>offboarding-gatekeeper-lambda.zip</code> (19.44 MB) được chọn trong hộp thoại cập nhật mã.</em></p>
+<p><img alt="AWS Console xác nhận cập nhật Function thành công" src="../../../../images/lambda-update-success.png"></p>
+<p><em>Hình 5.3.4.5. AWS Console xác nhận cập nhật Function <code>offboarding-gatekeeper-dev-api</code> thành công.</em></p>
+<p>Ảnh runtime sau lần cập nhật sau cùng hiển thị:</p>
+<ul>
+<li>Runtime: <strong>Python 3.12</strong>.</li>
+<li>Handler: <code>src.api.app.lambda_handler</code>.</li>
+<li>Architecture: <strong>x86_64</strong>.</li>
+</ul>
+<p>Một ảnh runtime trước đó còn hiển thị handler <code>lambda_function.lambda_handler</code>; ảnh sau khi cập nhật runtime xác nhận giá trị đang hiển thị là <code>src.api.app.lambda_handler</code>. Báo cáo dùng giá trị trong ảnh sau cùng, không gộp hai trạng thái handler.</p>
+<p><img alt="Runtime, handler và architecture sau cập nhật" src="../../../../images/lambda-runtime-handler.png"></p>
+<p><em>Hình 5.3.4.6. Màn hình runtime sau cập nhật ghi Python 3.12, handler <code>src.api.app.lambda_handler</code> và architecture <code>x86_64</code>.</em></p>
+<p>Trang General configuration hiển thị mô tả <strong>Handles employee offboarding API requests.</strong>, bộ nhớ <strong>256 MB</strong>, ephemeral storage <strong>512 MB</strong>, timeout <strong>15 giây</strong> và SnapStart <strong>None</strong>.</p>
+<p><img alt="Cấu hình cơ bản của Lambda Function" src="../../../../images/lambda-basic-settings.png"></p>
+<p><em>Hình 5.3.4.7. Các thông số General configuration hiển thị sau khi cập nhật.</em></p>
+<p>Function có một biến môi trường:</p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Key</th>
+          <th style="text-align: left">Value</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left"><code>TABLE_NAME</code></td>
+          <td style="text-align: left"><code>offboarding-gatekeeper-dev</code></td>
+      </tr>
+  </tbody>
+</table>
+<p><img alt="Biến môi trường TABLE_NAME của Function" src="../../../../images/lambda-table-environment-variable.png"></p>
+<p><em>Hình 5.3.4.8. AWS Console hiển thị <code>TABLE_NAME=offboarding-gatekeeper-dev</code>.</em></p>
+<p>Trong trang này, AWS Console cũng ghi các environment variables được mã hóa khi lưu bằng Lambda service key mặc định.</p>
+<p>Trong terminal cục bộ, ảnh ghi nhận kiểm tra handler cho kết quả <code>Lambda handler: OK</code> và kiểm tra checklist cho kết quả <code>Checklist: OK - 8 tasks</code>. Đây là kết quả của lệnh kiểm tra được hiển thị trong terminal; ảnh không thể hiện toàn bộ một lần chạy test suite.</p>
+<p><img alt="Kết quả kiểm tra handler và checklist tại máy cục bộ" src="../../../../images/lambda-local-handler-check.png"></p>
+<p><em>Hình 5.3.4.9. Terminal hiển thị handler hợp lệ và checklist có 8 task.</em></p>
+<h2 id="c-tạo-và-chạy-lambda-test-event">c. Tạo và chạy Lambda test event</h2>
+<p>Trong Lambda Console, test event <code>Offboarding-SmokeTest</code> được cấu hình là <strong>Synchronous</strong> và <strong>Private</strong>. Đây là event thử nghiệm trong Lambda Console, không phải bằng chứng cho thấy API Gateway đã được gọi.</p>
+<p><img alt="Cấu hình Lambda test event" src="../../../../images/lambda-test-event-settings.png"></p>
+<p><em>Hình 5.3.4.10. Test event <code>Offboarding-SmokeTest</code> dùng invocation đồng bộ và phạm vi chia sẻ Private.</em></p>
+<p>Event JSON dùng định dạng API Gateway payload <strong>2.0</strong>, với route key <code>GET /__smoke_test_not_found</code> và path <code>/__smoke_test_not_found</code>.</p>
+<p><img alt="JSON của test event" src="../../../../images/lambda-test-event-json.png"></p>
+<p><em>Hình 5.3.4.11. Payload thử nghiệm mô phỏng một yêu cầu GET tới route có tên <code>__smoke_test_not_found</code>.</em></p>
+<p>AWS Console xác nhận event <code>Offboarding-SmokeTest</code> đã được lưu.</p>
+<p><img alt="AWS Console xác nhận đã lưu test event" src="../../../../images/lambda-test-event-saved.png"></p>
+<p><em>Hình 5.3.4.12. Thông báo xác nhận test event đã được lưu.</em></p>
+<p>Khi chạy event, Lambda Console báo <strong>Executing function: succeeded</strong>. Tuy nhiên, response của handler là HTTP <code>404</code> với nội dung <code>API route not found.</code> Vì payload gọi route có tên <code>__smoke_test_not_found</code>, kết quả này chứng minh Function đã được invoke và trả về phản hồi cho route không tìm thấy; nó <strong>không</strong> chứng minh một API nghiệp vụ hợp lệ đã trả về thành công <code>2xx</code>.</p>
+<p><img alt="Kết quả chạy test event" src="../../../../images/lambda-test-result.png"></p>
+<p><em>Hình 5.3.4.13. Invocation hoàn tất nhưng response là HTTP 404 <code>API route not found.</code></em></p>
+<h2 id="d-kết-quả-và-giới-hạn-của-minh-chứng">d. Kết quả và giới hạn của minh chứng</h2>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Hạng mục</th>
+          <th style="text-align: left">Kết quả thể hiện trong ảnh</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">Function</td>
+          <td style="text-align: left"><code>offboarding-gatekeeper-dev-api</code> được tạo và AWS Console xác nhận cập nhật thành công.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Runtime</td>
+          <td style="text-align: left">Python 3.12, handler <code>src.api.app.lambda_handler</code>, architecture <code>x86_64</code> trên ảnh sau cập nhật.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Cấu hình</td>
+          <td style="text-align: left">256 MB memory, 512 MB ephemeral storage, timeout 15 giây, SnapStart None.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Execution role</td>
+          <td style="text-align: left">Cấu hình Lambda hiển thị role <code>offboarding-gatekeeper-dev-lambda-role</code> được chọn.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Biến môi trường</td>
+          <td style="text-align: left"><code>TABLE_NAME=offboarding-gatekeeper-dev</code>; Console ghi environment variables được mã hóa khi lưu bằng Lambda service key mặc định.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Kiểm tra cục bộ</td>
+          <td style="text-align: left">Terminal ghi <code>Lambda handler: OK</code> và checklist có 8 task; ảnh không cho thấy toàn bộ test suite.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Lambda test event</td>
+          <td style="text-align: left">Event riêng tư <code>Offboarding-SmokeTest</code> được lưu và chạy đồng bộ; invocation hoàn tất với response HTTP 404 cho route thử nghiệm không tồn tại.</td>
+      </tr>
+  </tbody>
+</table>
+<p>Các ảnh chưa chứng minh API Gateway đã được nối với Function hoặc một route nghiệp vụ đã được kiểm thử thành công. Do đó, kết quả <code>404</code> trong test event được ghi đúng như response quan sát được, không xem là bằng chứng cho một yêu cầu API thành công.</p>
+
+
+
+
+
+<footer class=" footline" >
+	
+</footer>
+
+        
+        </div>
+        
+
+      </div>
+
+    <div id="navigation">
+        
+        
+
+        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+
+        
+
+
+	 
+	 
+		
+			<a class="nav nav-prev" href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.3-cognito/" title="Amazon Cognito"> <i class="fa fa-chevron-left"></i></a>
+		
+		
+			<a class="nav nav-next" href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.5-api-gateway/" title="Amazon API Gateway" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
+		
+	
+    </div>
+
+    </section>
+
+    <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
+      <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
+    </div>
+    <script src="http://localhost:1313/js/clipboard.min.js?1797741238"></script>
+    <script src="http://localhost:1313/js/perfect-scrollbar.min.js?1797741238"></script>
+    <script src="http://localhost:1313/js/perfect-scrollbar.jquery.min.js?1797741238"></script>
+    <script src="http://localhost:1313/js/jquery.sticky.js?1797741238"></script>
+    <script src="http://localhost:1313/js/featherlight.min.js?1797741238"></script>
+    <script src="http://localhost:1313/js/highlight.pack.js?1797741238"></script>
+    <script>hljs.initHighlightingOnLoad();</script>
+    <script src="http://localhost:1313/js/modernizr.custom-3.6.0.js?1797741238"></script>
+    <script src="http://localhost:1313/js/learn.js?1797741238"></script>
+    <script src="http://localhost:1313/js/hugo-learn.js?1797741238"></script>
+    
+        
+            <script src="http://localhost:1313/mermaid/mermaid.js?1797741238"></script>
+        
+        <script>
+            mermaid.initialize({ startOnLoad: true });
+        </script>
+    
+    <script>
+  (function (i, s, o, g, r, a, m) {
+    i["GoogleAnalyticsObject"] = r;
+    ((i[r] =
+      i[r] ||
+      function () {
+        (i[r].q = i[r].q || []).push(arguments);
+      }),
+      (i[r].l = 1 * new Date()));
+    ((a = s.createElement(o)), (m = s.getElementsByTagName(o)[0]));
+    a.async = 1;
+    a.src = g;
+    m.parentNode.insertBefore(a, m);
+  })(
+    window,
+    document,
+    "script",
+    "https://www.google-analytics.com/analytics.js",
+    "ga",
+  );
+
+  ga("create", "UA-158079754-2", "auto");
+  ga("send", "pageview");
+</script>
+  </body>
+</html>

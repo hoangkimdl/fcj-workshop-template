@@ -3,7 +3,7 @@
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>http://localhost:1313/vi/3-blogsposted/3.1-blog1/</loc>
-    <lastmod>2026-11-10T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-10T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -16,7 +16,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/1-worklog/</loc>
-    <lastmod>2026-11-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-09T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -29,7 +29,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/4-eventparticipated/4.1-event1/</loc>
-    <lastmod>2026-10-02T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-02T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -42,7 +42,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/</loc>
-    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-01T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -55,7 +55,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.1-week1/</loc>
-    <lastmod>2026-10-01T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-01T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -67,8 +67,21 @@
                 href="http://localhost:1313/vi/1-worklog/1.1-week1/"
                 />
   </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.2-dynamodb/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.2-dynamodb/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.2-dynamodb/"
+                />
+  </url><url>
     <loc>http://localhost:1313/vi/2-proposal/</loc>
-    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -81,7 +94,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/3-blogsposted/3.2-blog2/</loc>
-    <lastmod>2026-11-20T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-20T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -94,7 +107,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/4-eventparticipated/4.2-event2/</loc>
-    <lastmod>2026-10-24T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-24T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -107,7 +120,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.2-week2/</loc>
-    <lastmod>2026-10-05T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-05T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -119,8 +132,21 @@
                 href="http://localhost:1313/vi/1-worklog/1.2-week2/"
                 />
   </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.3-cognito/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.3-cognito/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.3-cognito/"
+                />
+  </url><url>
     <loc>http://localhost:1313/vi/3-blogsposted/3.3-blog3/</loc>
-    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-18T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -133,7 +159,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/4-eventparticipated/4.3-event3/</loc>
-    <lastmod>2026-11-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-14T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -146,7 +172,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.3-week3/</loc>
-    <lastmod>2026-10-12T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-12T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -159,7 +185,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/3-blogsposted/</loc>
-    <lastmod>2024-01-01T00:00:00+00:00</lastmod>
+    <lastmod>2024-01-01T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -171,8 +197,21 @@
                 href="http://localhost:1313/vi/3-blogsposted/"
                 />
   </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.4-lambda-api/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.4-lambda-api/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.4-lambda-api/"
+                />
+  </url><url>
     <loc>http://localhost:1313/vi/4-eventparticipated/</loc>
-    <lastmod>2026-12-19T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-19T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -185,7 +224,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.4-week4/</loc>
-    <lastmod>2026-10-19T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-19T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -197,8 +236,21 @@
                 href="http://localhost:1313/vi/1-worklog/1.4-week4/"
                 />
   </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.5-api-gateway/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.5-api-gateway/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.5-api-gateway/"
+                />
+  </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.5-week5/</loc>
-    <lastmod>2026-10-26T00:00:00+00:00</lastmod>
+    <lastmod>2026-10-26T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -211,7 +263,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/5-workshop/</loc>
-    <lastmod>2024-01-01T00:00:00+00:00</lastmod>
+    <lastmod>2024-01-01T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -223,8 +275,21 @@
                 href="http://localhost:1313/vi/5-workshop/"
                 />
   </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.6-cloudwatch/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.6-cloudwatch/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.6-cloudwatch/"
+                />
+  </url><url>
     <loc>http://localhost:1313/vi/6-self-evaluation/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-17T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -237,7 +302,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.6-week6/</loc>
-    <lastmod>2026-11-02T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-02T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -249,8 +314,21 @@
                 href="http://localhost:1313/vi/1-worklog/1.6-week6/"
                 />
   </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.7-sns/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.7-sns/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.7-sns/"
+                />
+  </url><url>
     <loc>http://localhost:1313/vi/7-feedback/</loc>
-    <lastmod>2026-12-17T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-17T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -263,7 +341,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.7-week7/</loc>
-    <lastmod>2026-11-09T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-09T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -275,8 +353,11 @@
                 href="http://localhost:1313/vi/1-worklog/1.7-week7/"
                 />
   </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.8-cloudformation/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+  </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.8-week8/</loc>
-    <lastmod>2026-11-16T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-16T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -289,7 +370,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.9-week9/</loc>
-    <lastmod>2026-11-23T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-23T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -301,8 +382,21 @@
                 href="http://localhost:1313/vi/1-worklog/1.9-week9/"
                 />
   </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.1-workshop-overview/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.1-workshop-overview/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.1-workshop-overview/"
+                />
+  </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.10-week10/</loc>
-    <lastmod>2026-11-30T00:00:00+00:00</lastmod>
+    <lastmod>2026-11-30T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -315,7 +409,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.11-week11/</loc>
-    <lastmod>2026-12-07T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-07T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -328,7 +422,7 @@
                 />
   </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.12-week12/</loc>
-    <lastmod>2026-12-14T00:00:00+00:00</lastmod>
+    <lastmod>2026-12-14T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -340,19 +434,8 @@
                 href="http://localhost:1313/vi/1-worklog/1.12-week12/"
                 />
   </url><url>
-    <loc>http://localhost:1313/vi/5-workshop/5.1-workshop-overview/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en"
-                href="http://localhost:1313/5-workshop/5.1-workshop-overview/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="vi"
-                href="http://localhost:1313/vi/5-workshop/5.1-workshop-overview/"
-                />
-  </url><url>
     <loc>http://localhost:1313/vi/5-workshop/5.2-prerequiste/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en"
@@ -363,6 +446,38 @@
                 hreflang="vi"
                 href="http://localhost:1313/vi/5-workshop/5.2-prerequiste/"
                 />
+  </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.1-iam/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.1-iam/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.1-iam/"
+                />
+  </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.4-testing-and-frontend/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+  </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.5-cost-estimation-optimization/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
   </url><url>
     <loc>http://localhost:1313/vi/categories/</loc>
     <xhtml:link
