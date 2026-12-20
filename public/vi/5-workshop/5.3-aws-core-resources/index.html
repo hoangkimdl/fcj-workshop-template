@@ -12,22 +12,22 @@
     <title>Kiểm tra các tài nguyên AWS lõi :: Báo cáo thực tập</title>
 
     
-    <link href="http://localhost:1313/css/nucleus.css?1797757351" rel="stylesheet">
-    <link href="http://localhost:1313/css/fontawesome-all.min.css?1797757351" rel="stylesheet">
-    <link href="http://localhost:1313/css/hybrid.css?1797757351" rel="stylesheet">
-    <link href="http://localhost:1313/css/featherlight.min.css?1797757351" rel="stylesheet">
-    <link href="http://localhost:1313/css/perfect-scrollbar.min.css?1797757351" rel="stylesheet">
-    <link href="http://localhost:1313/css/auto-complete.css?1797757351" rel="stylesheet">
-    <link href="http://localhost:1313/css/atom-one-dark-reasonable.css?1797757351" rel="stylesheet">
-    <link href="http://localhost:1313/css/theme.css?1797757351" rel="stylesheet">
-    <link href="http://localhost:1313/css/tabs.css?1797757351" rel="stylesheet">
-    <link href="http://localhost:1313/css/hugo-theme.css?1797757351" rel="stylesheet">
+    <link href="http://localhost:1313/css/nucleus.css?1797760929" rel="stylesheet">
+    <link href="http://localhost:1313/css/fontawesome-all.min.css?1797760929" rel="stylesheet">
+    <link href="http://localhost:1313/css/hybrid.css?1797760929" rel="stylesheet">
+    <link href="http://localhost:1313/css/featherlight.min.css?1797760929" rel="stylesheet">
+    <link href="http://localhost:1313/css/perfect-scrollbar.min.css?1797760929" rel="stylesheet">
+    <link href="http://localhost:1313/css/auto-complete.css?1797760929" rel="stylesheet">
+    <link href="http://localhost:1313/css/atom-one-dark-reasonable.css?1797760929" rel="stylesheet">
+    <link href="http://localhost:1313/css/theme.css?1797760929" rel="stylesheet">
+    <link href="http://localhost:1313/css/tabs.css?1797760929" rel="stylesheet">
+    <link href="http://localhost:1313/css/hugo-theme.css?1797760929" rel="stylesheet">
     
-    <link href="http://localhost:1313/css/theme-workshop.css?1797757351" rel="stylesheet">
+    <link href="http://localhost:1313/css/theme-workshop.css?1797760929" rel="stylesheet">
     
-    <link href="http://localhost:1313/css/vietnamese-font.css?1797757351" rel="stylesheet"><link href="http://localhost:1313/css/table-borders.css?1797757351" rel="stylesheet">
+    <link href="http://localhost:1313/css/vietnamese-font.css?1797760929" rel="stylesheet"><link href="http://localhost:1313/css/table-borders.css?1797760929" rel="stylesheet">
 
-    <script src="http://localhost:1313/js/jquery-3.3.1.min.js?1797757351"></script>
+    <script src="http://localhost:1313/js/jquery-3.3.1.min.js?1797760929"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -57,14 +57,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="http://localhost:1313/js/lunr.min.js?1797757351"></script>
-<script type="text/javascript" src="http://localhost:1313/js/auto-complete.js?1797757351"></script>
+<script type="text/javascript" src="http://localhost:1313/js/lunr.min.js?1797760929"></script>
+<script type="text/javascript" src="http://localhost:1313/js/auto-complete.js?1797760929"></script>
 <script type="text/javascript">
     
         var baseurl = "http:\/\/localhost:1313\/\/vi";
     
 </script>
-<script type="text/javascript" src="http://localhost:1313/js/search.js?1797757351"></script>
+<script type="text/javascript" src="http://localhost:1313/js/search.js?1797760929"></script>
 
     
   </div>
@@ -1068,6 +1068,34 @@
 
             
           
+            
+            
+
+
+
+
+ 
+  
+    
+    <li data-nav-id="/vi/5-workshop/5.3-aws-core-resources/5.3.9-eventbridge/" title="Amazon EventBridge" class="dd-item
+        
+        
+        
+        ">
+      <a href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.9-eventbridge/">
+           <b> 5.3.9. </b> Amazon EventBridge
+          
+            <i class="fas fa-check read-icon"></i>
+          
+      </a>
+      
+      
+    </li>
+  
+ 
+
+            
+          
         
         </ul>
       
@@ -1402,7 +1430,7 @@
 
 
 	<p>Sau khi hoàn thành việc chuẩn bị tài khoản AWS, các công cụ phát triển và mã nguồn dự án, bước tiếp theo là kiểm tra những tài nguyên AWS đang được Offboarding Gatekeeper-Lite sử dụng.</p>
-<p>Hệ thống được xây dựng bằng cách kết hợp nhiều dịch vụ AWS, trong đó mỗi dịch vụ đảm nhiệm một chức năng riêng. Amazon DynamoDB chịu trách nhiệm lưu trữ dữ liệu workflow; Amazon Cognito quản lý danh tính và xác thực người dùng; AWS IAM kiểm soát quyền truy cập; AWS Lambda xử lý nghiệp vụ; Amazon API Gateway tiếp nhận yêu cầu từ Frontend; Amazon CloudWatch hỗ trợ giám sát; Amazon SNS phân phối thông báo; AWS CloudFormation quản lý stack Sweeper cùng các tài nguyên được khai báo trong template.</p>
+<p>Hệ thống được xây dựng bằng cách kết hợp nhiều dịch vụ AWS, trong đó mỗi dịch vụ đảm nhiệm một chức năng riêng. Amazon DynamoDB chịu trách nhiệm lưu trữ dữ liệu workflow; Amazon Cognito quản lý danh tính và xác thực người dùng; AWS IAM kiểm soát quyền truy cập; AWS Lambda xử lý nghiệp vụ; Amazon API Gateway tiếp nhận yêu cầu từ Frontend; Amazon CloudWatch hỗ trợ giám sát; Amazon SNS phân phối thông báo; AWS CloudFormation quản lý stack Sweeper; Amazon EventBridge Scheduler kích hoạt Sweeper Lambda theo lịch trong giai đoạn kiểm thử.</p>
 <p>Mục này hướng dẫn kiểm tra cấu hình, trạng thái và mối liên kết giữa các tài nguyên AWS lõi trước khi tiếp tục vận hành ứng dụng và kiểm thử quy trình nghiệp vụ.</p>
 <h2 id="531-phạm-vi-kiểm-tra">5.3.1. Phạm vi kiểm tra</h2>
 <p>Các dịch vụ được kiểm tra trong mục này bao gồm:</p>
@@ -1463,6 +1491,12 @@
           <td style="text-align: left">AWS CloudFormation</td>
           <td style="text-align: left">Stack <code>offboarding-gatekeeper-dev-sweeper</code></td>
           <td style="text-align: left">Quản lý Lambda Sweeper, IAM roles, log group, SNS topic và lịch chạy Scheduler bằng stack.</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">9</td>
+          <td style="text-align: left">Amazon EventBridge Scheduler</td>
+          <td style="text-align: left">Schedule <code>offboarding-gatekeeper-dev-sweeper-hourly</code></td>
+          <td style="text-align: left">Kích hoạt Sweeper Lambda mỗi giờ trong giai đoạn kiểm thử; lịch đã được vô hiệu hóa trong bước dọn dẹp.</td>
       </tr>
   </tbody>
 </table>
@@ -1550,6 +1584,7 @@
 <li><strong>Amazon CloudWatch:</strong> Kiểm tra nhật ký và thông tin giám sát của các Lambda Function.</li>
 <li><strong>Amazon SNS:</strong> Kiểm tra Topic và Email Subscription phục vụ thông báo.</li>
 <li><strong>AWS CloudFormation:</strong> Đối chiếu stack Sweeper, change set, danh sách tài nguyên và các sự kiện triển khai.</li>
+<li><strong>Amazon EventBridge:</strong> Phân biệt Event bus mặc định với Scheduler; đối chiếu lịch Sweeper, target và trạng thái lịch trong các ảnh minh chứng.</li>
 </ol>
 <p>Đối với mỗi dịch vụ, người thực hiện cần ghi nhận kết quả từ AWS Console và sử dụng AWS CLI khi cần kiểm tra thêm thông tin kỹ thuật.</p>
 <h2 id="535-kết-quả-mong-đợi">5.3.5. Kết quả mong đợi</h2>
@@ -2149,6 +2184,22 @@
             
         
                     
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
             
         
                     
@@ -2257,19 +2308,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="http://localhost:1313/js/clipboard.min.js?1797757351"></script>
-    <script src="http://localhost:1313/js/perfect-scrollbar.min.js?1797757351"></script>
-    <script src="http://localhost:1313/js/perfect-scrollbar.jquery.min.js?1797757351"></script>
-    <script src="http://localhost:1313/js/jquery.sticky.js?1797757351"></script>
-    <script src="http://localhost:1313/js/featherlight.min.js?1797757351"></script>
-    <script src="http://localhost:1313/js/highlight.pack.js?1797757351"></script>
+    <script src="http://localhost:1313/js/clipboard.min.js?1797760929"></script>
+    <script src="http://localhost:1313/js/perfect-scrollbar.min.js?1797760929"></script>
+    <script src="http://localhost:1313/js/perfect-scrollbar.jquery.min.js?1797760929"></script>
+    <script src="http://localhost:1313/js/jquery.sticky.js?1797760929"></script>
+    <script src="http://localhost:1313/js/featherlight.min.js?1797760929"></script>
+    <script src="http://localhost:1313/js/highlight.pack.js?1797760929"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="http://localhost:1313/js/modernizr.custom-3.6.0.js?1797757351"></script>
-    <script src="http://localhost:1313/js/learn.js?1797757351"></script>
-    <script src="http://localhost:1313/js/hugo-learn.js?1797757351"></script>
+    <script src="http://localhost:1313/js/modernizr.custom-3.6.0.js?1797760929"></script>
+    <script src="http://localhost:1313/js/learn.js?1797760929"></script>
+    <script src="http://localhost:1313/js/hugo-learn.js?1797760929"></script>
     
         
-            <script src="http://localhost:1313/mermaid/mermaid.js?1797757351"></script>
+            <script src="http://localhost:1313/mermaid/mermaid.js?1797760929"></script>
         
         <script>
             mermaid.initialize({ startOnLoad: true });

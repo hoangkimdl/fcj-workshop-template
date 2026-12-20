@@ -392,6 +392,19 @@
                 href="http://localhost:1313/vi/1-worklog/1.8-week8/"
                 />
   </url><url>
+    <loc>http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.9-eventbridge/</loc>
+    <lastmod>2026-12-20T00:00:00+07:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en"
+                href="http://localhost:1313/5-workshop/5.3-aws-core-resources/5.3.9-eventbridge/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="vi"
+                href="http://localhost:1313/vi/5-workshop/5.3-aws-core-resources/5.3.9-eventbridge/"
+                />
+  </url><url>
     <loc>http://localhost:1313/vi/1-worklog/1.9-week9/</loc>
     <lastmod>2026-11-23T00:00:00+07:00</lastmod>
     <xhtml:link
