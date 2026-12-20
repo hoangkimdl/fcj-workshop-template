@@ -23,7 +23,7 @@ Billing Home records a **Month-to-date cost** of **$29.00**. The cost for the sa
 | Last month's total cost | $29.41 | Total cost for the previous month as displayed on Billing Home. |
 | Forecast change compared with last month | +86% | Percentage increase displayed by Billing Home. |
 
-![Billing Home showing MTD cost, monthly forecast, budget status, and cost anomalies](../../../images/cost-account-summary.png)
+![Billing Home showing MTD cost, monthly forecast, budget status, and cost anomalies](../../images/cost-account-summary.png)
 
 *Figure 5.5.1. Billing Home displays an MTD cost of $29.00, a monthly forecast of $54.84, two active budgets in the OK state, and no detected cost anomalies during the displayed MTD period.*
 
@@ -42,13 +42,13 @@ The Credits page displays the following figures in its Summary section:
 
 The AWS Console notes that estimated values are updated approximately every 24 hours, while the total figures are updated when the monthly bill is finalized. Therefore, the values above represent a snapshot at the time of capture and should not be directly added to or subtracted from the forecast to derive the net cost of the application.
 
-![Credits summary showing available and used balances](../../../images/cost-credits-summary.png)
+![Credits summary showing available and used balances](../../images/cost-credits-summary.png)
 
 *Figure 5.5.2. The Credits page displays the available credits, amount used, and two estimated values.*
 
 The list records **6 active credits**. One visible entry is named **Explore AWS: Launch an instance using EC2**, with an issued value of **$20.00**, a start date of **10/08/2026**, an expiration date of **10/08/2027**, and an **Active** status. This is one credit entry in the list, not the complete set of six credits.
 
-![An active EC2 credit with its start and expiration dates](../../../images/cost-active-credit-example.png)
+![An active EC2 credit with its start and expiration dates](../../images/cost-active-credit-example.png)
 
 *Figure 5.5.3. The EC2 credit entry displays a value of $20.00, an Active status, and its validity period.*
 

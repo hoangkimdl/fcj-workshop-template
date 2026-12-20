@@ -344,13 +344,13 @@ Programming languages, platforms, and tools may change over time, but problem-so
 Through this event, I gained additional motivation to improve my technical knowledge, proactively explore new technologies, and develop my professional skills. Most importantly, I now have a clearer understanding that the goal of software development is not merely to complete assigned features, but also to create products that are reliable, secure, and genuinely valuable to users.
 
 **Some photos taken during the event:**
-![Ảnh tham gia sư kiện](../../../images/event1_1.jpg)
-![Ảnh tham gia sư kiện](../../../images/event1_2.jpg)
-![Ảnh tham gia sư kiện](../../../images/event1_3.jpg)
-![Ảnh tham gia sư kiện](../../../images/event1_4.jpg)
-![Ảnh tham gia sư kiện](../../../images/event1_5.jpg)
-![Ảnh tham gia sư kiện](../../../images/event1_6.jpg)
-![Ảnh tham gia sư kiện](../../../images/event1_7.jpg)
+![Ảnh tham gia sư kiện](../../images/event1_1.jpg)
+![Ảnh tham gia sư kiện](../../images/event1_2.jpg)
+![Ảnh tham gia sư kiện](../../images/event1_3.jpg)
+![Ảnh tham gia sư kiện](../../images/event1_4.jpg)
+![Ảnh tham gia sư kiện](../../images/event1_5.jpg)
+![Ảnh tham gia sư kiện](../../images/event1_6.jpg)
+![Ảnh tham gia sư kiện](../../images/event1_7.jpg)
 
 **Conclusion:**
 

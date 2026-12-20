@@ -14,11 +14,11 @@ The Amazon SNS topic `offboarding-gatekeeper-dev-alarm-notifications` is used as
 
 The AWS Console displays the topic `offboarding-gatekeeper-dev-alarm-notifications` with the **Standard** type. The topic details page shows one subscription using the **EMAIL** protocol with a **Confirmed** status. The endpoint address is hidden in the report screenshots.
 
-![SNS Standard topic in the topic list](../../../../images/sns-topic-list.png)
+![SNS Standard topic in the topic list](../../../images/sns-topic-list.png)
 
 *Figure 5.3.7.1. The `offboarding-gatekeeper-dev-alarm-notifications` topic is displayed with the Standard type.*
 
-![Confirmed email subscription](../../../../images/sns-subscription-confirmed.png)
+![Confirmed email subscription](../../../images/sns-subscription-confirmed.png)
 
 *Figure 5.3.7.2. The topic has one EMAIL protocol subscription with a Confirmed status; the endpoint address is hidden.*
 
@@ -26,7 +26,7 @@ The AWS Console displays the topic `offboarding-gatekeeper-dev-alarm-notificatio
 
 In the **Publish message** screen, the subject was set to `SNS Test - Offboarding Gatekeeper`. The message structure was configured as **Identical payload for all delivery protocols**, meaning that the same message content would be sent to subscribed endpoints regardless of their receiving protocol.
 
-![SNS test message subject](../../../../images/sns-message-subject.png)
+![SNS test message subject](../../../images/sns-message-subject.png)
 
 *Figure 5.3.7.3. The subject `SNS Test - Offboarding Gatekeeper` in the message publishing form.*
 
@@ -48,13 +48,13 @@ This is a manual test message. It does not indicate an actual Lambda error or Cl
 Status: TEST
 ```
 
-![Test payload entered in the AWS Console](../../../../images/sns-test-payload.png)
+![Test payload entered in the AWS Console](../../../images/sns-test-payload.png)
 
 *Figure 5.3.7.4. The payload describes the purpose of the SNS test and explicitly identifies its status as TEST.*
 
 After publishing, the AWS Console displayed the confirmation message **Message published to topic offboarding-gatekeeper-dev-alarm-notifications successfully**.
 
-![AWS Console confirms successful message publishing](../../../../images/sns-publish-success.png)
+![AWS Console confirms successful message publishing](../../../images/sns-publish-success.png)
 
 *Figure 5.3.7.5. The AWS Console confirms that the message was successfully published to the SNS topic.*
 
@@ -64,7 +64,7 @@ The `template.yaml` source code screenshot shows that the Lambda resource `Sweep
 
 This provides evidence of how the template passes a topic reference to the Lambda function. However, the screenshot does not display the resolved topic name or the ARN of the resource. Therefore, this section documents the `SweeperNotificationTopic` configuration separately from the `offboarding-gatekeeper-dev-alarm-notifications` topic inspected in the SNS Console.
 
-![Lambda SweeperFunction referencing the SNS topic through an environment variable](../../../../images/sns-sweeper-topic-reference.png)
+![Lambda SweeperFunction referencing the SNS topic through an environment variable](../../../images/sns-sweeper-topic-reference.png)
 
 *Figure 5.3.7.6. The `SNS_TOPIC_ARN` environment variable of `SweeperFunction` is assigned from the `SweeperNotificationTopic` logical resource in the template.*
 

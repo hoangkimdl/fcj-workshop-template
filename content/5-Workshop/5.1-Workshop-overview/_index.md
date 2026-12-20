@@ -217,7 +217,7 @@ The architecture diagram must represent all system components and their relation
 
 **Figure 5.1. Deployment architecture of Offboarding Gatekeeper-Lite on AWS.**
 
-![Offboarding Gatekeeper-Lite deployment architecture on AWS](../../../images/Kientructongquat.png)
+![Offboarding Gatekeeper-Lite deployment architecture on AWS](../../images/Kientructongquat.png)
 
 *Figure 5.1. Overall architecture and processing workflow of Offboarding Gatekeeper-Lite.*
 

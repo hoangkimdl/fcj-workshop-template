@@ -28,7 +28,7 @@ chapter: false
 &emsp; **Internship Duration:** From 01/10/2026 to 01/01/2027
 
 <div style="text-align: center;">
-    <img src="/images/avatar.png" alt="Ảnh đại diện" style="width: 100px; max-width: 100%; height: auto;">
+    <img src="images/avatar.png" alt="Ảnh đại diện" style="width: 100px; max-width: 100%; height: auto;">
 </div>
 
 ### Report Content

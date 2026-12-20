@@ -78,7 +78,7 @@ Amazon DynamoDB Global Tables replicate application data between the configured 
 
 **Architecture Diagram:**
 
-![Multi-Region event processing architecture using Amazon EventBridge and Amazon Route 53](../../../images/blog1-multi-region-failover.jpg)
+![Multi-Region event processing architecture using Amazon EventBridge and Amazon Route 53](../../images/blog1-multi-region-failover.jpg)
 
 *Figure 1. Multi-Region event-processing architecture using an Active-Passive deployment model. Source: AWS Compute Blog, "Multi-Region event-driven failover architecture with Amazon EventBridge and Route 53", June 1, 2026.*
 

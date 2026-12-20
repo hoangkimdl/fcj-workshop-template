@@ -58,7 +58,7 @@ AWS Budgets is responsible for monitoring spending, while AWS Config evaluates t
 
 **Architecture diagram:**
 
-![Overall architecture of Budget Controls for AWS](../../../images/KientructongthecuaBudgetControlsforAWS.png)
+![Overall architecture of Budget Controls for AWS](../../images/KientructongthecuaBudgetControlsforAWS.png)
 
 *Figure 1. Overall architecture of Budget Controls for AWS.*
 
@@ -177,7 +177,7 @@ Open AWS Config in the Singapore Region and use **1-click setup** to configure r
 
 After setup is complete, check the status of the Config Recorder and Delivery Channel before deploying the CloudFormation stack.
 
-![Set up AWS Config and verify its operating status in the Singapore Region.](../../../images/aws-config-setup-singapore.png)
+![Set up AWS Config and verify its operating status in the Singapore Region.](../../images/aws-config-setup-singapore.png)
 
 *Figure 2. Set up AWS Config and verify its operating status in the Singapore Region.*
 
@@ -195,7 +195,7 @@ The email parameter name must match the version of the YAML file being used. In 
 
 Next, review the requested IAM permissions, create the Stack, and wait for its status to become `CREATE_COMPLETE`. Then open the email and confirm the SNS subscription.
 
-![Deploy Budget Controls for AWS using CloudFormation in the Singapore Region.](../../../images/cloudformation-upload-budgetcontrol-template.png)
+![Deploy Budget Controls for AWS using CloudFormation in the Singapore Region.](../../images/cloudformation-upload-budgetcontrol-template.png)
 
 *Figure 3. Deploy Budget Controls for AWS using CloudFormation in the Singapore Region.*
 
@@ -210,7 +210,7 @@ After AWS Config records the configuration changes, the Custom Config Rule evalu
 
 Users can check the tag in the EC2 Console or AWS Resource Groups Tag Editor. Allow time for AWS Config to record and evaluate the resource before concluding that remediation has failed.
 
-![Check the BudgetControlAction tag on EC2.](../../../images/ec2-budgetcontrol-tag-bc.png)
+![Check the BudgetControlAction tag on EC2.](../../images/ec2-budgetcontrol-tag-bc.png)
 
 *Figure 4. Check the `BudgetControlAction` tag on EC2.*
 
@@ -232,7 +232,7 @@ After updating the tag, check its value again to ensure that the change has been
 
 **Note:** Changing the tag to `Stop` does not stop the EC2 instance immediately. The tag only determines the action to be taken when the budget control workflow is triggered. Verifying that the `Stop` tag is present does not mean that the entire resource-stopping workflow has been successfully tested at the budget threshold.
 
-![Manage tags using AWS Resource Groups Tag Editor.](../../../images/tag-editor-budgetcontrolaction.png)
+![Manage tags using AWS Resource Groups Tag Editor.](../../images/tag-editor-budgetcontrolaction.png)
 
 *Figure 5. Manage tags using AWS Resource Groups Tag Editor.*
 

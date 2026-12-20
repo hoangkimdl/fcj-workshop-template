@@ -32,7 +32,7 @@ The key innovation is not that Polly supports audio streaming for the first time
 
 ## 3. Overall Architecture
 
-![Amazon Polly Bidirectional Streaming application architecture](../../../images/KientrucungdungAIhoithoaivoiAmazonPolly.png)
+![Amazon Polly Bidirectional Streaming application architecture](../../images/KientrucungdungAIhoithoaivoiAmazonPolly.png)
 
 *Figure 1. An illustrative architecture of a conversational AI application using Amazon Polly Bidirectional Streaming.*
 

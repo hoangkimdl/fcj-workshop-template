@@ -82,7 +82,7 @@ https://console.aws.amazon.com/
 
 **Evidence:**
 
-![AWS Management Console in the Singapore Region](../../../images/AWSManagementConsole.png)
+![AWS Management Console in the Singapore Region](../../images/AWSManagementConsole.png)
 
 *Figure 5.2.1. AWS Management Console accessed in the Asia Pacific (Singapore) Region.*
 
@@ -148,7 +148,7 @@ This result indicates that Python commands in the current session are using the 
 
 **Evidence:**
 
-![Checking Python version and virtual environment](../../../images/Moitruongpythonvamoitruongao.png)
+![Checking Python version and virtual environment](../../images/Moitruongpythonvamoitruongao.png)
 
 *Figure 5.2.2. Verifying Python 3.12.5 and the interpreter path on Windows.*
 
@@ -331,7 +331,7 @@ The reference versions recorded during the project preparation are as follows:
 
 **Evidence:**
 
-![Verifying development tool versions](../../../images/tool-versions.png)
+![Verifying development tool versions](../../images/tool-versions.png)
 
 *Figure 5.2.3. Verification results for Python, Node.js, npm, AWS CLI, AWS SAM CLI, and Git on Windows.*
 
@@ -436,7 +436,7 @@ The installation of project dependencies will be described together with the tes
 
 **Evidence:**
 
-![Activating the virtual environment and upgrading pip](../../../images/python-venv-pip.png)
+![Activating the virtual environment and upgrading pip](../../images/python-venv-pip.png)
 
 *Figure 5.2.4. Activating the Python virtual environment and upgrading pip in the Offboarding Gatekeeper-Lite project.*
 
@@ -534,11 +534,11 @@ These commands help identify the current repository state and make it easier to 
 
 **Evidence:**
 
-![Project source code structure in Visual Studio Code](../../../images/project-structure.png)
+![Project source code structure in Visual Studio Code](../../images/project-structure.png)
 
 *Figure 5.2.5. Offboarding Gatekeeper-Lite source code structure in Visual Studio Code.*
 
-![Checking Git repository status](../../../images/git-status.png)
+![Checking Git repository status](../../images/git-status.png)
 
 *Figure 5.2.6. Checking the current branch and source code status using Git.*
 
@@ -642,7 +642,7 @@ Here, `<ACCOUNT_ID>` represents the actual AWS account identifier.
 
 **Evidence:**
 
-![Verifying the IAM User using AWS STS](../../../images/aws-identity.png)
+![Verifying the IAM User using AWS STS](../../images/aws-identity.png)
 
 *Figure 5.2.7. Verifying the IAM User identity used to interact with AWS through AWS CLI.*
 
@@ -684,7 +684,7 @@ The results must confirm the correct IAM User and the Singapore Region.
 
 **Evidence:**
 
-![Verifying AWS CLI identity and Region](../../../images/aws-cli-profile.png)
+![Verifying AWS CLI identity and Region](../../images/aws-cli-profile.png)
 
 *Figure 5.2.8. Verifying the IAM User identity and Region of the `offboarding-deployer` AWS CLI Profile.*
 

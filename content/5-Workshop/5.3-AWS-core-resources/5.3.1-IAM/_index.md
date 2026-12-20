@@ -18,7 +18,7 @@ This section documents only what is shown in the screenshots. The IAM Role scree
 
 The `OffboardingGatekeeperDeployers` group was created in IAM. Immediately after the group was created, the AWS Console displayed a membership count of zero. This was the state at the time of the screenshot, before a user was added.
 
-![OffboardingGatekeeperDeployers group created](../../../../images/iam-group-created.png)
+![OffboardingGatekeeperDeployers group created](../../../images/iam-group-created.png)
 
 *Figure 5.3.1.1. The AWS Console confirms that the `OffboardingGatekeeperDeployers` group was successfully created.*
 
@@ -27,21 +27,21 @@ The group's Permissions page displays two AWS managed policies:
 - `AdministratorAccess`
 - `SignInLocalDevelopmentAccess`
 
-![Two policies attached to the IAM group](../../../../images/iam-group-permissions.png)
+![Two policies attached to the IAM group](../../../images/iam-group-permissions.png)
 
 *Figure 5.3.1.2. The two policies displayed on the group's Permissions page.*
 
 During the creation of the IAM User `sam-deployer`, the `OffboardingGatekeeperDeployers` group was selected in the **Set permissions** step. The screenshot of this step was taken before the user was created, so the Users column still showed zero members. The subsequent **Review and create** page continued to display the selected group and indicated that the user would be required to change their password at the next sign-in. Finally, the AWS Console confirmed that the user had been created successfully.
 
-![Group selected in the Set permissions step](../../../../images/iam-user-group-assignment.png)
+![Group selected in the Set permissions step](../../../images/iam-user-group-assignment.png)
 
 *Figure 5.3.1.3. The `OffboardingGatekeeperDeployers` group was selected for the new user. The group membership count was still zero at the time of the screenshot, before the user creation process was completed.*
 
-![IAM User configuration before creation](../../../../images/iam-user-review.png)
+![IAM User configuration before creation](../../../images/iam-user-review.png)
 
 *Figure 5.3.1.4. The review screen before creating `sam-deployer`, showing the requirement to change the password at the next sign-in and the selected permission group.*
 
-![AWS Console confirms successful user creation](../../../../images/iam-user-created.png)
+![AWS Console confirms successful user creation](../../../images/iam-user-created.png)
 
 *Figure 5.3.1.5. The AWS Console confirms that the IAM User was successfully created.*
 
@@ -55,7 +55,7 @@ Before using this configuration for long-term operations, its permissions should
 
 The IAM User's security information page displays the notification **Passkey MFA device assigned**. This provides evidence in the AWS Console that a passkey-based MFA device was assigned to the user.
 
-![AWS Console confirms Passkey MFA assignment](../../../../images/iam-mfa-confirmation.png)
+![AWS Console confirms Passkey MFA assignment](../../../images/iam-mfa-confirmation.png)
 
 *Figure 5.3.1.6. The confirmation message indicating that a Passkey MFA device was successfully assigned.*
 
@@ -67,7 +67,7 @@ aws sts get-caller-identity --profile offboarding-deployer
 aws configure get region --profile offboarding-deployer
 ```
 
-![Verification of STS identity and AWS CLI profile Region](../../../../images/iam-cli-identity-region.png)
+![Verification of STS identity and AWS CLI profile Region](../../../images/iam-cli-identity-region.png)
 
 *Figure 5.3.1.7. STS returned the `sam-deployer` identity, and the profile was configured to use the `ap-southeast-1` Region.*
 
@@ -75,35 +75,35 @@ aws configure get region --profile offboarding-deployer
 
 The AWS Console displays the role `offboarding-gatekeeper-dev-lambda-role`, with the description **Execution role for Offboarding Gatekeeper API Lambda function**. Its details page records a creation date of **December 7, 2026, at 19:36 (UTC+07:00)**, a maximum session duration of **1 hour**, and an inline policy named `offboarding-gatekeeper-dev-lambda-rolePolicy`.
 
-![IAM Role details and inline policy](../../../../images/iam-lambda-role-details.png)
+![IAM Role details and inline policy](../../../images/iam-lambda-role-details.png)
 
 *Figure 5.3.1.8. Details page of the `offboarding-gatekeeper-dev-lambda-role`. The account number in the ARN has been obscured.*
 
 During the role creation wizard, **AWS service** was selected as the trusted entity type, with **Lambda** selected as the use case. The trust policy shown on the review page specifies `lambda.amazonaws.com` as the service principal.
 
-![Trust policy allowing the Lambda service to assume the role](../../../../images/iam-lambda-trust-policy.png)
+![Trust policy allowing the Lambda service to assume the role](../../../images/iam-lambda-trust-policy.png)
 
 *Figure 5.3.1.9. The trust policy on the review page specifies `lambda.amazonaws.com` as the service principal.*
 
 The inline policy permission summary screenshot shows that **2 out of 492 services** are allowed: CloudWatch Logs with **Limited: Write** permissions, and DynamoDB with **Limited: Read, Write** permissions. The Resource column displays **Multiple**, while the Request condition column displays **None**.
 
-![Inline policy permission summary](../../../../images/iam-lambda-permission-summary.png)
+![Inline policy permission summary](../../../images/iam-lambda-permission-summary.png)
 
 *Figure 5.3.1.10. AWS Console summary of the inline policy permissions by service.*
 
 The JSON visible in the screenshot contains a statement named `CreateLambdaLogGroup`, granting `logs:CreateLogGroup` with `Resource: "*"`, and another statement named `WriteLambdaLogs`, granting `logs:CreateLogStream` and `logs:PutLogEvents`. The DynamoDB section displays resource ARNs for the `offboarding-gatekeeper-dev` table and an index resource. The corresponding statements are named `ReadWorkflowTableItems` and `WriteWorkflowTransactions`.
 
-![CloudWatch Logs and DynamoDB statements in the inline policy](../../../../images/iam-lambda-policy-logs-dynamodb.png)
+![CloudWatch Logs and DynamoDB statements in the inline policy](../../../images/iam-lambda-policy-logs-dynamodb.png)
 
 *Figure 5.3.1.11. The visible JSON section shows the CloudWatch Logs statements, including `CreateLogGroup`, which uses a wildcard resource.*
 
-![DynamoDB resource ARNs in the inline policy](../../../../images/iam-lambda-policy-dynamodb-resources.png)
+![DynamoDB resource ARNs in the inline policy](../../../images/iam-lambda-policy-dynamodb-resources.png)
 
 *Figure 5.3.1.12. The list of DynamoDB resources includes the `offboarding-gatekeeper-dev` table and an ARN beginning with the index resource path.*
 
 The final Permissions page displays one customer inline policy and shows that **Permissions boundary (not set)**.
 
-![Inline policy and permissions boundary status](../../../../images/iam-lambda-role-boundary.png)
+![Inline policy and permissions boundary status](../../../images/iam-lambda-role-boundary.png)
 
 *Figure 5.3.1.13. The role has one inline policy, and no permissions boundary has been configured.*
 
@@ -120,7 +120,7 @@ The terminal screenshot records the successful completion of two preparation ste
 - `sam validate --lint` reports that the template is a valid SAM Template.
 - `sam build` finishes with the status `Build Succeeded`.
 
-![AWS SAM template validation and build results](../../../../images/sam-validate-build.png)
+![AWS SAM template validation and build results](../../../images/sam-validate-build.png)
 
 *Figure 5.3.1.14. AWS SAM successfully validates the template and builds the application artifacts.*
 
@@ -128,7 +128,7 @@ The deployment command shown in the screenshot uses the `offboarding-deployer` p
 
 The screenshot ends while the change set information is being displayed. It does not show a final status such as `CREATE_COMPLETE` or `UPDATE_COMPLETE`. Therefore, the available evidence only supports the conclusion that the deployment process was initiated; it does not confirm that the stack was successfully deployed.
 
-![AWS SAM initiating deployment and waiting for the CloudFormation change set](../../../../images/sam-deployment-progress.png)
+![AWS SAM initiating deployment and waiting for the CloudFormation change set](../../../images/sam-deployment-progress.png)
 
 *Figure 5.3.1.15. The deployment command was initiated using the specified stack and Region. The screenshot does not show the stack's final status.*
 
