@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - main
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -25,7 +26,21 @@ jobs:
           extended: true
 
       - name: Build website
-        run: hugo --minify
+        shell: bash
+        run: |
+          repository_name="${GITHUB_REPOSITORY#*/}"
+
+          if [[ -f static/CNAME ]]; then
+            domain="$(tr -d '[:space:]' < static/CNAME)"
+            base_url="https://${domain}/"
+          elif [[ "${repository_name}" == "${GITHUB_REPOSITORY_OWNER}.github.io" ]]; then
+            base_url="https://${GITHUB_REPOSITORY_OWNER}.github.io/"
+          else
+            base_url="https://${GITHUB_REPOSITORY_OWNER}.github.io/${repository_name}/"
+          fi
+
+          echo "Building Hugo site for ${base_url}"
+          hugo --minify --baseURL "${base_url}"
 
       - name: Deploy to GitHub Pages
         uses: peaceiris/actions-gh-pages@v4

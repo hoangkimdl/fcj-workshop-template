@@ -1,6 +1,6 @@
 baseURL = "http://localhost:1313/"
 relativeURLs = false
-canonifyURLs = false
+canonifyURLs = true
 defaultContentLanguage = "en"
 
 title = "Internship Report"
